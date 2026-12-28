@@ -1,0 +1,317 @@
+{
+ "ma": 26,
+ "ten": "Lâm Đồng",
+ "kieu_hook": "Du lịch 1 tỉnh 3 địa hình",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Biang": "Bi-ang"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Sáng mặc áo ấm giữa rừng thông. Chiều chạy xe trên đồi cát trắng. Cả hai nay chung một tỉnh.",
+   "gan": [
+    {
+     "ten": "Bàu Trắng",
+     "lon": 108.4164,
+     "lat": 11.0679,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Du lịch 1 tỉnh • 3 địa hình",
+     "dong": [
+      "Lâm Đồng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Đó là Lâm Đồng mới, tỉnh rộng nhất Việt Nam với hơn 24.233 cây số vuông.",
+   "so": [
+    {
+     "nho": "Diện tích",
+     "gt": "24.233,07 km²",
+     "khi": "hơn"
+    }
+   ]
+  },
+  {
+   "hinh": "toa_do",
+   "loi": "Phần đất liền trải từ 10 độ 34 phút đến 12 độ 48 phút vĩ bắc, và từ 107 độ 12 phút đến 108 độ 52 phút kinh đông."
+  },
+  {
+   "hinh": "giap",
+   "loi": "Phía bắc giáp Đắk Lắk, đông giáp Khánh Hòa. Phía tây là Đồng Nai và Campuchia. Phía nam giáp Thành phố Hồ Chí Minh và Biển Đông.",
+   "giap": [
+    {
+     "ma": 25,
+     "phu": "phía bắc",
+     "khi": "Đắk Lắk"
+    },
+    {
+     "ma": 23,
+     "phu": "phía đông",
+     "khi": "Khánh Hòa"
+    },
+    {
+     "ma": 28,
+     "phu": "phía tây",
+     "khi": "Đồng Nai"
+    },
+    {
+     "ten": "Campuchia",
+     "khi": "Campuchia",
+     "lon": 107.15,
+     "lat": 12.45
+    },
+    {
+     "ma": 29,
+     "phu": "phía tây nam",
+     "khi": "Thành phố Hồ Chí Minh"
+    },
+    {
+     "ten": "Biển Đông",
+     "khi": "Biển Đông",
+     "lon": 108.5,
+     "lat": 10.55,
+     "bien": true
+    }
+   ]
+  },
+  {
+   "hinh": "do_cao",
+   "loi": "Bản đồ độ cao chia ba bậc rõ rệt: từ bờ biển nắng gió, leo qua Bảo Lộc lên thẳng cao nguyên Đà Lạt.",
+   "mui_ten": {
+    "tu": [
+     108.15,
+     11.0
+    ],
+    "den": [
+     108.42,
+     11.9
+    ],
+    "khi": "từ bờ biển"
+   },
+   "ghim": [
+    {
+     "ten": "Bảo Lộc",
+     "lon": 107.81,
+     "lat": 11.55,
+     "khi": "leo qua"
+    },
+    {
+     "ten": "Đà Lạt",
+     "lon": 108.4487,
+     "lat": 11.9451,
+     "phu": "≈ 1.500 m",
+     "khi": "Bảo Lộc"
+    }
+   ]
+  },
+  {
+   "hinh": "do_cao",
+   "loi": "Gần một phần tư tỉnh thấp dưới 200 mét. Hơn 75 phần trăm là cao nguyên và núi đồi.",
+   "thanh": [
+    {
+     "nhan": "Dưới 200 m",
+     "gt": 24.1
+    },
+    {
+     "nhan": "Từ 200 đến 1.000 m",
+     "gt": 60.3
+    },
+    {
+     "nhan": "Trên 1.000 m",
+     "gt": 15.5
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Tự tính từ dữ liệu độ cao",
+     "dong": [
+      "Cao thấp ra sao?"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Bờ biển phía nam nhiều nắng gió, nổi bật với đồi cát Mũi Né và tiểu sa mạc Bàu Trắng.",
+   "ghim": [
+    {
+     "ten": "Mũi Né",
+     "lon": 108.2978,
+     "lat": 10.9489,
+     "khi": "nổi bật",
+     "dx": -25,
+     "dy": 25
+    },
+    {
+     "ten": "Bàu Trắng",
+     "lon": 108.4164,
+     "lat": 11.0679,
+     "khi": "đồi cát",
+     "dx": 25,
+     "dy": -25
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 20 dẫn từ phương nam lên Đà Lạt. Quốc lộ 28 nối thẳng vùng Đắk Nông cũ xuống tới biển Phan Thiết.",
+   "duong": [
+    {
+     "nhan": "Quốc lộ 20",
+     "khi": "Quốc lộ 20",
+     "ref": [
+      "QL.20",
+      "QL20"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 28",
+     "khi": "Quốc lộ 28",
+     "ref": [
+      "QL.28",
+      "QL28"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Từ ngày 1 tháng 7 năm 2025, Đắk Nông, Bình Thuận và Lâm Đồng cũ về một. Rừng, hồ núi lửa và biển nay nối liền."
+  },
+  {
+   "hinh": "lop",
+   "loi": "Địa hình thứ nhất là cao nguyên mát lạnh. Đà Lạt ẩn giữa rừng thông, tựa lưng vào đỉnh Lang Biang mờ sương.",
+   "vung": "Lâm Đồng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Địa hình 1 • Cao nguyên",
+     "dong": [
+      "Rừng thông Đà Lạt"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đà Lạt",
+     "lon": 108.4487,
+     "lat": 11.9451,
+     "span": 16.0,
+     "khi": "Địa hình thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Địa hình thứ hai là vùng núi lửa Đắk Nông cũ. Hồ Tà Đùng có khoảng 40 đảo xanh, như vịnh Hạ Long trên Tây Nguyên.",
+   "vung": "Đắk Nông",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Địa hình 2 • Hồ trên núi",
+     "dong": [
+      "Hồ Tà Đùng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hồ Tà Đùng",
+     "lon": 107.9728,
+     "lat": 11.845,
+     "span": 18.0,
+     "khi": "Địa hình thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Địa hình thứ ba đổ xuống nắng gió Bình Thuận cũ. Bàu Trắng ôm trọn hồ nước ngọt ngay giữa triền cát trắng sát biển.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Địa hình 3 • Sa mạc cát",
+     "dong": [
+      "Bàu Trắng – Mũi Né"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bàu Trắng",
+     "lon": 108.4164,
+     "lat": 11.0679,
+     "span": 14.0,
+     "khi": "Địa hình thứ ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đi thêm ra khơi là đặc khu Phú Quý, hòn đảo nhỏ nằm giữa làn nước xanh biếc.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Ngoài khơi",
+     "dong": [
+      "Đảo Phú Quý"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đảo Phú Quý",
+     "lon": 108.9429,
+     "lat": 10.5261,
+     "span": 14.0,
+     "khi": "Đi thêm",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Rừng thông, hồ đảo núi lửa và sa mạc biển. Gần 3,9 triệu người trên một cung đường du lịch ba địa hình.",
+   "so": [
+    {
+     "nho": "Dân số",
+     "gt": "≈ 3,9 triệu người",
+     "khi": "Gần"
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đà Lạt, hồ Tà Đùng và Bàu Trắng, bạn đã đi được mấy trên ba nơi? Bình luận nhé.",
+   "nut": "Bạn đã đi mấy trên 3?"
+  }
+ ],
+ "hook_khac": [
+  "Rừng thông mây mù, hồ bốn mươi đảo trên núi, và tiểu sa mạc cát trắng. Tất cả trong một tỉnh.",
+  "Tỉnh nào đi hết từ cao nguyên mát lạnh xuống hồ đảo rồi ra biển cát mà không qua ranh giới?",
+  "Nhiều người tưởng Đà Lạt chỉ có rừng thông. Nhưng nay cùng tỉnh đó còn có cả sa mạc cát và đảo xa."
+ ],
+ "can_doi_chieu": [
+  "Số đảo ở hồ Tà Đùng các nguồn nêu khoảng 40 đến 47 đảo lớn nhỏ, trong lời nói mềm là \"khoảng 40 đảo xanh\"",
+  "Độ cao Đà Lạt khoảng 1.500 m, tiểu sa mạc Bàu Trắng có hồ nước ngọt (Bàu Ông, Bàu Bà), Lang Biang: kiến thức phổ biến",
+  "Điểm cao nhất tỉnh không đọc trong lời vì dữ liệu độ cao có điểm lỗi ở khu vực này"
+ ],
+ "nguon": [
+  "https://thuvienphapluat.vn/phap-luat-nha-dat/tinh-co-dien-tich-lon-nhat-viet-nam-sau-sap-nhap-tinh-nhung-thu-tuc-hanh-chinh-lien-quan-den-dat-da-5149.html",
+  "https://baoquocte.vn/cong-vien-dia-chat-toan-cau-dak-nong-di-san-viet-vuon-tam-quoc-te-119977.html",
+  "https://vietnam.travel/places-to-go/southern-vietnam/mui-ne (Bàu Trắng, Mũi Né)",
+  "Nghị quyết 202/2025/QH15 (tỉnh, thành sau sắp xếp); diện tích, dân số theo bảng 34-tinh-thanh.csv của skill",
+  "Tọa độ, giáp ranh, tỉ lệ độ cao: tự tính từ ranh giới và Terrain Tiles, không phải số công bố chính thức"
+ ]
+}
