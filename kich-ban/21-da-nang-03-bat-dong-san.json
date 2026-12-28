@@ -1,0 +1,320 @@
+{
+ "ma": 21,
+ "ten": "Đà Nẵng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (BĐS thành phố trực thuộc TW rộng nhất miền Trung)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Hơn ba triệu dân trong một siêu đô thị miền Trung. Dòng tiền bất động sản chỉ tụ về đúng bốn cực này.",
+   "gan": [
+    {
+     "ten": "Trung tâm Hải Châu",
+     "lon": 108.2195,
+     "lat": 16.059,
+     "span": 14.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Đà Nẵng mới • Tập 3/4",
+     "dong": [
+      "Siêu đô thị miền Trung"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bất động sản dòng tiền",
+     "dong": [
+      "Chỉ đúng 4 cực này"
+     ],
+     "mau": "#ffd84a",
+     "khi": "chỉ tụ"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Tâm điểm đô thị hóa",
+     "gt": "4 CỰC HÚT TIỀN",
+     "khi": "Dòng tiền"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Trên bản đồ Đà Nẵng mới nổi bật bốn cực lớn: lõi sông Hàn, trục ven biển Hội An, đô thị Tam Kỳ và khu kinh tế Chu Lai.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đô thị hóa",
+     "dong": [
+      "Bốn cực tăng trưởng lớn"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Lõi sông Hàn",
+     "lon": 108.2195,
+     "lat": 16.059,
+     "khi": "sông Hàn",
+     "dx": -115,
+     "dy": -65
+    },
+    {
+     "ten": "Hội An – Ngũ Hành Sơn",
+     "lon": 108.328,
+     "lat": 15.877,
+     "khi": "Hội An",
+     "dx": 140,
+     "dy": -10
+    },
+    {
+     "ten": "Tam Kỳ – Chu Lai",
+     "lon": 108.7,
+     "lat": 15.42,
+     "khi": "Tam Kỳ",
+     "dx": 120,
+     "dy": 75
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Dải mặt tiền biển liền mạch từ vịnh Đà Nẵng xuống Chu Lai là trục đô thị nghỉ dưỡng và cảng biển đắt giá nhất miền Trung.",
+   "tieu_de": [
+    {
+     "nho": "Tài nguyên cốt lõi",
+     "dong": [
+      "Hành lang đô thị biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1, đường sắt cùng hai sân bay Đà Nẵng và Chu Lai tạo mạng lưới kết nối hiếm thành phố nào có được.",
+   "tieu_de": [
+    {
+     "nho": "Hạ tầng dẫn dòng vốn",
+     "dong": [
+      "Hai sân bay – Trục cao tốc"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Đường sắt",
+     "khi": "đường sắt",
+     "sat": true
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Quảng Nam cũ và Đà Nẵng cũ về một, mở tung giới hạn quỹ đất công nghiệp, cảng biển và đô thị vệ tinh cho Đà Nẵng.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Mở rộng không gian siêu đô thị"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ nhất là lõi tài chính và hành chính Hải Châu bên sông Hàn. Mật độ văn phòng, thương mại và dịch vụ giữ dòng tiền lõi cực chắc.",
+   "vung": "Đà Nẵng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Trung tâm tài chính",
+     "dong": [
+      "Lõi Hải Châu – Sông Hàn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hải Châu – Sông Hàn",
+     "lon": 108.2195,
+     "lat": 16.059,
+     "span": 13.0,
+     "khi": "Cực thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ hai là dải ven biển từ Sơn Trà, Ngũ Hành Sơn nối liền xuống Hội An. Trục nghỉ dưỡng năm sao này đón lượng khách quốc tế quanh năm.",
+   "vung": "Đà Nẵng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Trục nghỉ dưỡng quốc tế",
+     "dong": [
+      "Ngũ Hành Sơn – Hội An"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ngũ Hành Sơn",
+     "lon": 108.2628,
+     "lat": 16.004,
+     "span": 16.0,
+     "khi": "Cực thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay cửa ngõ phố cổ Hội An, dòng khách du lịch quốc tế ổn định giúp mô hình lưu trú, thương mại dịch vụ khai thác đều bốn mùa.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Dòng tiền di sản",
+     "dong": [
+      "Đô thị du lịch Hội An"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hội An",
+     "lon": 108.328,
+     "lat": 15.877,
+     "span": 13.0,
+     "khi": "Ngay cửa ngõ"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ ba là đô thị Tam Kỳ ở phía nam. Là lõi dân cư lâu đời của Quảng Nam cũ, nơi đây đóng vai trò cực đô thị vệ tinh cân bằng.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 3 • Đô thị vệ tinh",
+     "dong": [
+      "Đô thị Tam Kỳ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tam Kỳ",
+     "lon": 108.4994,
+     "lat": 15.5756,
+     "span": 15.0,
+     "khi": "Cực thứ ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ tư là khu kinh tế mở Chu Lai với sân bay, cảng biển và đại bản doanh công nghiệp ô tô, hút mạnh chuyên gia và lao động ở thực.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Công nghiệp & Cảng biển",
+     "dong": [
+      "Khu kinh tế mở Chu Lai"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Chu Lai",
+     "lon": 108.7,
+     "lat": 15.42,
+     "span": 18.0,
+     "khi": "Cực thứ tư"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Bên cạnh đó, khu vực vịnh Đà Nẵng phía tây bắc hướng tới cảng Liên Chiểu và khu thương mại tự do là động lực mới đáng theo dõi.",
+   "vung": "Đà Nẵng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Động lực mới",
+     "dong": [
+      "Liên Chiểu – Vịnh Đà Nẵng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vịnh Đà Nẵng",
+     "lon": 108.135,
+     "lat": 16.125,
+     "span": 18.0,
+     "khi": "vịnh Đà Nẵng"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Lõi tài chính sông Hàn, trục nghỉ dưỡng Hội An, vệ tinh Tam Kỳ và cực công nghiệp Chu Lai. Bốn đầu tàu của Đà Nẵng mới.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết bất động sản",
+     "dong": [
+      "Bốn cực dòng tiền Đà Nẵng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Xét về dòng tiền và đô thị hóa ở Đà Nẵng mới, bạn chọn lõi sông Hàn, trục Hội An hay Chu Lai? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Đà Nẵng • Tập 3/4",
+     "dong": [
+      "Bạn chọn cực nào?"
+     ]
+    }
+   ],
+   "nut": "Sông Hàn, Hội An hay Chu Lai?"
+  }
+ ],
+ "hook_khac": [
+  "Một thành phố trực thuộc trung ương có tới hai sân bay quốc tế và nội địa. Bản đồ bất động sản Đà Nẵng mới đã lột xác.",
+  "Sông Hàn, Hội An hay Chu Lai? Đâu mới là cực giữ dòng tiền mạnh nhất ở Đà Nẵng mới?",
+  "Đừng chỉ nhìn dải biển Mỹ Khê. Sau sáp nhập, bốn cực đô thị này mới định hình giá trị Đà Nẵng mới."
+ ],
+ "can_doi_chieu": [
+  "Đà Nẵng mới có 2 sân bay (Sân bay quốc tế Đà Nẵng và Sân bay Chu Lai), Khu kinh tế mở Chu Lai, định hướng xây dựng cảng Liên Chiểu và Khu thương mại tự do Đà Nẵng theo Nghị quyết 136/2024/QH15",
+  "Nội dung mang tính phân tích không gian đô thị và hạ tầng, không phải khuyến nghị đầu tư hay cam kết sinh lời"
+ ],
+ "nguon": [
+  "Nghị quyết 136/2024/QH15 (cơ chế đặc thù và Khu thương mại tự do Đà Nẵng)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Quảng Nam và Đà Nẵng, trung tâm tại Hải Châu)"
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "ma": 26,
+ "ten": "Lâm Đồng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Đặc sản từ cao nguyên tới đảo xa)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Arabica": "A-ra-bi-ca"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Cà phê Cầu Đất, bơ sáp cao nguyên và nước mắm Phan Thiết. Giờ cả ba ở chung một tỉnh.",
+   "gan": [
+    {
+     "ten": "Đồi trà – Cà phê Cầu Đất",
+     "lon": 108.5519,
+     "lat": 11.8829,
+     "span": 14.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Lâm Đồng mới • Tập 2/4",
+     "dong": [
+      "Từ núi xuống biển"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Nay chung một tỉnh"
+     ],
+     "mau": "#ffd84a",
+     "khi": "cả ba"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Kho nông hải sản",
+     "gt": "6 ĐẶC SẢN TRỨ DANH",
+     "khi": "nước mắm"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ đặc sản Lâm Đồng mới trải dài từ vùng bơ tiêu Đắk Nông cũ, qua cao nguyên Đà Lạt, xuống biển Phan Thiết.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ ẩm thực",
+     "dong": [
+      "Ba tầng khí hậu đặc sản"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Gia Nghĩa",
+     "lon": 107.6833,
+     "lat": 12.0023,
+     "khi": "Đắk Nông",
+     "dx": -125,
+     "dy": -65
+    },
+    {
+     "ten": "Đà Lạt – Cầu Đất",
+     "lon": 108.5519,
+     "lat": 11.8829,
+     "khi": "Đà Lạt",
+     "dx": 135,
+     "dy": -20
+    },
+    {
+     "ten": "Phan Thiết",
+     "lon": 108.1044,
+     "lat": 10.9296,
+     "khi": "xuống biển",
+     "dx": 110,
+     "dy": 75
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Bờ biển phía nam đầy nắng gió là nguồn cá cơm làm nước mắm lâu đời và những vườn thanh long sáng đèn về đêm.",
+   "tieu_de": [
+    {
+     "nho": "Lộc biển và nắng gió",
+     "dong": [
+      "Đặc sản vùng duyên hải"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 20, quốc lộ 28 và cao tốc ven biển nối thẳng vùng rau hoa cao nguyên với hải sản xuống thành phố lớn.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi cung ứng",
+     "dong": [
+      "Từ cao nguyên ra cả nước"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 20",
+     "khi": "Quốc lộ 20",
+     "ref": [
+      "QL.20",
+      "QL20"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 28",
+     "khi": "quốc lộ 28",
+     "ref": [
+      "QL.28",
+      "QL28"
+     ]
+    },
+    {
+     "nhan": "Cao tốc",
+     "khi": "cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Đắk Nông, Bình Thuận và Lâm Đồng cũ về một, tạo thành tỉnh có dải đặc sản trải từ khí hậu ôn đới tới biển khơi.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Ba miền đặc sản hội tụ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đầu tiên ở Lâm Đồng cũ là cà phê Arabica Cầu Đất và dâu tây, hồng treo gió Đà Lạt nức tiếng nhờ khí hậu mát lạnh.",
+   "vung": "Lâm Đồng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Cao nguyên Đà Lạt",
+     "dong": [
+      "Cà phê Cầu Đất & Hồng treo"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cầu Đất – Đà Lạt",
+     "lon": 108.5519,
+     "lat": 11.8829,
+     "span": 15.0,
+     "khi": "Đầu tiên"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuôi xuống Bảo Lộc là thủ phủ trà ô long và tơ lụa truyền thống, nơi những đồi chè xanh mướt phủ kín sườn đồi.",
+   "vung": "Lâm Đồng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Xứ trà tơ lụa",
+     "dong": [
+      "Trà ô long Bảo Lộc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bảo Lộc",
+     "lon": 107.8086,
+     "lat": 11.5492,
+     "span": 16.0,
+     "khi": "Xuôi xuống"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sang đất Đắk Nông cũ là vùng đất đỏ bazan màu mỡ, nổi danh với bơ sáp dẻo ngậy, hồ tiêu thơm cay và cà phê robusta.",
+   "vung": "Đắk Nông",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Đắk Nông cũ",
+     "dong": [
+      "Bơ sáp & Hồ tiêu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Gia Nghĩa",
+     "lon": 107.6833,
+     "lat": 12.0023,
+     "span": 18.0,
+     "khi": "Sang đất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đổ xuống Bình Thuận cũ là thủ phủ thanh long lớn nhất Việt Nam, tập trung bạt ngàn ở Hàm Thuận Nam và các vùng ven.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • Bình Thuận cũ",
+     "dong": [
+      "Thủ phủ thanh long"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hàm Thuận Nam",
+     "lon": 107.9056,
+     "lat": 10.8535,
+     "span": 18.0,
+     "khi": "Đổ xuống"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ra tới Phan Thiết là thương hiệu nước mắm cá cơm ủ chượp hàng trăm năm, cùng mực một nắng và bánh căn phố biển.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Phố biển Phan Thiết",
+     "dong": [
+      "Nước mắm Phan Thiết"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Phan Thiết",
+     "lon": 108.1044,
+     "lat": 10.9296,
+     "span": 15.0,
+     "khi": "Ra tới"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và ngoài khơi đặc khu Phú Quý nổi danh cua huỳnh đế thịt chắc ngọt, món hải sản quý của vùng biển đảo xa bờ.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Đặc khu ngoài khơi",
+     "dong": [
+      "Cua huỳnh đế Phú Quý"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đảo Phú Quý",
+     "lon": 108.9429,
+     "lat": 10.5261,
+     "span": 14.0,
+     "khi": "ngoài khơi",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Cà phê Cầu Đất, trà Bảo Lộc, bơ tiêu cao nguyên, thanh long và cua huỳnh đế. Đủ mọi hương vị từ rừng ra đảo.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Tỉnh rộng nhất – Vị đa dạng nhất"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đến Lâm Đồng mới, bạn mua cà phê Đà Lạt, thanh long hay nước mắm Phan Thiết về làm quà? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Lâm Đồng • Tập 2/4",
+     "dong": [
+      "Bạn chọn đặc sản nào?"
+     ]
+    }
+   ],
+   "nut": "Cà phê, thanh long hay mắm?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng uống cà phê Cầu Đất, trưa ăn bơ sáp Tây Nguyên, chiều ăn cua huỳnh đế đảo Phú Quý. Tất cả trong một tỉnh.",
+  "Tỉnh rộng nhất Việt Nam có món gì ngon? Từ hồng treo gió mát lạnh cho tới nước mắm cá cơm nắng gió.",
+  "Không chỉ rộng nhất nước, Lâm Đồng mới còn gom đủ đặc sản của cả ba tầng khí hậu."
+ ],
+ "can_doi_chieu": [
+  "Bình Thuận cũ là thủ phủ thanh long lớn nhất Việt Nam; cà phê Cầu Đất, dâu tây – hồng treo gió Đà Lạt, trà ô long – tơ lụa Bảo Lộc, bơ sáp – hồ tiêu Đắk Nông cũ, nước mắm Phan Thiết, cua huỳnh đế Phú Quý: đặc sản vùng miền phổ biến"
+ ],
+ "nguon": [
+  "Đặc sản nông – hải sản truyền thống 3 vùng Lâm Đồng cũ, Đắk Nông cũ và Bình Thuận cũ",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Đắk Nông, Bình Thuận, Lâm Đồng thành tỉnh Lâm Đồng)"
+ ]
+}

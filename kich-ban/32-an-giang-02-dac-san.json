@@ -1,0 +1,318 @@
+{
+ "ma": 32,
+ "ten": "An Giang",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Nước mắm EU + Mắm Châu Đốc + Thốt nốt)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Nước mắm Phú Quốc, vương quốc mắm Châu Đốc và đường thốt nốt Bảy Núi. Giờ cả ba ở chung một tỉnh.",
+   "gan": [
+    {
+     "ten": "Dương Đông – Phú Quốc",
+     "lon": 103.9722,
+     "lat": 10.1826,
+     "span": 16.0,
+     "ngoai": true
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "An Giang mới • Tập 2/4",
+     "dong": [
+      "Ba cực phẩm miền Tây"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Nay chung một tỉnh"
+     ],
+     "mau": "#ffd84a",
+     "khi": "cả ba"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Thủ phủ ẩm thực Tây Nam",
+     "gt": "6 ĐẶC SẢN TRỨ DANH",
+     "khi": "mắm Châu Đốc"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ đặc sản An Giang mới nối liền vựa cá đồng Châu Đốc, rừng thốt nốt Tri Tôn với kho hải sản biển Tây.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ ẩm thực",
+     "dong": [
+      "Từ sông Hậu ra biển Tây"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Châu Đốc",
+     "lon": 105.1175,
+     "lat": 10.7102,
+     "khi": "Châu Đốc",
+     "dx": 125,
+     "dy": -60
+    },
+    {
+     "ten": "Tri Tôn",
+     "lon": 105.001,
+     "lat": 10.4205,
+     "khi": "Tri Tôn",
+     "dx": -120,
+     "dy": 5
+    },
+    {
+     "ten": "Rạch Giá – Phú Quốc",
+     "lon": 105.085,
+     "lat": 10.01,
+     "khi": "kho hải sản",
+     "dx": 110,
+     "dy": 85
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Ngư trường biển Tây giàu cá cơm, ghẹ và hải sản tươi là nguồn nguyên liệu làm nên những thương hiệu ẩm thực trăm năm.",
+   "tieu_de": [
+    {
+     "nho": "Ngư trường biển Tây",
+     "dong": [
+      "Nguồn hải sản dồi dào"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 91 và quốc lộ 80 đưa đặc sản mắm, gạo, đường thốt nốt và hải sản từ biên giới, hải đảo đi khắp cả nước.",
+   "tieu_de": [
+    {
+     "nho": "Kết nối tiêu thụ",
+     "dong": [
+      "Từ biên giới và đảo ra cả nước"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 91",
+     "khi": "Quốc lộ 91",
+     "ref": [
+      "QL.91",
+      "QL91"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 80",
+     "khi": "quốc lộ 80",
+     "ref": [
+      "QL.80",
+      "QL80"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Kiên Giang cũ và An Giang cũ về một, kết hợp trọn vẹn hương vị mùa nước nổi đồng bằng với đặc sản biển đảo.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Cá đồng gặp hải sản biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đầu tiên ở Phú Quốc là nước mắm truyền thống ủ thùng gỗ. Đây là sản phẩm đầu tiên của Việt Nam được bảo hộ chỉ dẫn địa lý tại châu Âu.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Bảo hộ tại châu Âu",
+     "dong": [
+      "Nước mắm Phú Quốc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Dương Đông – Phú Quốc",
+     "lon": 103.9722,
+     "lat": 10.1826,
+     "span": 18.0,
+     "khi": "Đầu tiên",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay trên đảo ngọc còn nổi danh hồ tiêu cay nồng, ghẹ Hàm Ninh tươi ngọt và món bún quậy tự pha nước chấm rất độc đáo.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Đảo ngọc Phú Quốc",
+     "dong": [
+      "Hồ tiêu & Bún quậy"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Phú Quốc",
+     "lon": 103.98,
+     "lat": 10.22,
+     "span": 46.0,
+     "khi": "Ngay trên đảo",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về đất liền Rạch Giá nổi tiếng với bún cá Kiên Giang dùng cá lóc đồng ăn kèm tôm tươi, cùng khô cá biển phơi nắng gió.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Phố biển Rạch Giá",
+     "dong": [
+      "Bún cá Rạch Giá"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Rạch Giá",
+     "lon": 105.085,
+     "lat": 10.01,
+     "span": 15.0,
+     "khi": "Về đất liền"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lên Châu Đốc thuộc An Giang cũ là vương quốc mắm cá đồng với mắm cá linh, mắm thái, cá lóc và tô bún cá vàng ươm nghệ tươi.",
+   "vung": "An Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • An Giang cũ",
+     "dong": [
+      "Mắm & Bún cá Châu Đốc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Châu Đốc",
+     "lon": 105.1175,
+     "lat": 10.7102,
+     "span": 15.0,
+     "khi": "Lên Châu Đốc"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuống vùng Tri Tôn – Bảy Núi là thủ phủ đường thốt nốt thơm dịu, bánh bò thốt nốt vàng óng và gà đốt lá chúc cay thơm.",
+   "vung": "An Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Vùng Bảy Núi",
+     "dong": [
+      "Thốt nốt & Gà đốt Tri Tôn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tri Tôn",
+     "lon": 105.001,
+     "lat": 10.4205,
+     "span": 16.0,
+     "khi": "Xuống vùng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và tại Long Xuyên bên sông Hậu nức tiếng món cơm tấm hạt nhuyễn ăn cùng thịt khìa mềm và trứng kho cắt mỏng đặc trưng.",
+   "vung": "An Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Phố sông Hậu",
+     "dong": [
+      "Cơm tấm Long Xuyên"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Long Xuyên",
+     "lon": 105.4275,
+     "lat": 10.3826,
+     "span": 15.0,
+     "khi": "Và tại"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Nước mắm Phú Quốc, bún cá Châu Đốc, đường thốt nốt và cơm tấm Long Xuyên. Bản đồ ẩm thực đậm vị bậc nhất miền Tây.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Hương vị sông núi và biển đảo"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Về An Giang mới, bạn chọn ăn bún cá Châu Đốc, cơm tấm Long Xuyên hay bún quậy Phú Quốc? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi An Giang • Tập 2/4",
+     "dong": [
+      "Bạn chọn món nào?"
+     ]
+    }
+   ],
+   "nut": "Bún cá, cơm tấm hay bún quậy?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng ăn cơm tấm Long Xuyên, trưa ghé chợ mắm Châu Đốc, tối ăn bún quậy Phú Quốc. Tất cả nay chung một tỉnh.",
+  "Sản phẩm đầu tiên của Việt Nam được bảo hộ chỉ dẫn địa lý tại châu Âu nằm ở tỉnh nào sau sáp nhập?",
+  "Một bên là vương quốc mắm cá đồng, một bên là vương quốc nước mắm biển. Nay cả hai chung bản đồ An Giang mới."
+ ],
+ "can_doi_chieu": [
+  "Nước mắm Phú Quốc được Ủy ban Châu Âu cấp bảo hộ Chỉ dẫn địa lý ngày 08/10/2012 (sản phẩm đầu tiên của Việt Nam và ASEAN)",
+  "Hồ tiêu Phú Quốc, ghẹ Hàm Ninh, bún quậy Phú Quốc, bún cá Rạch Giá, mắm và bún cá Châu Đốc, đường thốt nốt và gà đốt Tri Tôn, cơm tấm Long Xuyên: đặc sản vùng miền phổ biến"
+ ],
+ "nguon": [
+  "https://hoinuocmamphuquoc.org (Chỉ dẫn địa lý Nước mắm Phú Quốc bảo hộ tại EU năm 2012)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Kiên Giang và An Giang thành tỉnh An Giang)"
+ ]
+}

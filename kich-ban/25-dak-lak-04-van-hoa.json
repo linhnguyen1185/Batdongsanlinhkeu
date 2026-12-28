@@ -1,0 +1,318 @@
+{
+ "ma": 25,
+ "ten": "Đắk Lắk",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Cồng chiêng Tây Nguyên hòa nhịp Bài Chòi và Tháp Nhạn bên biển)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "UNESCO": "iu nét cô",
+  "M'nông": "mơ nông"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Tiếng cồng chiêng đại ngàn nay ngân vang chung một tỉnh với nghệ thuật Bài Chòi và Tháp Nhạn bên biển.",
+   "gan": [
+    {
+     "ten": "Tháp Nhạn Tuy Hòa",
+     "lon": 109.3016,
+     "lat": 13.0823,
+     "span": 13.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Đắk Lắk mới • Tập 4/4",
+     "dong": [
+      "Cồng chiêng gặp Bài Chòi"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Văn hóa & Di sản",
+     "dong": [
+      "Hai di sản UNESCO một mái nhà"
+     ],
+     "mau": "#ffd84a",
+     "khi": "Bài Chòi"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Giao thoa văn hóa",
+     "gt": "2 DI SẢN UNESCO",
+     "khi": "chung một"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Đắk Lắk mới kết nối mạch văn hóa Tây Nguyên ở Buôn Ma Thuột, hồ Lắk với lớp trầm tích Chăm cổ và văn hóa biển tại Tuy Hòa.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Từ nhà dài đến tháp Chăm"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "khi": "Buôn Ma Thuột",
+     "dx": -115,
+     "dy": -55
+    },
+    {
+     "ten": "Hồ Lắk",
+     "lon": 108.18,
+     "lat": 12.415,
+     "khi": "hồ Lắk",
+     "dx": -80,
+     "dy": 65
+    },
+    {
+     "ten": "Tháp Nhạn Tuy Hòa",
+     "lon": 109.3016,
+     "lat": 13.0823,
+     "khi": "văn hóa biển",
+     "dx": 115,
+     "dy": -30
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Dọc bờ biển Phú Yên cũ là đời sống văn hóa ngư dân với lễ hội Cầu Ngư, hát bả trạo và nghệ thuật Bài Chòi dân gian.",
+   "tieu_de": [
+    {
+     "nho": "Văn hóa biển",
+     "dong": [
+      "Lễ hội Cầu Ngư & Bài Chòi"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Theo Quốc lộ 29 và đường Hồ Chí Minh, nhịp sống đại ngàn và sắc màu duyên hải miền Trung gặp nhau sâu sắc.",
+   "tieu_de": [
+    {
+     "nho": "Hành lang di sản",
+     "dong": [
+      "Nối mạch đại ngàn – duyên hải"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 29",
+     "khi": "Quốc lộ 29",
+     "ref": [
+      "QL.29",
+      "QL29"
+     ]
+    },
+    {
+     "nhan": "Đường Hồ Chí Minh",
+     "khi": "đường Hồ Chí Minh",
+     "ref": [
+      "QL.14",
+      "QL14"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Hơn ba phẩy ba triệu người dân Đắk Lắk cũ và Phú Yên cũ nay cùng gìn giữ kho tàng di sản phong phú bậc nhất miền Trung Tây Nguyên.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Giao thoa hai miền di sản"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ nhất là Không gian văn hóa Cồng chiêng Tây Nguyên, được UNESCO ghi danh, gắn liền với nhà dài và sử thi Đam San của người Ê Đê.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • UNESCO",
+     "dong": [
+      "Cồng chiêng & Nhà dài Ê Đê"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "span": 16.0,
+     "khi": "Di sản thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lên Buôn Đôn là dấu ấn văn hóa thuần dưỡng voi rừng độc đáo và truyền thống giao thoa nhiều dân tộc bên sông Sêrêpốk.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • Vùng đất huyền thoại",
+     "dong": [
+      "Văn hóa bản địa Buôn Đôn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Buôn Đôn",
+     "lon": 107.712,
+     "lat": 12.8786,
+     "span": 18.0,
+     "khi": "Lên Buôn Đôn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Quanh hồ Lắk là nếp sinh hoạt đặc sắc của cộng đồng người M'nông với lễ cúng bến nước, rượu cần và âm nhạc bản địa.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • Nếp sống bên hồ",
+     "dong": [
+      "Buôn làng M'nông hồ Lắk"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hồ Lắk",
+     "lon": 108.18,
+     "lat": 12.415,
+     "span": 15.0,
+     "khi": "Quanh hồ Lắk"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuống Tuy Hòa là Tháp Nhạn uy nghiêm trên đỉnh núi bên sông Đà Rằng, biểu tượng kiến trúc Chăm cổ hàng trăm năm tuổi.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • Kiến trúc Chăm cổ",
+     "dong": [
+      "Tháp Nhạn Tuy Hòa"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tháp Nhạn",
+     "lon": 109.3016,
+     "lat": 13.0823,
+     "span": 13.0,
+     "khi": "Xuống Tuy Hòa"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Phú Yên cũ còn gìn giữ nghệ thuật Bài Chòi Trung Bộ, di sản văn hóa phi vật thể đại diện của nhân loại được UNESCO ghi danh.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • UNESCO",
+     "dong": [
+      "Nghệ thuật Bài Chòi"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tuy Hòa",
+     "lon": 109.2992,
+     "lat": 13.095,
+     "span": 16.0,
+     "khi": "Phú Yên cũ"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và bên bờ vịnh Sông Cầu, lễ hội Cầu Ngư cùng điệu hát bả trạo lưu giữ trọn vẹn tâm hồn hào sảng của ngư dân miền Trung.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Tâm hồn miền biển",
+     "dong": [
+      "Lễ hội Cầu Ngư"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sông Cầu",
+     "lon": 109.2236,
+     "lat": 13.4621,
+     "span": 15.0,
+     "khi": "bên bờ vịnh"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Cồng chiêng, sử thi Đam San, Tháp Nhạn Chăm cổ và nghệ thuật Bài Chòi. Sức sống văn hóa hiếm có của Đắk Lắk mới.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Đại ngàn hòa nhịp biển xanh"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Nhắc đến văn hóa Đắk Lắk mới, bạn ấn tượng nhất với Cồng chiêng Tây Nguyên, Tháp Nhạn hay Bài Chòi? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Đắk Lắk • Tập 4/4",
+     "dong": [
+      "Di sản nào làm bạn nhớ nhất?"
+     ]
+    }
+   ],
+   "nut": "Cồng chiêng hay Bài Chòi?"
+  }
+ ],
+ "hook_khac": [
+  "Không gian Cồng chiêng Tây Nguyên và Nghệ thuật Bài Chòi Trung Bộ nay đứng chung trong một tỉnh.",
+  "Từ nhà dài Ê Đê giữa đại ngàn đến Tháp Nhạn Chăm cổ bên sông Đà Rằng. Bản đồ văn hóa Đắk Lắk mới quá giàu bản sắc.",
+  "Nghe tiếng cồng chiêng trên núi, rồi nghe câu hò Bài Chòi bên biển chỉ trong một tỉnh Đắk Lắk mới."
+ ],
+ "can_doi_chieu": [
+  "Không gian văn hóa Cồng chiêng Tây Nguyên (UNESCO 2005) và Nghệ thuật Bài Chòi Trung Bộ (UNESCO 2017); Tháp Nhạn Tuy Hòa, sử thi Đam San, lễ hội Cầu Ngư: kiến thức văn hóa phổ biến",
+  "Lưu ý nghe lại cách máy đọc tên riêng: UNESCO, Ê Đê, M'nông, Đam San, Sêrêpốk"
+ ],
+ "nguon": [
+  "UNESCO Intangible Cultural Heritage (Cồng chiêng Tây Nguyên & Nghệ thuật Bài Chòi Trung Bộ)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Phú Yên và Đắk Lắk)"
+ ]
+}

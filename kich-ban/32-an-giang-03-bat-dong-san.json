@@ -1,0 +1,329 @@
+{
+ "ma": 32,
+ "ten": "An Giang",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Bất động sản tỉnh lớn nhất miền Tây)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "APEC": "ây-péc"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Gần năm triệu dân trên tỉnh lớn nhất miền Tây. Dòng tiền bất động sản chỉ tụ về đúng bốn cực này.",
+   "gan": [
+    {
+     "ten": "Trung tâm Rạch Giá",
+     "lon": 105.085,
+     "lat": 10.01,
+     "span": 15.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "An Giang mới • Tập 3/4",
+     "dong": [
+      "Lớn nhất miền Tây"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bất động sản dòng tiền",
+     "dong": [
+      "Chỉ đúng 4 cực này"
+     ],
+     "mau": "#ffd84a",
+     "khi": "chỉ tụ"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Tâm điểm đô thị hóa",
+     "gt": "4 CỰC HÚT TIỀN",
+     "khi": "Dòng tiền"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "An Giang mới nổi bật bốn cực đô thị lớn: đặc khu Phú Quốc, trung tâm Rạch Giá, Long Xuyên và cực biên mậu Châu Đốc – Hà Tiên.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đô thị hóa",
+     "dong": [
+      "Bốn cực tăng trưởng lớn"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Châu Đốc – Long Xuyên",
+     "lon": 105.4275,
+     "lat": 10.3826,
+     "khi": "Long Xuyên",
+     "dx": 120,
+     "dy": -55
+    },
+    {
+     "ten": "Rạch Giá",
+     "lon": 105.085,
+     "lat": 10.01,
+     "khi": "Rạch Giá",
+     "dx": 115,
+     "dy": 75
+    },
+    {
+     "ten": "Phú Quốc",
+     "lon": 103.98,
+     "lat": 10.22,
+     "khi": "Phú Quốc",
+     "ngoai": true,
+     "dx": -80,
+     "dy": -40
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Mặt tiền biển Tây trải dài từ Hà Tiên qua Rạch Giá mở ra quỹ đô thị lấn biển và cửa ngõ giao thương đường biển rộng lớn.",
+   "tieu_de": [
+    {
+     "nho": "Lợi thế biển Tây",
+     "dong": [
+      "Đô thị lấn biển & Giao thương"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 91, quốc lộ 80 cùng dự án cao tốc Châu Đốc – Cần Thơ – Sóc Trăng mở trục kết nối xuyên miền Tây ra cảng biển.",
+   "tieu_de": [
+    {
+     "nho": "Hạ tầng dẫn dòng vốn",
+     "dong": [
+      "Trục cao tốc ngang miền Tây"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 91",
+     "khi": "Quốc lộ 91",
+     "ref": [
+      "QL.91",
+      "QL91"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 80",
+     "khi": "quốc lộ 80",
+     "ref": [
+      "QL.80",
+      "QL80"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Kiên Giang cũ và An Giang cũ về một, nối liền sức tiêu dùng lớn bên sông Hậu với kinh tế biển đảo và cửa khẩu quốc tế.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Sông Hậu nối liền biển Tây"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ nhất là đặc khu Phú Quốc. Sân bay quốc tế, du lịch nghỉ dưỡng và hạ tầng chuẩn bị cho APEC 2027 là động lực hút vốn lớn nhất.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Tâm điểm APEC 2027",
+     "dong": [
+      "Đặc khu Phú Quốc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Dương Đông – Phú Quốc",
+     "lon": 103.9722,
+     "lat": 10.1826,
+     "span": 22.0,
+     "khi": "Cực thứ nhất",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ hai là đô thị Rạch Giá, trung tâm hành chính mới của cả tỉnh. Các khu đô thị lấn biển hiện đại giúp nơi đây mở rộng không gian rất nhanh.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Trung tâm hành chính",
+     "dong": [
+      "Đô thị lấn biển Rạch Giá"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Rạch Giá",
+     "lon": 105.085,
+     "lat": 10.01,
+     "span": 15.0,
+     "khi": "Cực thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ ba là đô thị Long Xuyên thuộc An Giang cũ. Lõi dân cư dày đặc bên sông Hậu giữ dòng tiền thương mại và dịch vụ ở thực rất vững.",
+   "vung": "An Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 3 • Lõi ở thực sông Hậu",
+     "dong": [
+      "Đô thị Long Xuyên"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đô thị Long Xuyên",
+     "lon": 105.4275,
+     "lat": 10.3826,
+     "span": 15.0,
+     "khi": "Cực thứ ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ tư là thành phố biên giới Châu Đốc. Điểm đầu cao tốc ngang miền Tây cùng dòng khách hành hương núi Sam tạo sức bật dịch vụ lớn.",
+   "vung": "An Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Biên mậu & Hành hương",
+     "dong": [
+      "Đô thị Châu Đốc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Châu Đốc",
+     "lon": 105.1175,
+     "lat": 10.7102,
+     "span": 15.0,
+     "khi": "Cực thứ tư"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Phối hợp cùng Châu Đốc là cực cửa khẩu biển Hà Tiên, nắm vị trí giao thương quan trọng cả đường bộ lẫn đường biển sang Campuchia.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Cửa khẩu biển",
+     "dong": [
+      "Đô thị Hà Tiên"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hà Tiên",
+     "lon": 104.49,
+     "lat": 10.385,
+     "span": 16.0,
+     "khi": "Phối hợp"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Nhìn toàn cục, dòng tiền thực tập trung nơi có hạ tầng lớn, trung tâm hành chính mới và lưu lượng khách dịch vụ quanh năm.",
+   "vung": "An Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Tư duy chọn cực",
+     "dong": [
+      "Hạ tầng & Nhu cầu thật"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Châu Đốc",
+     "lon": 105.1175,
+     "lat": 10.7102,
+     "khi": "hạ tầng",
+     "dx": -125,
+     "dy": -40
+    },
+    {
+     "ten": "Long Xuyên",
+     "lon": 105.4275,
+     "lat": 10.3826,
+     "khi": "hành chính",
+     "dx": 125,
+     "dy": 40
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Phú Quốc vươn tầm quốc tế, Rạch Giá giữ trung tâm hành chính, Long Xuyên mạnh ở thực và Châu Đốc – Hà Tiên mở biên mậu.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết bất động sản",
+     "dong": [
+      "Bốn cực dòng tiền An Giang"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Xét về dòng tiền và đô thị hóa ở An Giang mới, bạn chọn Phú Quốc, Rạch Giá hay Long Xuyên? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi An Giang • Tập 3/4",
+     "dong": [
+      "Bạn chọn cực nào?"
+     ]
+    }
+   ],
+   "nut": "Phú Quốc, Rạch Giá hay Long Xuyên?"
+  }
+ ],
+ "hook_khac": [
+  "Phú Quốc, Rạch Giá hay Long Xuyên? Đâu mới là cực giữ dòng tiền mạnh nhất ở An Giang mới?",
+  "Tỉnh đông dân nhất miền Tây với gần 5 triệu người. Tiền thật đang chảy vào đúng bốn tọa độ này.",
+  "Sóng hạ tầng APEC 2027, trung tâm hành chính mới Rạch Giá và cao tốc ngang miền Tây. Nhìn từ vệ tinh sẽ thấy ngay bốn cực lớn."
+ ],
+ "can_doi_chieu": [
+  "An Giang mới có dân số 4.952.238 người (bảng 34-tinh-thanh.csv 2025), trung tâm hành chính đặt tại Rạch Giá; Phú Quốc đăng cai Tuần lễ Cấp cao APEC 2027; cao tốc Châu Đốc – Cần Thơ – Sóc Trăng đang trong quá trình thi công",
+  "Nội dung mang tính phân tích không gian đô thị và hạ tầng, không phải khuyến nghị đầu tư hay cam kết sinh lời"
+ ],
+ "nguon": [
+  "https://www.sggp.org.vn/sau-sap-nhap-an-giang-la-tinh-co-dan-so-dien-tich-lon-nhat-vung-dong-bang-song-cuu-long-post793021.html",
+  "https://vnexpress.net (Tiến độ cao tốc Châu Đốc – Cần Thơ – Sóc Trăng)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Kiên Giang và An Giang, trung tâm tại Rạch Giá)"
+ ]
+}

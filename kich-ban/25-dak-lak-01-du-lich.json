@@ -1,0 +1,317 @@
+{
+ "ma": 25,
+ "ten": "Đắk Lắk",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Sáng cao nguyên cà phê, chiều biển xanh Gành Đá Đĩa)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "M'nông": "mơ nông"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Sáng uống cà phê đại ngàn, chiều đón gió biển Gành Đá Đĩa. Chỉ trong đúng một tỉnh.",
+   "gan": [
+    {
+     "ten": "Gành Đá Đĩa",
+     "lon": 109.293,
+     "lat": 13.352,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Đắk Lắk mới • Tập 1/4",
+     "dong": [
+      "Sáng đại ngàn, chiều biển xanh"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Du lịch 1 tỉnh 2 thế giới",
+     "dong": [
+      "Cao nguyên gặp Biển Đông"
+     ],
+     "mau": "#ffd84a",
+     "khi": "đúng một"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Hành trình độc đáo",
+     "gt": "CAO NGUYÊN – BIỂN",
+     "khi": "Gành Đá Đĩa"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Đắk Lắk mới mở cung đường du lịch hiếm có từ thủ phủ cà phê Buôn Ma Thuột ra thẳng bờ biển Tuy Hòa và Mũi Điện.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "Từ cao nguyên ra Biển Đông"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "khi": "Buôn Ma Thuột",
+     "dx": -115,
+     "dy": -55
+    },
+    {
+     "ten": "Tuy Hòa",
+     "lon": 109.2992,
+     "lat": 13.095,
+     "khi": "Tuy Hòa",
+     "dx": 110,
+     "dy": -45
+    },
+    {
+     "ten": "Mũi Điện",
+     "lon": 109.45,
+     "lat": 12.897,
+     "khi": "bờ biển",
+     "dx": 105,
+     "dy": 60
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Đường bờ biển thuộc Phú Yên cũ uốn lượn với ghềnh đá bazan, vịnh kín gió và những bãi cát hoang sơ rực nắng.",
+   "tieu_de": [
+    {
+     "nho": "Mặt tiền Biển Đông",
+     "dong": [
+      "Ghềnh đá, đầm và vịnh xanh"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 29 nối thẳng biển Tuy Hòa lên cao nguyên, giao với đường Hồ Chí Minh xuyên dọc qua Buôn Ma Thuột.",
+   "tieu_de": [
+    {
+     "nho": "Trục kết nối du lịch",
+     "dong": [
+      "Rừng và biển chung một cung"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 29",
+     "khi": "Quốc lộ 29",
+     "ref": [
+      "QL.29",
+      "QL29"
+     ]
+    },
+    {
+     "nhan": "Đường Hồ Chí Minh",
+     "khi": "đường Hồ Chí Minh",
+     "ref": [
+      "QL.14",
+      "QL14"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Từ năm 2025, Đắk Lắk cũ và Phú Yên cũ hợp nhất. Du khách đi một tỉnh mà trải nghiệm trọn hai hệ sinh thái.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Đắk Lắk cũ + Phú Yên cũ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng một là Buôn Ma Thuột, nơi có bảo tàng thế giới cà phê, buôn Ako Dhông và nhịp sống cao nguyên đầy sức hút.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Thủ phủ cà phê",
+     "dong": [
+      "Buôn Ma Thuột"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "span": 16.0,
+     "khi": "Chặng một"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng hai về phía tây là Buôn Đôn bên dòng Sêrêpốk huyền thoại, gắn với cầu treo và rừng khộp Yok Đôn.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Miền đại ngàn",
+     "dong": [
+      "Buôn Đôn – Sêrêpốk"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Buôn Đôn",
+     "lon": 107.712,
+     "lat": 12.8786,
+     "span": 18.0,
+     "khi": "Chặng hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng ba xuôi về nam là hồ Lắk phẳng lặng giữa núi rừng, nằm cạnh những buôn làng lâu đời của người M'nông.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Hồ giữa đại ngàn",
+     "dong": [
+      "Hồ Lắk"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hồ Lắk",
+     "lon": 108.18,
+     "lat": 12.415,
+     "span": 14.0,
+     "khi": "Chặng ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng bốn xuống biển Phú Yên cũ là Gành Đá Đĩa, nơi dung nham cổ nguội đi tạo thành hàng nghìn cột đá lục giác xếp khít.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • Kỳ quan địa chất",
+     "dong": [
+      "Gành Đá Đĩa"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Gành Đá Đĩa",
+     "lon": 109.293,
+     "lat": 13.352,
+     "span": 12.0,
+     "khi": "Chặng bốn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng năm là thành phố biển Tuy Hòa với Tháp Nhạn Chăm cổ và ngọn hải đăng Mũi Điện đón ánh bình minh rất sớm.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Đón bình minh",
+     "dong": [
+      "Tuy Hòa – Mũi Điện"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Mũi Điện",
+     "lon": 109.45,
+     "lat": 12.897,
+     "span": 14.0,
+     "khi": "Chặng năm"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đi thêm về phía bắc là vịnh Sông Cầu với đầm nước trong xanh, bãi cát mịn và khung cảnh làng chài yên bình.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Vịnh biển yên bình",
+     "dong": [
+      "Vịnh Sông Cầu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sông Cầu",
+     "lon": 109.2236,
+     "lat": 13.4621,
+     "span": 15.0,
+     "khi": "về phía bắc"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Đại ngàn Buôn Ma Thuột, hồ Lắk, Gành Đá Đĩa và bình minh Mũi Điện. Một cung du lịch rừng biển hiếm có.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết du lịch",
+     "dong": [
+      "Rừng đại ngàn gặp Biển Đông"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đi Đắk Lắk mới, bạn lên cao nguyên hồ Lắk hay xuống biển Gành Đá Đĩa trước? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Đắk Lắk • Tập 1/4",
+     "dong": [
+      "Lên rừng hay xuống biển?"
+     ]
+    }
+   ],
+   "nut": "Hồ Lắk hay Gành Đá Đĩa?"
+  }
+ ],
+ "hook_khac": [
+  "Hàng nghìn cột đá lục giác xếp bên mép sóng, cách đại ngàn cà phê chỉ một cung đường đèo.",
+  "Đi du lịch Đắk Lắk mới bây giờ, bạn nhớ mang theo cả áo khoác cao nguyên lẫn đồ bơi.",
+  "Sáng ngắm voi và hồ Lắk, chiều đón hoàng hôn biển Tuy Hòa trong cùng một tỉnh."
+ ],
+ "can_doi_chieu": [
+  "Buôn Ma Thuột, Buôn Đôn, hồ Lắk, Gành Đá Đĩa, Tháp Nhạn Tuy Hòa, hải đăng Mũi Điện (Đại Lãnh), vịnh Sông Cầu: danh thắng nổi tiếng đã phổ biến",
+  "Lưu ý nghe lại cách máy đọc tên riêng: Ako Dhông, Sêrêpốk, Yok Đôn, M'nông"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Phú Yên và Đắk Lắk, trung tâm tại Buôn Ma Thuột)",
+  "https://vinpearl.com/vi/dia-diem-du-lich-phu-yen-dak-lak"
+ ]
+}

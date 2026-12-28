@@ -1,0 +1,323 @@
+{
+ "ma": 26,
+ "ten": "Lâm Đồng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Bất động sản tỉnh rộng nhất nước)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Tỉnh rộng nhất Việt Nam, đừng nhìn đất rừng xa. Dòng tiền thật chỉ tụ về đúng bốn cực đô thị này.",
+   "gan": [
+    {
+     "ten": "Trung tâm Đà Lạt",
+     "lon": 108.4487,
+     "lat": 11.9451,
+     "span": 14.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Lâm Đồng mới • Tập 3/4",
+     "dong": [
+      "Tỉnh rộng nhất nước"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bất động sản dòng tiền",
+     "dong": [
+      "Chỉ đúng 4 cực này"
+     ],
+     "mau": "#ffd84a",
+     "khi": "chỉ tụ"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Tâm điểm đô thị hóa",
+     "gt": "4 CỰC HÚT TIỀN",
+     "khi": "Dòng tiền"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Trên bản đồ Lâm Đồng mới nổi bật bốn cực lớn: Đà Lạt, Bảo Lộc, Gia Nghĩa và trục biển Phan Thiết – Mũi Né.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đô thị hóa",
+     "dong": [
+      "Bốn cực tăng trưởng lớn"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Gia Nghĩa",
+     "lon": 107.6833,
+     "lat": 12.0023,
+     "khi": "Gia Nghĩa",
+     "dx": -125,
+     "dy": -70
+    },
+    {
+     "ten": "Đà Lạt",
+     "lon": 108.4487,
+     "lat": 11.9451,
+     "khi": "Đà Lạt",
+     "dx": 135,
+     "dy": -35
+    },
+    {
+     "ten": "Phan Thiết – Mũi Né",
+     "lon": 108.1044,
+     "lat": 10.9296,
+     "khi": "Phan Thiết",
+     "dx": 115,
+     "dy": 80
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Bờ biển dài phía nam mở ra cực đô thị nghỉ dưỡng và dịch vụ ven biển, đón thẳng dòng khách từ Thành phố Hồ Chí Minh.",
+   "tieu_de": [
+    {
+     "nho": "Mặt tiền biển mới",
+     "dong": [
+      "Cửa ngõ hút khách phương Nam"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc ven biển đã thông suốt về phương nam, còn quốc lộ 20 và trục cao tốc lên Liên Khương là động lực mở cửa cao nguyên.",
+   "tieu_de": [
+    {
+     "nho": "Hạ tầng dẫn dòng vốn",
+     "dong": [
+      "Cao tốc nối biển và cao nguyên"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 20",
+     "khi": "quốc lộ 20",
+     "ref": [
+      "QL.20",
+      "QL20"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 28",
+     "khi": "cao nguyên",
+     "ref": [
+      "QL.28",
+      "QL28"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Đắk Nông, Bình Thuận và Lâm Đồng cũ về một, nối liền hành lang đô thị du lịch cao nguyên với cực tăng trưởng ven biển.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Liên kết cao nguyên – biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ nhất là lõi đô thị Đà Lạt. Trung tâm hành chính mới cùng sức hút du lịch quanh năm giúp bất động sản dịch vụ giữ giá trị cao.",
+   "vung": "Lâm Đồng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Trung tâm hành chính & Du lịch",
+     "dong": [
+      "Lõi đô thị Đà Lạt"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đà Lạt",
+     "lon": 108.4487,
+     "lat": 11.9451,
+     "span": 15.0,
+     "khi": "Cực thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Mở rộng phía nam Đà Lạt là trục Đức Trọng và sân bay quốc tế Liên Khương, đầu mối hàng không đón khách và giãn dân đô thị.",
+   "vung": "Lâm Đồng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Đô thị cửa ngõ sân bay",
+     "dong": [
+      "Liên Khương – Đức Trọng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sân bay Liên Khương",
+     "lon": 108.3612,
+     "lat": 11.7504,
+     "span": 16.0,
+     "khi": "Mở rộng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ hai là đô thị Bảo Lộc. Nằm gần Thành phố Hồ Chí Minh hơn Đà Lạt, nơi đây đón trực tiếp kỳ vọng từ trục cao tốc lên cao nguyên.",
+   "vung": "Lâm Đồng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Cửa ngõ phương Nam",
+     "dong": [
+      "Đô thị Bảo Lộc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đô thị Bảo Lộc",
+     "lon": 107.8086,
+     "lat": 11.5492,
+     "span": 16.0,
+     "khi": "Cực thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ ba ở phía tây bắc là đô thị Gia Nghĩa thuộc Đắk Nông cũ. Đây là lõi thương mại và dịch vụ trung tâm của cả vùng cao nguyên phía tây.",
+   "vung": "Đắk Nông",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 3 • Trung tâm phía tây",
+     "dong": [
+      "Đô thị Gia Nghĩa"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đô thị Gia Nghĩa",
+     "lon": 107.6833,
+     "lat": 12.0023,
+     "span": 16.0,
+     "khi": "Cực thứ ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ tư là trục đô thị biển Phan Thiết thuộc Bình Thuận cũ. Cao tốc nối thẳng từ phương nam đưa lượng khách cuối tuần đổ về rất lớn.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Đô thị biển kết nối cao tốc",
+     "dong": [
+      "Đô thị Phan Thiết"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đô thị Phan Thiết",
+     "lon": 108.1044,
+     "lat": 10.9296,
+     "span": 16.0,
+     "khi": "Cực thứ tư"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sát bên là dải nghỉ dưỡng Mũi Né và chuỗi tổ hợp dịch vụ ven biển, giữ dòng tiền khai thác lưu trú ổn định nhờ khí hậu nắng quanh năm.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Trục nghỉ dưỡng",
+     "dong": [
+      "Dải ven biển Mũi Né"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Mũi Né",
+     "lon": 108.2978,
+     "lat": 10.9489,
+     "span": 16.0,
+     "khi": "Sát bên"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Lõi di sản Đà Lạt, cửa ngõ Bảo Lộc, trung tâm Gia Nghĩa và cực biển Phan Thiết – Mũi Né. Bốn đầu tàu đô thị hóa của tỉnh rộng nhất nước.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết bất động sản",
+     "dong": [
+      "Bốn cực dòng tiền Lâm Đồng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Xét về dòng tiền và đô thị hóa ở Lâm Đồng mới, bạn chọn Đà Lạt, Bảo Lộc hay Phan Thiết? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Lâm Đồng • Tập 3/4",
+     "dong": [
+      "Bạn chọn cực nào?"
+     ]
+    }
+   ],
+   "nut": "Đà Lạt, Bảo Lộc hay Phan Thiết?"
+  }
+ ],
+ "hook_khac": [
+  "Đà Lạt, Bảo Lộc hay Phan Thiết? Đâu mới là cực giữ dòng tiền mạnh nhất ở Lâm Đồng mới?",
+  "Gần 3,9 triệu dân trên tỉnh rộng nhất Việt Nam. Tiền thật đang đổ về đúng bốn tọa độ này.",
+  "Sân bay quốc tế trên núi, cao tốc nối thẳng xuống biển. Bản đồ bất động sản Lâm Đồng mới đã đổi hoàn toàn."
+ ],
+ "can_doi_chieu": [
+  "Trung tâm hành chính Lâm Đồng mới đặt tại Xuân Hương – Đà Lạt theo Nghị quyết 202/2025/QH15; cao tốc Dầu Giây – Phan Thiết – Vĩnh Hảo đã vận hành, các đoạn cao tốc Dầu Giây – Tân Phú – Bảo Lộc – Liên Khương đang trong lộ trình triển khai",
+  "Nội dung mang tính phân tích không gian đô thị và hạ tầng, không phải khuyến nghị đầu tư hay cam kết sinh lời"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Đắk Nông, Bình Thuận, Lâm Đồng thành tỉnh Lâm Đồng, trung tâm tại Xuân Hương – Đà Lạt)",
+  "https://baotintuc.vn (Tiến độ cao tốc Dầu Giây – Liên Khương và kết nối cao tốc Bắc – Nam qua Bình Thuận cũ)"
+ ]
+}

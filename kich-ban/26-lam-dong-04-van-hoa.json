@@ -1,0 +1,333 @@
+{
+ "ma": 26,
+ "ten": "Lâm Đồng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Cồng chiêng, Tháp Chăm & Biển cổ)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Pô": "Pô",
+  "Sah": "Sa",
+  "Inư": "I-nư",
+  "Biang": "Bi-ang",
+  "K'Ho": "Cơ-ho",
+  "M'nông": "Mơ-nông"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Cồng chiêng đại ngàn, tháp Chăm nghìn năm và dinh thờ cá Ông lớn nhất nước. Tất cả nay ở Lâm Đồng mới.",
+   "gan": [
+    {
+     "ten": "Tháp Pô Sah Inư",
+     "lon": 108.1461,
+     "lat": 10.9361,
+     "span": 13.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Lâm Đồng mới • Tập 4/4",
+     "dong": [
+      "Rừng thiêng đến biển cổ"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Hội tụ tại một tỉnh"
+     ],
+     "mau": "#ffd84a",
+     "khi": "Tất cả"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Giao thoa văn hóa",
+     "gt": "6 DI SẢN ĐẶC SẮC",
+     "khi": "cá Ông"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Từ buôn làng M'nông phía tây, qua núi Lang Biang ở Đà Lạt, xuống tháp Chăm và dinh Vạn Thủy Tú bên biển Phan Thiết.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ di sản",
+     "dong": [
+      "Giao thoa Tây Nguyên – Duyên hải"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Đắk Nông cũ",
+     "lon": 107.6833,
+     "lat": 12.0023,
+     "khi": "M'nông",
+     "dx": -125,
+     "dy": -65
+    },
+    {
+     "ten": "Lang Biang – Đà Lạt",
+     "lon": 108.4406,
+     "lat": 12.0473,
+     "khi": "Lang Biang",
+     "dx": 125,
+     "dy": -25
+    },
+    {
+     "ten": "Phan Thiết",
+     "lon": 108.1001,
+     "lat": 10.9232,
+     "khi": "Vạn Thủy Tú",
+     "dx": 115,
+     "dy": 75
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vùng ven biển phía nam gìn giữ lễ hội Nghinh Ông, tín ngưỡng thờ thần Nam Hải và dấu ấn kiến trúc Chăm Pa cổ.",
+   "tieu_de": [
+    {
+     "nho": "Văn hóa biển cổ",
+     "dong": [
+      "Tín ngưỡng ngư dân duyên hải"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 20, quốc lộ 28 và cao tốc ven biển nối liền không gian văn hóa núi rừng Tây Nguyên với miền biển duyên hải.",
+   "tieu_de": [
+    {
+     "nho": "Hành trình văn hóa",
+     "dong": [
+      "Nối đại ngàn với biển khơi"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 20",
+     "khi": "Quốc lộ 20",
+     "ref": [
+      "QL.20",
+      "QL20"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 28",
+     "khi": "quốc lộ 28",
+     "ref": [
+      "QL.28",
+      "QL28"
+     ]
+    },
+    {
+     "nhan": "Cao tốc",
+     "khi": "cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Đắk Nông, Bình Thuận và Lâm Đồng cũ về một, ghép nối văn hóa bản địa Tây Nguyên, kiến trúc Đà Lạt và di sản Chăm – Việt.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Ba sắc màu văn hóa hội tụ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ nhất là không gian văn hóa cồng chiêng Tây Nguyên, được UNESCO ghi danh năm 2005, vang vọng quanh chân núi Lang Biang.",
+   "vung": "Lâm Đồng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • UNESCO 2005",
+     "dong": [
+      "Cồng chiêng Tây Nguyên"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Núi Lang Biang",
+     "lon": 108.4406,
+     "lat": 12.0473,
+     "span": 16.0,
+     "khi": "Di sản thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Giữa trung tâm Đà Lạt là di sản kiến trúc hơn một trăm năm với nhà ga cổ Đà Lạt và hàng trăm biệt thự ẩn dưới rừng thông.",
+   "vung": "Lâm Đồng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • Kiến trúc trăm năm",
+     "dong": [
+      "Ga Đà Lạt & Biệt thự cổ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ga Đà Lạt",
+     "lon": 108.4543,
+     "lat": 11.9415,
+     "span": 13.0,
+     "khi": "Giữa trung tâm"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sang đất Đắk Nông cũ là kho tàng sử thi và cồng chiêng của người M'nông, gắn với nghệ thuật đàn đá cổ và lễ hội buôn làng.",
+   "vung": "Đắk Nông",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • Đắk Nông cũ",
+     "dong": [
+      "Sử thi & Văn hóa M'nông"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Gia Nghĩa",
+     "lon": 107.6833,
+     "lat": 12.0023,
+     "span": 18.0,
+     "khi": "Sang đất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về Phan Thiết thuộc Bình Thuận cũ có tháp Chăm Pô Sah Inư trên đồi cao, dấu ấn kiến trúc cổ từ cuối thế kỷ thứ tám.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • Bình Thuận cũ",
+     "dong": [
+      "Tháp Chăm Pô Sah Inư"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tháp Pô Sah Inư",
+     "lon": 108.1461,
+     "lat": 10.9361,
+     "span": 13.0,
+     "khi": "Về Phan Thiết"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay gần đó là dinh Vạn Thủy Tú, nơi lưu giữ bộ xương cá Ông lớn bậc nhất Đông Nam Á cùng hàng chục sắc phong triều Nguyễn.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • Tín ngưỡng biển",
+     "dong": [
+      "Dinh Vạn Thủy Tú"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Dinh Vạn Thủy Tú",
+     "lon": 108.1001,
+     "lat": 10.9232,
+     "span": 13.0,
+     "khi": "Ngay gần đó"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngoài khơi đặc khu Phú Quý còn giữ đậm nét văn hóa làng chài, đền miếu cổ và tín ngưỡng đi biển của cư dân đảo xa.",
+   "vung": "Bình Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Văn hóa đảo xa",
+     "dong": [
+      "Đặc khu Phú Quý"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đảo Phú Quý",
+     "lon": 108.9429,
+     "lat": 10.5261,
+     "span": 14.0,
+     "khi": "Ngoài khơi",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Tiếng cồng chiêng đại ngàn, phố cổ Đà Lạt, tháp Chăm và tín ngưỡng cá Ông. Một bức tranh văn hóa hiếm có từ rừng ra biển.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Đa sắc văn hóa Lâm Đồng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Trong bốn chủ đề Lâm Đồng mới, bạn ấn tượng nhất với du lịch, đặc sản, bất động sản hay văn hóa? Bình luận tỉnh tiếp theo nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Lâm Đồng • Tập 4/4",
+     "dong": [
+      "Tỉnh nào tiếp theo?"
+     ]
+    }
+   ],
+   "nut": "Bình luận tỉnh tiếp theo!"
+  }
+ ],
+ "hook_khac": [
+  "Bộ xương cá Ông lớn bậc nhất Đông Nam Á và tiếng cồng chiêng Tây Nguyên nay ở chung một tỉnh.",
+  "Đi từ phố biệt thự trăm năm trên núi xuống tháp Chăm cổ bên biển, vẫn chưa ra khỏi một tỉnh.",
+  "Ba sắc màu văn hóa Tây Nguyên, Chăm Pa và biển đảo nay cùng hội tụ trên bản đồ Lâm Đồng mới."
+ ],
+ "can_doi_chieu": [
+  "Không gian văn hóa Cồng chiêng Tây Nguyên được UNESCO ghi danh năm 2005 (chuyển sang danh sách Di sản đại diện năm 2008)",
+  "Tháp Pô Sah Inư (xây dựng khoảng cuối thế kỷ VIII – đầu thế kỷ IX), Dinh Vạn Thủy Tú (lưu giữ bộ cốt cá voi lớn bậc nhất Việt Nam và Đông Nam Á), Ga Đà Lạt, văn hóa K'Ho và M'nông: di sản lịch sử – văn hóa phổ biến"
+ ],
+ "nguon": [
+  "https://vietnamtourism.gov.vn (Không gian văn hóa Cồng chiêng Tây Nguyên – UNESCO 2005)",
+  "Di tích lịch sử – văn hóa quốc gia Tháp Pô Sah Inư, Dinh Vạn Thủy Tú, Ga Đà Lạt",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Đắk Nông, Bình Thuận, Lâm Đồng thành tỉnh Lâm Đồng)"
+ ]
+}

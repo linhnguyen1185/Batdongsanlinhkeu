@@ -1,0 +1,676 @@
+{
+ "ma": 21,
+ "ten": "Việt Nam – 34 Tỉnh Thành",
+ "toan_quoc": true,
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp toàn quốc (63 xuống 34 tỉnh thành trong đúng 3 phút)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.94,
+ "doc": {
+  "Fansipan": "phan xi păng",
+  "Pleiku": "pờ lây cu"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "may": [108.4, 15.8, 1920, 20, 0],
+   "loi": "Từ sáu mươi ba xuống còn ba mươi bốn tỉnh thành. Toàn bộ bản đồ Việt Nam mới gói gọn trong đúng ba phút.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ Việt Nam 2025",
+     "dong": [
+      "63 → 34 Tỉnh Thành"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Hành trình xuyên Việt",
+     "dong": [
+      "Gói gọn trong 3 phút"
+     ],
+     "mau": "#ffd84a",
+     "khi": "đúng ba phút"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Từ ngày 01/07/2025",
+     "gt": "34 TỈNH THÀNH",
+     "khi": "ba mươi bốn"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "may": [108.4, 15.8, 1860, 24, 2],
+   "loi": "Từ ngày 1 tháng 7 năm 2025, Việt Nam có ba mươi bốn đơn vị hành chính cấp tỉnh, gồm mười một nơi giữ nguyên và hai mươi ba nơi hợp nhất. Cùng bay một mạch từ Bắc vào Nam.",
+   "tieu_de": [
+    {
+     "nho": "Cấu trúc mới toàn quốc",
+     "dong": [
+      "11 Giữ Nguyên • 23 Hợp Nhất"
+     ],
+     "mau": "#5fe3ff"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Bản đồ 2025",
+     "gt": "11 GIỮ • 23 GỘP",
+     "khi": "mười một"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [103.05, 21.95, 380, 32, -6],
+   "loi": "Mở đầu ở cực Tây Bắc. Lai Châu giữ nguyên với những đỉnh núi cao bậc nhất Việt Nam. Điện Biên giữ nguyên cùng chảo lửa lịch sử và ngã ba biên giới.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Cực Tây Bắc (2/34)",
+     "dong": [
+      "Lai Châu & Điện Biên"
+     ],
+     "mau": "#4aa3ff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 6,
+     "ten": "Lai Châu",
+     "phu": "Giữ nguyên",
+     "lon": 103.151,
+     "lat": 22.25,
+     "khi": "Lai Châu",
+     "mau": "#5b8cff",
+     "dx": 85,
+     "dy": -95
+    },
+    {
+     "ma": 5,
+     "ten": "Điện Biên",
+     "phu": "Giữ nguyên",
+     "lon": 102.868,
+     "lat": 21.717,
+     "khi": "Điện Biên",
+     "mau": "#c77bff",
+     "dx": -85,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [104.2, 21.7, 390, 32, 6],
+   "loi": "Xuôi sang Sơn La giữ nguyên, nổi tiếng với cao nguyên Mộc Châu và thủy điện lớn. Bên cạnh là Lào Cai gộp Yên Bái, ôm trọn đỉnh Fansipan nóc nhà Đông Dương và hồ Thác Bà.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Tây Bắc (4/34)",
+     "dong": [
+      "Sơn La & Lào Cai"
+     ],
+     "mau": "#22e0b8"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 7,
+     "ten": "Sơn La",
+     "phu": "Giữ nguyên",
+     "lon": 104.123,
+     "lat": 21.303,
+     "khi": "Sơn La",
+     "mau": "#22e0b8",
+     "dx": -90,
+     "dy": 95
+    },
+    {
+     "ma": 4,
+     "ten": "Lào Cai",
+     "phu": "Lào Cai + Yên Bái",
+     "lon": 104.313,
+     "lat": 22.087,
+     "khi": "Lào Cai",
+     "mau": "#ffd84a",
+     "dx": 85,
+     "dy": -90
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.5, 22.55, 390, 32, -5],
+   "loi": "Lên địa đầu phía Bắc. Tuyên Quang gộp Hà Giang, giữ cột cờ Lũng Cú và cao nguyên đá Đồng Văn. Cao Bằng giữ nguyên với thác Bản Giốc và khu di tích Pác Bó.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Địa Đầu Tổ Quốc (6/34)",
+     "dong": [
+      "Tuyên Quang & Cao Bằng"
+     ],
+     "mau": "#7be04a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 3,
+     "ten": "Tuyên Quang",
+     "phu": "Tuyên Quang + Hà Giang",
+     "lon": 104.964,
+     "lat": 22.448,
+     "khi": "Tuyên Quang",
+     "mau": "#5b8cff",
+     "dx": -95,
+     "dy": 85
+    },
+    {
+     "ma": 2,
+     "ten": "Cao Bằng",
+     "phu": "Giữ nguyên",
+     "lon": 106.05,
+     "lat": 22.739,
+     "khi": "Cao Bằng",
+     "mau": "#7be04a",
+     "dx": 95,
+     "dy": -85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.95, 21.65, 430, 32, 6],
+   "loi": "Xuống vùng Đông Bắc và Trung du. Lạng Sơn giữ nguyên là cửa ngõ thương mại phía Bắc. Thái Nguyên gộp Bắc Kạn nối hồ Ba Bể với thủ phủ chè. Phú Thọ gộp Vĩnh Phúc và Hòa Bình thành đất Tổ rộng lớn.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • Trung Du & Đông Bắc (9/34)",
+     "dong": [
+      "Lạng Sơn – Thái Nguyên – Phú Thọ"
+     ],
+     "mau": "#ffa13d"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 9,
+     "ten": "Lạng Sơn",
+     "phu": "Giữ nguyên",
+     "lon": 106.728,
+     "lat": 21.893,
+     "khi": "Lạng Sơn",
+     "mau": "#ffa13d",
+     "dx": 115,
+     "dy": -65
+    },
+    {
+     "ma": 8,
+     "ten": "Thái Nguyên",
+     "phu": "Thái Nguyên + Bắc Kạn",
+     "lon": 105.837,
+     "lat": 22.032,
+     "khi": "Thái Nguyên",
+     "mau": "#ff5a7a",
+     "dx": -70,
+     "dy": -115
+    },
+    {
+     "ma": 11,
+     "ten": "Phú Thọ",
+     "phu": "Phú Thọ + Vĩnh Phúc + Hòa Bình",
+     "lon": 105.333,
+     "lat": 21.014,
+     "khi": "Phú Thọ",
+     "mau": "#ffd84a",
+     "dx": -80,
+     "dy": 105
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.4, 21.15, 370, 30, -5],
+   "loi": "Về Thủ đô và vùng kinh tế Bắc Bộ. Hà Nội giữ nguyên, trái tim nghìn năm văn hiến. Bắc Ninh gộp Bắc Giang thành thủ phủ công nghệ cao. Quảng Ninh giữ nguyên với vịnh Hạ Long và đặc khu Vân Đồn, Cô Tô.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Bắc Sông Hồng (12/34)",
+     "dong": [
+      "Hà Nội – Bắc Ninh – Quảng Ninh"
+     ],
+     "mau": "#ff5a7a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 1,
+     "ten": "Hà Nội",
+     "phu": "Giữ nguyên",
+     "lon": 105.653,
+     "lat": 20.974,
+     "khi": "Hà Nội",
+     "mau": "#ff5a7a",
+     "dx": -110,
+     "dy": 85
+    },
+    {
+     "ma": 12,
+     "ten": "Bắc Ninh",
+     "phu": "Bắc Ninh + Bắc Giang",
+     "lon": 106.455,
+     "lat": 21.299,
+     "khi": "Bắc Ninh",
+     "mau": "#c77bff",
+     "dx": -50,
+     "dy": -115
+    },
+    {
+     "ma": 10,
+     "ten": "Quảng Ninh",
+     "phu": "Giữ nguyên",
+     "lon": 107.262,
+     "lat": 21.239,
+     "khi": "Quảng Ninh",
+     "mau": "#22e0b8",
+     "dx": 105,
+     "dy": 75
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.35, 20.6, 350, 30, 5],
+   "loi": "Xuôi ra cửa biển sông Hồng. Hải Phòng gộp Hải Dương thành siêu đô thị cảng cùng đảo Cát Bà và Bạch Long Vĩ. Hưng Yên gộp Thái Bình lần đầu có biển. Ninh Bình gộp Hà Nam, Nam Định nối cố đô Hoa Lư ra biển.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Nam Sông Hồng (15/34)",
+     "dong": [
+      "Hải Phòng – Hưng Yên – Ninh Bình"
+     ],
+     "mau": "#5b8cff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 13,
+     "ten": "Hải Phòng",
+     "phu": "Hải Phòng + Hải Dương",
+     "lon": 106.48,
+     "lat": 20.917,
+     "khi": "Hải Phòng",
+     "mau": "#5b8cff",
+     "dx": 115,
+     "dy": -95
+    },
+    {
+     "ma": 14,
+     "ten": "Hưng Yên",
+     "phu": "Hưng Yên + Thái Bình",
+     "lon": 106.273,
+     "lat": 20.626,
+     "khi": "Hưng Yên",
+     "mau": "#ffd84a",
+     "dx": -145,
+     "dy": -20
+    },
+    {
+     "ma": 15,
+     "ten": "Ninh Bình",
+     "phu": "Ninh Bình + Hà Nam + Nam Định",
+     "lon": 106.064,
+     "lat": 20.313,
+     "khi": "Ninh Bình",
+     "mau": "#7be04a",
+     "dx": 70,
+     "dy": 115
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.3, 19.2, 460, 32, -6],
+   "loi": "Tiến vào Bắc Trung Bộ với ba tỉnh giữ nguyên ranh giới. Thanh Hóa đất địa linh nhân kiệt. Nghệ An quê hương Bác Hồ rộng lớn. Và Hà Tĩnh giàu truyền thống với núi Hồng, sông La cùng cụm cảng Vũng Áng.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 7 • Bắc Trung Bộ (18/34)",
+     "dong": [
+      "Thanh Hóa – Nghệ An – Hà Tĩnh"
+     ],
+     "mau": "#ffd84a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 16,
+     "ten": "Thanh Hóa",
+     "phu": "Giữ nguyên",
+     "lon": 105.224,
+     "lat": 19.98,
+     "khi": "Thanh Hóa",
+     "mau": "#5b8cff",
+     "dx": 115,
+     "dy": -85
+    },
+    {
+     "ma": 17,
+     "ten": "Nghệ An",
+     "phu": "Giữ nguyên",
+     "lon": 104.838,
+     "lat": 19.275,
+     "khi": "Nghệ An",
+     "mau": "#ff5a7a",
+     "dx": -115,
+     "dy": 10
+    },
+    {
+     "ma": 18,
+     "ten": "Hà Tĩnh",
+     "phu": "Giữ nguyên",
+     "lon": 105.805,
+     "lat": 18.341,
+     "khi": "Hà Tĩnh",
+     "mau": "#22e0b8",
+     "dx": 115,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [107.0, 16.8, 390, 32, 6],
+   "loi": "Xuôi qua đèo Ngang là Quảng Trị gộp Quảng Bình, hội tụ kỳ quan hang Sơn Đoòng, Thành cổ và đảo Cồn Cỏ. Kế bên là thành phố Huế giữ nguyên, di sản cố đô trầm mặc bên sông Hương.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 8 • Di Sản Miền Trung (20/34)",
+     "dong": [
+      "Quảng Trị & Huế"
+     ],
+     "mau": "#c77bff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 19,
+     "ten": "Quảng Trị",
+     "phu": "Quảng Trị + Quảng Bình",
+     "lon": 106.496,
+     "lat": 17.196,
+     "khi": "Quảng Trị",
+     "mau": "#ffa13d",
+     "dx": -85,
+     "dy": -85
+    },
+    {
+     "ma": 20,
+     "ten": "Huế",
+     "phu": "Giữ nguyên",
+     "lon": 107.614,
+     "lat": 16.37,
+     "khi": "Huế",
+     "mau": "#c77bff",
+     "dx": 95,
+     "dy": 85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [108.3, 14.75, 480, 32, -6],
+   "loi": "Qua đèo Hải Vân, rừng Tây Nguyên nối thẳng ra Biển Đông. Đà Nẵng gộp Quảng Nam, ôm phố cổ Hội An, Mỹ Sơn và đặc khu Hoàng Sa. Quảng Ngãi gộp Kon Tum nối ra đảo Lý Sơn. Gia Lai gộp Bình Định, từ biển Quy Nhơn lên Pleiku.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 9 • Nam Trung Bộ & Tây Nguyên (23/34)",
+     "dong": [
+      "Đà Nẵng – Quảng Ngãi – Gia Lai"
+     ],
+     "mau": "#4aa3ff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 21,
+     "ten": "Đà Nẵng",
+     "phu": "Đà Nẵng + Quảng Nam",
+     "lon": 107.973,
+     "lat": 15.585,
+     "khi": "Đà Nẵng",
+     "mau": "#5b8cff",
+     "dx": -105,
+     "dy": -90
+    },
+    {
+     "ma": 22,
+     "ten": "Quảng Ngãi",
+     "phu": "Quảng Ngãi + Kon Tum",
+     "lon": 108.207,
+     "lat": 14.675,
+     "khi": "Quảng Ngãi",
+     "mau": "#ffd84a",
+     "dx": 135,
+     "dy": -5
+    },
+    {
+     "ma": 24,
+     "ten": "Gia Lai",
+     "phu": "Gia Lai + Bình Định",
+     "lon": 108.373,
+     "lat": 13.85,
+     "khi": "Gia Lai",
+     "mau": "#22e0b8",
+     "dx": -105,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [108.55, 12.25, 480, 32, 6],
+   "loi": "Tiếp xuống phía nam. Đắk Lắk gộp Phú Yên, từ thủ phủ cà phê Buôn Ma Thuột ra Gành Đá Đĩa. Khánh Hòa gộp Ninh Thuận, nối vịnh Nha Trang tới đặc khu Trường Sa. Lâm Đồng gộp Đắk Nông và Bình Thuận, tỉnh rộng nhất nước từ Đà Lạt xuống Mũi Né.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 10 • Cao Nguyên & Vịnh Biển (26/34)",
+     "dong": [
+      "Đắk Lắk – Khánh Hòa – Lâm Đồng"
+     ],
+     "mau": "#22e0b8"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 25,
+     "ten": "Đắk Lắk",
+     "phu": "Đắk Lắk + Phú Yên",
+     "lon": 108.47,
+     "lat": 12.929,
+     "khi": "Đắk Lắk",
+     "mau": "#ffa13d",
+     "dx": -105,
+     "dy": -95
+    },
+    {
+     "ma": 23,
+     "ten": "Khánh Hòa",
+     "phu": "Khánh Hòa + Ninh Thuận",
+     "lon": 109.004,
+     "lat": 12.088,
+     "khi": "Khánh Hòa",
+     "mau": "#5b8cff",
+     "dx": 125,
+     "dy": -10
+    },
+    {
+     "ma": 26,
+     "ten": "Lâm Đồng",
+     "phu": "Lâm Đồng + Đắk Nông + Bình Thuận",
+     "lon": 108.04,
+     "lat": 11.692,
+     "khi": "Lâm Đồng",
+     "mau": "#7be04a",
+     "dx": -100,
+     "dy": 100
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.75, 11.15, 400, 30, -5],
+   "loi": "Tới Đông Nam Bộ, đầu tàu kinh tế cả nước. Đồng Nai gộp Bình Phước với sân bay Long Thành. Thành phố Hồ Chí Minh gộp Bình Dương, Bà Rịa Vũng Tàu thành siêu đô thị hơn mười bốn triệu dân nối ra Côn Đảo. Tây Ninh gộp Long An, nối núi Bà Đen xuống Đồng Tháp Mười.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 11 • Đông Nam Bộ (29/34)",
+     "dong": [
+      "Đồng Nai – TP.HCM – Tây Ninh"
+     ],
+     "mau": "#ff6a4d"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 28,
+     "ten": "Đồng Nai",
+     "phu": "Đồng Nai + Bình Phước",
+     "lon": 106.994,
+     "lat": 11.44,
+     "khi": "Đồng Nai",
+     "mau": "#22e0b8",
+     "dx": 115,
+     "dy": -95
+    },
+    {
+     "ma": 29,
+     "ten": "TP. Hồ Chí Minh",
+     "phu": "TP.HCM + Bình Dương + BR-VT",
+     "lon": 106.949,
+     "lat": 10.912,
+     "khi": "Hồ Chí Minh",
+     "mau": "#ff5a7a",
+     "dx": 105,
+     "dy": 95
+    },
+    {
+     "ma": 27,
+     "ten": "Tây Ninh",
+     "phu": "Tây Ninh + Long An",
+     "lon": 106.123,
+     "lat": 11.09,
+     "khi": "Tây Ninh",
+     "mau": "#ffd84a",
+     "dx": -125,
+     "dy": -20
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.1, 10.25, 360, 30, 5],
+   "loi": "Về cửa ngõ miền Tây sông nước. Đồng Tháp gộp Tiền Giang, đưa vùng sen hồng vươn thẳng ra Biển Đông. Vĩnh Long gộp Bến Tre và Trà Vinh, hội tụ miệt vườn cây trái cùng xứ dừa ven biển.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 12 • Miền Tây Sông Tiền (31/34)",
+     "dong": [
+      "Đồng Tháp & Vĩnh Long"
+     ],
+     "mau": "#7be04a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 31,
+     "ten": "Đồng Tháp",
+     "phu": "Đồng Tháp + Tiền Giang",
+     "lon": 105.999,
+     "lat": 10.555,
+     "khi": "Đồng Tháp",
+     "mau": "#ff5a7a",
+     "dx": -90,
+     "dy": -85
+    },
+    {
+     "ma": 30,
+     "ten": "Vĩnh Long",
+     "phu": "Vĩnh Long + Bến Tre + Trà Vinh",
+     "lon": 106.236,
+     "lat": 9.935,
+     "khi": "Vĩnh Long",
+     "mau": "#7be04a",
+     "dx": 105,
+     "dy": 85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.35, 9.65, 410, 32, -5],
+   "loi": "Khép lại ở vùng Tây Nam và Đất Mũi. Cần Thơ gộp Hậu Giang, Sóc Trăng, thủ phủ Tây Đô vươn ra Trần Đề. An Giang gộp Kiên Giang, nối Bảy Núi ra đảo Phú Quốc. Cà Mau gộp Bạc Liêu, mảnh đất cực Nam giàu điện gió và rừng đước của Tổ quốc.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 13 • Tây Nam & Đất Mũi (34/34)",
+     "dong": [
+      "Cần Thơ – An Giang – Cà Mau"
+     ],
+     "mau": "#5b8cff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 33,
+     "ten": "Cần Thơ",
+     "phu": "Cần Thơ + Hậu Giang + Sóc Trăng",
+     "lon": 105.763,
+     "lat": 9.786,
+     "khi": "Cần Thơ",
+     "mau": "#5b8cff",
+     "dx": 115,
+     "dy": -75
+    },
+    {
+     "ma": 32,
+     "ten": "An Giang",
+     "phu": "An Giang + Kiên Giang",
+     "lon": 105.005,
+     "lat": 10.174,
+     "khi": "An Giang",
+     "mau": "#ffd84a",
+     "dx": -115,
+     "dy": -85
+    },
+    {
+     "ma": 34,
+     "ten": "Cà Mau",
+     "phu": "Cà Mau + Bạc Liêu",
+     "lon": 105.285,
+     "lat": 9.101,
+     "khi": "Cà Mau",
+     "mau": "#c77bff",
+     "dx": -60,
+     "dy": 115
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "may": [108.4, 15.8, 1900, 18, 0],
+   "loi": "Ba mươi bốn tỉnh thành, từ địa đầu Lũng Cú tới Đất Mũi Cà Mau, cùng hai quần đảo Hoàng Sa, Trường Sa thiêng liêng. Quê hương bạn nằm ở tỉnh thành nào trong bản đồ mới? Bình luận ngay nhé.",
+   "tieu_de": [
+    {
+     "nho": "Việt Nam 2025",
+     "dong": [
+      "34 Tỉnh Thành Một Dải"
+     ],
+     "mau": "#ffd84a"
+    }
+   ],
+   "nut": "Quê bạn ở tỉnh nào?"
+  }
+ ],
+ "hook_khac": [
+  "Bản đồ Việt Nam đã thay đổi lịch sử từ 63 xuống 34 tỉnh thành. Cùng bay xuyên Việt điểm tên đủ 34 tỉnh trong đúng 3 phút.",
+  "Bạn đã nhớ hết tên 34 tỉnh thành mới của Việt Nam chưa? Xem hết 3 phút này để thuộc trọn bản đồ từ Lũng Cú tới Cà Mau.",
+  "11 tỉnh giữ nguyên, 23 tỉnh hợp nhất. Chuyến bay vệ tinh 3 phút đi qua đủ 34 tỉnh thành Việt Nam."
+ ],
+ "can_doi_chieu": [
+  "Danh sách đủ 34 tỉnh, thành phố trực thuộc trung ương (11 giữ nguyên, 23 hợp nhất) theo Nghị quyết 202/2025/QH15 và bảng 34-tinh-thanh.csv của skill",
+  "Lưu ý: trong năm 2026 có thêm Quảng Ninh, Bắc Ninh, Đồng Nai lên thành phố trực thuộc trung ương (tổng 9 thành phố trực thuộc TW theo bảng dữ liệu của skill)",
+  "Lưu ý nghe lại cách máy đọc tên riêng: Fansipan (phan xi păng), Pleiku (pờ lây cu), Lũng Cú, Pác Bó, Sơn Đoòng"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (sắp xếp đơn vị hành chính cấp tỉnh năm 2025)",
+  "Bảng 34-tinh-thanh.csv của skill dung-video-tinh-thanh"
+ ]
+}

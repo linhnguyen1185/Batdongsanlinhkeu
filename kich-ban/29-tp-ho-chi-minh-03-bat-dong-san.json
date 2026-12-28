@@ -1,0 +1,322 @@
+{
+ "ma": 29,
+ "ten": "TP. Hồ Chí Minh",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (BĐS siêu đô thị 14 triệu dân)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Hơn 14 triệu dân trong một siêu đô thị. Dòng tiền bất động sản lớn nhất Việt Nam đang xoay quanh bốn cực này.",
+   "gan": [
+    {
+     "ten": "Sài Gòn – Thủ Thiêm",
+     "lon": 106.708,
+     "lat": 10.7695,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "TP. Hồ Chí Minh mới • Tập 3/4",
+     "dong": [
+      "Siêu đô thị 14 triệu dân"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bất động sản dòng tiền",
+     "dong": [
+      "Bốn cực dẫn dắt thị trường"
+     ],
+     "mau": "#ffd84a",
+     "khi": "bốn cực"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Quy mô lớn nhất cả nước",
+     "gt": "> 14 TRIỆU DÂN",
+     "khi": "14 triệu"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Siêu đô thị mới hình thành bốn cực khổng lồ: lõi tài chính Sài Gòn – Thủ Thiêm, vành đai công nghiệp Bình Dương, cảng Cái Mép và biển Vũng Tàu – Cần Giờ.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đô thị hóa",
+     "dong": [
+      "Tứ giác kinh tế khổng lồ"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Thủ Dầu Một – Dĩ An",
+     "lon": 106.66,
+     "lat": 10.99,
+     "khi": "Bình Dương",
+     "dx": -115,
+     "dy": -60
+    },
+    {
+     "ten": "Sài Gòn – Thủ Thiêm",
+     "lon": 106.708,
+     "lat": 10.7695,
+     "khi": "Sài Gòn",
+     "dx": -135,
+     "dy": 30
+    },
+    {
+     "ten": "Cái Mép – Vũng Tàu",
+     "lon": 107.025,
+     "lat": 10.53,
+     "khi": "Cái Mép",
+     "dx": 125,
+     "dy": 65
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Mặt tiền biển trải dài từ Cần Giờ sang Vũng Tàu và Hồ Tràm mở ra chuỗi đô thị lấn biển, nghỉ dưỡng và cảng biển nước sâu hiếm có.",
+   "tieu_de": [
+    {
+     "nho": "Hướng ra Biển Đông",
+     "dong": [
+      "Cảng nước sâu & Đô thị biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 13, quốc lộ 51, quốc lộ 1 cùng mạng lưới cao tốc và vành đai liên vùng liên kết trực tiếp nhà máy, trung tâm tài chính và cảng biển.",
+   "tieu_de": [
+    {
+     "nho": "Hạ tầng dẫn dòng vốn",
+     "dong": [
+      "Mạch máu giao thương lớn nhất"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 13",
+     "khi": "Quốc lộ 13",
+     "ref": [
+      "QL.13",
+      "QL13"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 51",
+     "khi": "quốc lộ 51",
+     "ref": [
+      "QL.51",
+      "QL51"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Bình Dương cũ, Bà Rịa – Vũng Tàu cũ và Thành phố Hồ Chí Minh cũ về một, ghép hoàn hảo trung tâm tài chính, thủ phủ nhà máy và cửa ngõ cảng biển.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Tài chính – Công nghiệp – Cảng biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ nhất là lõi tài chính Sài Gòn và khu đô thị mới Thủ Thiêm. Nơi đây giữ mật độ văn phòng, thương mại và giá trị khai thác cao nhất cả nước.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Trung tâm tài chính",
+     "dong": [
+      "Sài Gòn – Thủ Thiêm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sài Gòn – Thủ Thiêm",
+     "lon": 106.708,
+     "lat": 10.7695,
+     "span": 12.0,
+     "khi": "Cực thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ hai là hành lang đô thị công nghiệp Dĩ An, Thuận An và Thủ Dầu Một thuộc Bình Dương cũ. Hàng trăm nghìn chuyên gia và kỹ sư tạo nhu cầu ở thực khổng lồ.",
+   "vung": "Bình Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Thủ phủ công nghiệp",
+     "dong": [
+      "Dĩ An – Thủ Dầu Một"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Dĩ An – Thuận An",
+     "lon": 106.7539,
+     "lat": 10.8699,
+     "span": 16.0,
+     "khi": "Cực thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Tiến sâu lên phía bắc là trung tâm công nghiệp và đô thị mới Thủ Dầu Một, nơi hạ tầng đồng bộ hút mạnh làn sóng giãn dân.",
+   "vung": "Bình Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Giãn dân đô thị",
+     "dong": [
+      "Đô thị Thủ Dầu Một"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thủ Dầu Một",
+     "lon": 106.66,
+     "lat": 10.99,
+     "span": 18.0,
+     "khi": "Tiến sâu"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ ba là cụm cảng nước sâu Cái Mép – Thị Vải thuộc Bà Rịa – Vũng Tàu cũ, đón trực tiếp tàu mẹ đi thẳng châu Âu và châu Mỹ.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Cực 3 • Cảng nước sâu quốc tế",
+     "dong": [
+      "Cảng Cái Mép – Thị Vải"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cảng Cái Mép",
+     "lon": 107.025,
+     "lat": 10.53,
+     "span": 16.0,
+     "khi": "Cực thứ ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ tư là trục đô thị du lịch biển Vũng Tàu và Hồ Tràm, giữ dòng tiền khai thác nghỉ dưỡng sôi động quanh năm.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Đô thị nghỉ dưỡng",
+     "dong": [
+      "Vũng Tàu – Hồ Tràm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vũng Tàu",
+     "lon": 107.08,
+     "lat": 10.345,
+     "span": 16.0,
+     "khi": "Cực thứ tư"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Bên cạnh đó, hướng tiến ra biển tại Cần Giờ cũng là điểm nhấn hạ tầng dài hạn khi kết nối trực tiếp với vùng cảng và du lịch.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực mở rộng phía nam",
+     "dong": [
+      "Hướng biển Cần Giờ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cần Giờ",
+     "lon": 106.95,
+     "lat": 10.41,
+     "span": 20.0,
+     "khi": "Cần Giờ"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Tài chính Sài Gòn, công nghiệp Bình Dương, cảng biển Cái Mép và du lịch Vũng Tàu. Bốn cỗ máy tạo dòng tiền lớn nhất cả nước.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết bất động sản",
+     "dong": [
+      "Bốn cực dòng tiền siêu đô thị"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Trong siêu đô thị 14 triệu dân, bạn đánh giá cao dòng tiền ở lõi Sài Gòn, Bình Dương hay Vũng Tàu? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi TP.HCM • Tập 3/4",
+     "dong": [
+      "Bạn chọn cực nào?"
+     ]
+    }
+   ],
+   "nut": "Sài Gòn, Bình Dương hay Vũng Tàu?"
+  }
+ ],
+ "hook_khac": [
+  "Tài chính, nhà máy và cảng nước sâu nay cùng chung một thành phố 14 triệu dân. Tiền đang chảy về bốn cực này.",
+  "Cứ tám người Việt có một người sống ở siêu đô thị này. Đây là bản đồ bốn cực bất động sản dòng tiền lớn nhất.",
+  "Sài Gòn, Bình Dương hay Vũng Tàu? Đâu là cực đô thị hóa mạnh nhất sau khi về chung một nhà?"
+ ],
+ "can_doi_chieu": [
+  "Dân số 14.002.598 người theo bảng 34-tinh-thanh.csv (2025); Cụm cảng Cái Mép – Thị Vải, khu công nghiệp Bình Dương cũ, khu đô thị mới Thủ Thiêm: thông tin hạ tầng – kinh tế phổ biến",
+  "Nội dung mang tính phân tích không gian đô thị và hạ tầng, không phải khuyến nghị đầu tư hay cam kết sinh lời"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất TP.HCM, Bình Dương, Bà Rịa – Vũng Tàu, trung tâm tại Sài Gòn)"
+ ]
+}

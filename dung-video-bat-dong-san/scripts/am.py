@@ -44,7 +44,7 @@ for i,c in enumerate(KB['canh'],1):
     khi=lambda o,m=None:at(i,o['khi']) if o.get('khi') else (m if m is not None else C(i)+.6)
     if c['hinh']=='mo_dau':put(vut(1.2),at(i,c['bay']) if c.get('bay') else C(i)+1.2,.3)
     for g in c.get('gan',[]):put(vut(1),khi(g),.24);put(bop(560),khi(g)+.8,.15)
-    for k in('ghim','giap','nhan','thanh','duong'):
+    for k in('ghim','giap','nhan','thanh','duong','to_tinh'):
         for g in c.get(k,[]):put(bop(560),khi(g),.16);put(tach(),khi(g),.2)
     for g in c.get('so',[]):put(keng(1480 if i==1 and KB.get('hook_manh') else 980),khi(g),.22 if i==1 and KB.get('hook_manh') else .12)
     for g in c.get('tieu_de',[])[1:]:put(keng(1180 if i==1 and KB.get('hook_manh') else 880),khi(g),.18 if i==1 and KB.get('hook_manh') else .1)

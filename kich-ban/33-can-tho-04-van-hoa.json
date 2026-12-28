@@ -1,0 +1,311 @@
+{
+ "ma": 33,
+ "ten": "Cần Thơ",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Chợ nổi + Đua ghe Ngo + Đờn ca tài tử)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Khmer": "Khơ-me",
+  "Oóc": "Óc",
+  "Om": "Om",
+  "Bóc": "Bóc"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Văn hóa chợ nổi trên sông, lễ hội đua ghe Ngo rầm rộ và điệu đờn ca tài tử. Tất cả nay ở Cần Thơ mới.",
+   "gan": [
+    {
+     "ten": "Sóc Trăng – Lễ hội Oóc Om Bóc",
+     "lon": 105.974,
+     "lat": 9.6,
+     "span": 15.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Cần Thơ mới • Tập 4/4",
+     "dong": [
+      "Hồn cốt sông nước miền Tây"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Hội tụ tại Tây Đô mới"
+     ],
+     "mau": "#ffd84a",
+     "khi": "Cần Thơ mới"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Di sản Tây Đô",
+     "gt": "6 DI SẢN ĐẶC SẮC",
+     "khi": "đua ghe Ngo"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Từ văn hóa chợ nổi Cái Răng, đình cổ Bình Thủy, sông nước Ngã Bảy xuống lễ hội đua ghe Ngo và chùa Khmer ở Sóc Trăng.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ di sản",
+     "dong": [
+      "Giao thoa Kinh – Khmer – Hoa"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Cái Răng – Bình Thủy",
+     "lon": 105.745,
+     "lat": 10.003,
+     "khi": "Cái Răng",
+     "dx": 115,
+     "dy": -55
+    },
+    {
+     "ten": "Ngã Bảy",
+     "lon": 105.82,
+     "lat": 9.815,
+     "khi": "Ngã Bảy",
+     "dx": -125,
+     "dy": 15
+    },
+    {
+     "ten": "Sóc Trăng",
+     "lon": 105.974,
+     "lat": 9.6,
+     "khi": "đua ghe Ngo",
+     "dx": 115,
+     "dy": 65
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vùng ven biển Vĩnh Châu và Trần Đề lưu giữ lễ hội cúng biển đặc trưng của đồng bào Khmer, Hoa và Kinh sống chan hòa bên nhau.",
+   "tieu_de": [
+    {
+     "nho": "Văn hóa ven biển",
+     "dong": [
+      "Lễ hội cúng biển miền Tây"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Từ sông Hậu tới quốc lộ 1 là trục văn hóa miệt vườn rực rỡ, nối liền các lễ hội truyền thống lớn bậc nhất miền Tây Nam Bộ.",
+   "tieu_de": [
+    {
+     "nho": "Hành trình di sản",
+     "dong": [
+      "Dòng chảy văn hóa sông Hậu"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Cần Thơ cũ, Hậu Giang cũ và Sóc Trăng cũ về một, nối liền mạch văn hóa đô thị Tây Đô với bản sắc Khmer – Hoa rực rỡ.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Một dòng chảy văn hóa"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ nhất là văn hóa Chợ nổi Cái Răng, Di sản văn hóa phi vật thể quốc gia lưu giữ lối giao thương trên sông hơn trăm năm.",
+   "vung": "Cần Thơ",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • Văn hóa sông nước",
+     "dong": [
+      "Chợ nổi Cái Răng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Chợ nổi Cái Răng",
+     "lon": 105.745,
+     "lat": 10.003,
+     "span": 12.0,
+     "khi": "Di sản thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay tại lõi Cần Thơ cũ là nhà cổ và đình Bình Thủy hơn trăm năm, đậm nét kiến trúc giao thoa Đông – Tây của điền chủ Nam Bộ xưa.",
+   "vung": "Cần Thơ",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • Kiến trúc cổ Nam Bộ",
+     "dong": [
+      "Đình & Nhà cổ Bình Thủy"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ninh Kiều – Bình Thủy",
+     "lon": 105.788,
+     "lat": 10.032,
+     "span": 12.0,
+     "khi": "Ngay tại lõi"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về Ngã Bảy thuộc Hậu Giang cũ là miền đất gắn liền với nghệ thuật Đờn ca tài tử UNESCO 2013 và bản vọng cổ Tình anh bán chiếu.",
+   "vung": "Hậu Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • Đờn ca tài tử",
+     "dong": [
+      "Ngã Bảy – Hậu Giang cũ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ngã Bảy",
+     "lon": 105.82,
+     "lat": 9.815,
+     "span": 13.0,
+     "khi": "Về Ngã Bảy"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuống Sóc Trăng cũ là Lễ hội Oóc Om Bóc – Đua ghe Ngo lớn nhất vùng, nơi hàng chục đội ghe dài rẽ sóng sôi động trên dòng sông Maspero.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • Lễ hội lớn nhất vùng",
+     "dong": [
+      "Đua ghe Ngo Sóc Trăng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sóc Trăng",
+     "lon": 105.974,
+     "lat": 9.6,
+     "span": 15.0,
+     "khi": "Xuống Sóc Trăng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sóc Trăng cũ còn nổi tiếng với hàng chục ngôi chùa Khmer rực rỡ như chùa Dơi, chùa Chén Kiểu cùng múa Rô băm và sân khấu Dù kê.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • Nghệ thuật Khmer",
+     "dong": [
+      "Chùa Khmer & Sân khấu Dù kê"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cù Lao Dung",
+     "lon": 106.18,
+     "lat": 9.62,
+     "span": 22.0,
+     "khi": "chùa Khmer"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và tại vùng biển Vĩnh Châu, Lễ hội Phước Biển của đồng bào Khmer mỗi năm mang đậm nét văn hóa tạ ơn thiên nhiên vùng cửa biển.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Cửa biển Vĩnh Châu",
+     "dong": [
+      "Lễ hội Phước Biển"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vĩnh Châu",
+     "lon": 105.98,
+     "lat": 9.33,
+     "span": 16.0,
+     "khi": "Vĩnh Châu"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Chợ nổi Cái Răng, nhà cổ Bình Thủy, đờn ca tài tử và lễ hội đua ghe Ngo. Một bản sắc miền Tây sống động quanh năm.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Bản sắc văn hóa Tây Đô"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Trong bốn tập Cần Thơ mới, bạn thích nhất du lịch, đặc sản, bất động sản hay văn hóa? Bình luận tỉnh tiếp theo nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Cần Thơ • Tập 4/4",
+     "dong": [
+      "Tỉnh nào tiếp theo?"
+     ]
+    }
+   ],
+   "nut": "Bình luận tỉnh tiếp theo!"
+  }
+ ],
+ "hook_khac": [
+  "Hàng chục chiếc ghe Ngo dài rẽ sóng cùng tiếng trống rộn rã: lễ hội lớn nhất miền Tây nay thuộc Cần Thơ mới.",
+  "Văn hóa chợ nổi Cái Răng, Đờn ca tài tử UNESCO và hàng chục ngôi chùa Khmer nay quy tụ chung một thành phố.",
+  "Kinh, Khmer và Hoa sống chan hòa tạo nên bản đồ văn hóa rực rỡ nhất của Cần Thơ mới."
+ ],
+ "can_doi_chieu": [
+  "Nghệ thuật Đờn ca tài tử Nam Bộ (UNESCO 2013); Văn hóa Chợ nổi Cái Răng, Lễ hội Oóc Om Bóc – Đua ghe Ngo, Nghệ thuật Dù kê – Rô băm, Lễ hội Phước Biển Vĩnh Châu, Đình Bình Thủy: di sản văn hóa phổ biến"
+ ],
+ "nguon": [
+  "https://ich.unesco.org (Nghệ thuật Đờn ca tài tử Nam Bộ – UNESCO 2013)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Cần Thơ, Hậu Giang, Sóc Trăng thành TP. Cần Thơ)"
+ ]
+}

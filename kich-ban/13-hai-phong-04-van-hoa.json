@@ -1,0 +1,326 @@
+{
+ "ma": 13,
+ "ten": "Hải Phòng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Bạch Đằng Giang hội tụ cùng Côn Sơn Kiếp Bạc và đất học xứ Đông)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "938": "chín trăm ba mươi tám",
+  "1288": "một nghìn hai trăm tám mươi tám"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Hào khí sông Bạch Đằng và non thiêng Côn Sơn Kiếp Bạc nay nằm chung trong một thành phố.",
+   "gan": [
+    {
+     "ten": "Sông Bạch Đằng",
+     "lon": 106.772,
+     "lat": 20.94,
+     "span": 16.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Hải Phòng mới • Tập 4/4",
+     "dong": [
+      "Bạch Đằng gặp Côn Sơn"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Văn hóa & Lịch sử",
+     "dong": [
+      "Đất cảng hội tụ đất học"
+     ],
+     "mau": "#ffd84a",
+     "khi": "nằm chung"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Trầm tích lịch sử",
+     "gt": "HÀO KHÍ ĐẤT BẮC",
+     "khi": "Côn Sơn"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Hải Phòng mới nối mạch văn hóa lừng lẫy từ Côn Sơn Kiếp Bạc, đất học xứ Đông ra sông Bạch Đằng, Vĩnh Bảo và bán đảo Đồ Sơn.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Từ đất học tới cửa biển"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Côn Sơn – Kiếp Bạc",
+     "lon": 106.334,
+     "lat": 21.1457,
+     "khi": "Côn Sơn",
+     "dx": -85,
+     "dy": -55
+    },
+    {
+     "ten": "Sông Bạch Đằng",
+     "lon": 106.772,
+     "lat": 20.94,
+     "khi": "Bạch Đằng",
+     "dx": 95,
+     "dy": -45
+    },
+    {
+     "ten": "Vĩnh Bảo – Đồ Sơn",
+     "lon": 106.4807,
+     "lat": 20.6871,
+     "khi": "Vĩnh Bảo",
+     "dx": -80,
+     "dy": 65
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Cửa biển Hải Phòng là nơi giao thoa giữa văn hóa làng chài vịnh Bắc Bộ với khí chất phóng khoáng, thẳng thắn của người đất cảng.",
+   "tieu_de": [
+    {
+     "nho": "Bản sắc cửa biển",
+     "dong": [
+      "Khí chất người đất cảng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Dọc Quốc lộ 5, cao tốc và Quốc lộ 10 là chuỗi di tích lịch sử, đền chùa và làng nghề truyền thống dày đặc bậc nhất đồng bằng sông Hồng.",
+   "tieu_de": [
+    {
+     "nho": "Hành lang di sản",
+     "dong": [
+      "Mạch văn hóa xứ Đông – đất cảng"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 5",
+     "khi": "Quốc lộ 5",
+     "ref": [
+      "QL.5",
+      "QL5"
+     ]
+    },
+    {
+     "nhan": "Cao tốc Hà Nội – Hải Phòng",
+     "khi": "cao tốc",
+     "ref": [
+      "CT.04",
+      "CT04"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 10",
+     "khi": "Quốc lộ 10",
+     "ref": [
+      "QL.10",
+      "QL10"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Gần bốn phẩy bảy triệu người dân Hải Phòng cũ và Hải Dương cũ vốn chung gốc xứ Đông xưa, nay lại quây quần dưới một mái nhà chung.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Chung một gốc xứ Đông xưa"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ nhất là dòng sông Bạch Đằng lịch sử, nơi Ngô Quyền năm 938 và Trần Hưng Đạo năm 1288 lập nên những chiến công vang dội ngàn đời.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • Hào khí ngàn năm",
+     "dong": [
+      "Dòng sông Bạch Đằng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sông Bạch Đằng",
+     "lon": 106.772,
+     "lat": 20.94,
+     "span": 16.0,
+     "khi": "Di sản thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về Chí Linh là khu di tích quốc gia đặc biệt Côn Sơn Kiếp Bạc, gắn liền với anh hùng dân tộc Trần Hưng Đạo và danh nhân văn hóa thế giới Nguyễn Trãi.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • Đất linh nhân kiệt",
+     "dong": [
+      "Côn Sơn – Kiếp Bạc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Côn Sơn – Kiếp Bạc",
+     "lon": 106.334,
+     "lat": 21.1457,
+     "span": 16.0,
+     "khi": "Về Chí Linh"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Hải Dương cũ vốn nổi danh là đất học xứ Đông với Văn Miếu Mao Điền, những làng tiến sĩ và truyền thống hiếu học kéo dài nhiều thế kỷ.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • Truyền thống khoa bảng",
+     "dong": [
+      "Đất học xứ Đông"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hải Dương cũ",
+     "lon": 106.3306,
+     "lat": 20.9331,
+     "span": 16.0,
+     "khi": "Hải Dương cũ"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuôi về Vĩnh Bảo là đền thờ Trạng Trình Nguyễn Bỉnh Khiêm, nơi lưu giữ dấu ấn của bậc đại hiền triết lỗi lạc thế kỷ mười sáu.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • Danh nhân đất cảng",
+     "dong": [
+      "Đền Trạng Trình Vĩnh Bảo"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vĩnh Bảo",
+     "lon": 106.4807,
+     "lat": 20.6871,
+     "span": 16.0,
+     "khi": "Xuôi về"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ra bán đảo Đồ Sơn là lễ hội chọi trâu truyền thống lâu đời, phản ánh tín ngưỡng cầu mùa và tinh thần thượng võ của cư dân miền biển.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • Tín ngưỡng miền biển",
+     "dong": [
+      "Lễ hội chọi trâu Đồ Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đồ Sơn",
+     "lon": 106.7857,
+     "lat": 20.7198,
+     "span": 15.0,
+     "khi": "Ra bán đảo"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Còn trong lòng nội đô là kiến trúc Nhà hát lớn hơn trăm năm tuổi cùng lễ hội Hoa Phượng Đỏ rực rỡ mỗi độ tháng năm về.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Biểu tượng phố cảng",
+     "dong": [
+      "Nhà hát lớn & Hoa Phượng Đỏ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Nhà hát lớn Hải Phòng",
+     "lon": 106.6818,
+     "lat": 20.8571,
+     "span": 13.0,
+     "khi": "trong lòng nội đô"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Bạch Đằng Giang, Côn Sơn Kiếp Bạc, đất học xứ Đông, Trạng Trình và Hoa Phượng Đỏ. Chiều sâu văn hóa đáng tự hào của Hải Phòng mới.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Hào khí xứ Đông & đất cảng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Nhắc đến văn hóa Hải Phòng mới, bạn tự hào nhất về Bạch Đằng Giang, Côn Sơn Kiếp Bạc hay lễ hội Hoa Phượng Đỏ? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Hải Phòng • Tập 4/4",
+     "dong": [
+      "Di sản nào khiến bạn tự hào nhất?"
+     ]
+    }
+   ],
+   "nut": "Bạch Đằng hay Côn Sơn?"
+  }
+ ],
+ "hook_khac": [
+  "Hai vùng đất từng chung gốc xứ Đông xưa nay hội tụ lại: một bên hào khí Bạch Đằng, một bên non thiêng Côn Sơn.",
+  "Trần Hưng Đạo, Nguyễn Trãi và Trạng Trình Nguyễn Bỉnh Khiêm: ba dấu ấn lịch sử lớn cùng hội tụ trên bản đồ Hải Phòng mới.",
+  "Từ đất học khoa bảng tới thành phố Hoa Phượng Đỏ, chiều sâu văn hóa của Hải Phòng mới dày hơn bạn tưởng."
+ ],
+ "can_doi_chieu": [
+  "Chiến thắng Bạch Đằng 938 và 1288, Khu di tích Côn Sơn – Kiếp Bạc, Văn Miếu Mao Điền, Đền Trạng Trình Nguyễn Bỉnh Khiêm (Vĩnh Bảo), Lễ hội chọi trâu Đồ Sơn, Nhà hát lớn Hải Phòng (xây dựng đầu thế kỷ 20): kiến thức lịch sử văn hóa phổ biến",
+  "Lưu ý nghe lại cách máy đọc năm 938 (nếu máy đọc nhầm có thể thêm vào từ điển doc)"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Hải Dương và Hải Phòng)",
+  "Di tích lịch sử văn hóa Hải Phòng và Hải Dương"
+ ]
+}

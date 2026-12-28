@@ -1,0 +1,308 @@
+{
+ "ma": 33,
+ "ten": "Cần Thơ",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Gạo ST25 + Bánh pía + Bún nước lèo + Cá thác lác)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "ST25": "ét tê hai mươi lăm"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Gạo ST25 ngon nhất thế giới, bánh pía Sóc Trăng và lẩu mắm Cần Thơ. Giờ cả ba ở chung một thành phố.",
+   "gan": [
+    {
+     "ten": "Sóc Trăng – Vùng gạo ST25",
+     "lon": 105.974,
+     "lat": 9.6,
+     "span": 15.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Cần Thơ mới • Tập 2/4",
+     "dong": [
+      "Tinh hoa ẩm thực Tây Đô"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Nay chung thành phố"
+     ],
+     "mau": "#ffd84a",
+     "khi": "cả ba"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Kho đặc sản sông Hậu",
+     "gt": "6 ĐẶC SẢN TRỨ DANH",
+     "khi": "bánh pía"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ ẩm thực Cần Thơ mới nối liền bến Ninh Kiều, vựa khóm Vị Thanh xuống vùng lúa thơm Sóc Trăng và hành tím Vĩnh Châu.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ ẩm thực",
+     "dong": [
+      "Từ miệt vườn tới biển mặn"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Ninh Kiều – Cái Răng",
+     "lon": 105.788,
+     "lat": 10.032,
+     "khi": "Ninh Kiều",
+     "dx": 115,
+     "dy": -55
+    },
+    {
+     "ten": "Vị Thanh",
+     "lon": 105.4576,
+     "lat": 9.7737,
+     "khi": "Vị Thanh",
+     "dx": -115,
+     "dy": 15
+    },
+    {
+     "ten": "Sóc Trăng – Vĩnh Châu",
+     "lon": 105.98,
+     "lat": 9.33,
+     "khi": "Sóc Trăng",
+     "dx": 115,
+     "dy": 75
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Đất giồng cát ven biển Vĩnh Châu và vùng bãi bồi Trần Đề cho ra củ hành tím thơm nồng cùng nguồn hải sản biển phong phú.",
+   "tieu_de": [
+    {
+     "nho": "Lộc biển và đất phù sa",
+     "dong": [
+      "Vùng nguyên liệu đặc trưng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Từ cầu Cần Thơ chạy dọc quốc lộ 1 xuống vùng ven biển, đặc sản sông nước miền Tây dễ dàng tỏa đi khắp cả nước.",
+   "tieu_de": [
+    {
+     "nho": "Kết nối tiêu thụ",
+     "dong": [
+      "Trục nông sản Tây Đô"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Cần Thơ cũ, Hậu Giang cũ và Sóc Trăng cũ về một, hợp nhất những món ngon biểu tượng nhất của vùng hạ lưu sông Hậu.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Ba kho đặc sản về một"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đầu tiên tại Cần Thơ cũ là lẩu mắm đậm đà ăn cùng hàng chục loại rau đồng, bánh cống giòn rụm và nem nướng Cái Răng.",
+   "vung": "Cần Thơ",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Cần Thơ cũ",
+     "dong": [
+      "Lẩu mắm & Bánh cống"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bến Ninh Kiều",
+     "lon": 105.788,
+     "lat": 10.032,
+     "span": 12.0,
+     "khi": "Đầu tiên"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuống Vị Thanh thuộc Hậu Giang cũ nổi danh khóm Cầu Đúc trồng trên đất phèn ngọt thanh, cùng chả cá thác lác dai ngon.",
+   "vung": "Hậu Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Hậu Giang cũ",
+     "dong": [
+      "Khóm Cầu Đúc & Cá thác lác"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vị Thanh",
+     "lon": 105.4576,
+     "lat": 9.7737,
+     "span": 15.0,
+     "khi": "Xuống Vị Thanh"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ở vùng Ngã Bảy còn có bưởi năm roi, cam sành trù phú và những vườn cây ăn trái sai trĩu dọc các tuyến kênh.",
+   "vung": "Hậu Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Vùng Ngã Bảy",
+     "dong": [
+      "Trái cây miệt vườn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ngã Bảy",
+     "lon": 105.82,
+     "lat": 9.815,
+     "span": 13.0,
+     "khi": "Ngã Bảy"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sang Sóc Trăng cũ là quê hương gạo ST25 từng đoạt giải gạo ngon nhất thế giới, hạt cơm mềm dẻo thơm mùi lá dứa.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • Sóc Trăng cũ",
+     "dong": [
+      "Gạo ST25 trứ danh"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sóc Trăng",
+     "lon": 105.974,
+     "lat": 9.6,
+     "span": 15.0,
+     "khi": "Sang Sóc Trăng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cũng ngay tại Sóc Trăng là bánh pía sầu riêng thơm béo, lạp xưởng Vũng Thơm và tô bún nước lèo đậm hương mắm bò hóc.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Đặc sản trứ danh",
+     "dong": [
+      "Bánh pía & Bún nước lèo"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cù Lao Dung – Sóc Trăng",
+     "lon": 106.18,
+     "lat": 9.62,
+     "span": 22.0,
+     "khi": "Sóc Trăng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và về vùng ven biển Vĩnh Châu nổi danh hành tím trồng trên giồng cát, củ chắc thơm nồng được ưa chuộng khắp miền Nam.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Ven biển Vĩnh Châu",
+     "dong": [
+      "Hành tím Vĩnh Châu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vĩnh Châu",
+     "lon": 105.98,
+     "lat": 9.33,
+     "span": 16.0,
+     "khi": "Vĩnh Châu"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Lẩu mắm Ninh Kiều, cá thác lác Vị Thanh, gạo ST25, bánh pía và bún nước lèo. Một bản đồ ẩm thực no nê bậc nhất miền Tây.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Kho ẩm thực Tây Đô"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Về Cần Thơ mới, bạn thích ăn lẩu mắm, bún nước lèo hay bánh pía sầu riêng nhất? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Cần Thơ • Tập 2/4",
+     "dong": [
+      "Bạn thích món nào nhất?"
+     ]
+    }
+   ],
+   "nut": "Lẩu mắm, bún nước lèo hay bánh pía?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng ăn hủ tiếu ghe Cái Răng, trưa ăn lẩu cá thác lác, chiều mua bánh pía Sóc Trăng. Tất cả trong Cần Thơ mới.",
+  "Quê hương gạo ST25 ngon nhất thế giới nay đã nằm ngay trong bản đồ thành phố Cần Thơ mới.",
+  "Lẩu mắm, bánh cống, khóm Cầu Đúc và bún nước lèo: bạn đã ăn hết mấy món của Cần Thơ mới?"
+ ],
+ "can_doi_chieu": [
+  "Gạo ST25 đạt giải Gạo ngon nhất thế giới năm 2019 và 2023; lẩu mắm, bánh cống, nem nướng Cái Răng, khóm Cầu Đúc, cá thác lác Hậu Giang, bánh pía, bún nước lèo, hành tím Vĩnh Châu: đặc sản phổ biến"
+ ],
+ "nguon": [
+  "Đặc sản ẩm thực truyền thống Cần Thơ cũ, Hậu Giang cũ và Sóc Trăng cũ",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Cần Thơ, Hậu Giang, Sóc Trăng thành TP. Cần Thơ)"
+ ]
+}

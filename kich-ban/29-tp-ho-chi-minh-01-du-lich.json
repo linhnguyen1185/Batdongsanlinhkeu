@@ -1,0 +1,325 @@
+{
+ "ma": 29,
+ "ten": "TP. Hồ Chí Minh",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Đi tắm biển không ra khỏi thành phố)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Đi tắm biển Vũng Tàu mà vẫn chưa ra khỏi Thành phố Hồ Chí Minh. Đây là bản đồ du lịch siêu đô thị mới.",
+   "gan": [
+    {
+     "ten": "Biển Vũng Tàu",
+     "lon": 107.08,
+     "lat": 10.345,
+     "span": 15.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "TP. Hồ Chí Minh mới • Tập 1/4",
+     "dong": [
+      "Tắm biển ngay trong thành phố"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "6 điểm phải đến"
+     ],
+     "mau": "#ffd84a",
+     "khi": "siêu đô thị"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Hành trình siêu đô thị",
+     "gt": "6 TỌA ĐỘ VÀNG",
+     "khi": "Thành phố"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Siêu đô thị mới trải từ lõi Sài Gòn, qua rừng ngập mặn Cần Giờ, ra biển Vũng Tàu – Hồ Tràm tới đặc khu Côn Đảo.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "Từ trung tâm ra đảo xanh"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Trung tâm Sài Gòn",
+     "lon": 106.698,
+     "lat": 10.773,
+     "khi": "Sài Gòn",
+     "dx": -125,
+     "dy": -55
+    },
+    {
+     "ten": "Rừng Cần Giờ",
+     "lon": 106.87,
+     "lat": 10.51,
+     "khi": "Cần Giờ",
+     "dx": -120,
+     "dy": 65
+    },
+    {
+     "ten": "Vũng Tàu – Hồ Tràm",
+     "lon": 107.08,
+     "lat": 10.345,
+     "khi": "Vũng Tàu",
+     "dx": 135,
+     "dy": 45
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Bờ biển kéo dài từ Cần Giờ qua Vũng Tàu tới Hồ Tràm – Bình Châu, biến thành phố thành điểm nghỉ dưỡng biển cực gần.",
+   "tieu_de": [
+    {
+     "nho": "Cung đường biển mới",
+     "dong": [
+      "Cần Giờ – Vũng Tàu – Hồ Tràm"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 13, quốc lộ 51 và quốc lộ 1 nối thẳng từ khu bắc xuống trung tâm rồi tỏa ra các bãi biển chỉ trong một buổi sáng.",
+   "tieu_de": [
+    {
+     "nho": "Di chuyển nhanh chóng",
+     "dong": [
+      "Trục kết nối xuyên đô thị"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 13",
+     "khi": "Quốc lộ 13",
+     "ref": [
+      "QL.13",
+      "QL13"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 51",
+     "khi": "quốc lộ 51",
+     "ref": [
+      "QL.51",
+      "QL51"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Bình Dương cũ, Bà Rịa – Vũng Tàu cũ và Thành phố Hồ Chí Minh cũ về một, nối liền du lịch đô thị, sinh thái rừng và biển đảo.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Đô thị gặp rừng và biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng một là lõi trung tâm Sài Gòn bên sông Sài Gòn với chợ Bến Thành, phố đi bộ và nhịp sống không ngủ.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Nhịp sống không ngủ",
+     "dong": [
+      "Trung tâm Sài Gòn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bến Thành – Sài Gòn",
+     "lon": 106.698,
+     "lat": 10.773,
+     "span": 12.0,
+     "khi": "Chặng một"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng hai về phía nam là rừng ngập mặn Cần Giờ, khu dự trữ sinh quyển thế giới đầu tiên của Việt Nam.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Lá phổi xanh UNESCO",
+     "dong": [
+      "Rừng ngập mặn Cần Giờ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Rừng Cần Giờ",
+     "lon": 106.87,
+     "lat": 10.51,
+     "span": 24.0,
+     "khi": "Chặng hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng ba lên phía tây bắc là địa đạo Củ Chi, hệ thống đường hầm lịch sử nổi tiếng thu hút đông đảo khách quốc tế.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Kỳ quan lòng đất",
+     "dong": [
+      "Địa đạo Củ Chi"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Địa đạo Củ Chi",
+     "lon": 106.5291,
+     "lat": 11.063,
+     "span": 16.0,
+     "khi": "Chặng ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng bốn sang Bà Rịa – Vũng Tàu cũ là phố biển Vũng Tàu với tượng Chúa Kitô, mũi Nghinh Phong và Bãi Sau lộng gió.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • Biển ngay sát đô thị",
+     "dong": [
+      "Phố biển Vũng Tàu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vũng Tàu",
+     "lon": 107.08,
+     "lat": 10.345,
+     "span": 15.0,
+     "khi": "Chặng bốn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đi thêm dọc bờ biển là Hồ Tràm và suối khoáng nóng Bình Châu, thiên đường nghỉ dưỡng giữa rừng nguyên sinh và biển xanh.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Nghỉ dưỡng ven biển",
+     "dong": [
+      "Hồ Tràm – Bình Châu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hồ Tràm",
+     "lon": 107.4357,
+     "lat": 10.4705,
+     "span": 18.0,
+     "khi": "Đi thêm"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và xa ngoài khơi là đặc khu Côn Đảo, quần đảo mang vẻ đẹp hoang sơ cùng giá trị lịch sử thiêng liêng bậc nhất.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Đặc khu ngoài khơi",
+     "dong": [
+      "Đặc khu Côn Đảo"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Côn Đảo",
+     "lon": 106.61,
+     "lat": 8.69,
+     "span": 20.0,
+     "khi": "ngoài khơi",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Phố thị sầm uất, rừng sinh quyển, bãi biển Hồ Tràm và Côn Đảo. Một siêu đô thị có đủ mọi trải nghiệm du lịch.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết du lịch",
+     "dong": [
+      "Siêu đô thị đủ rừng và biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Cuối tuần ở Thành phố Hồ Chí Minh mới, bạn chọn Cần Giờ, Vũng Tàu hay Côn Đảo? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi TP.HCM • Tập 1/4",
+     "dong": [
+      "Bạn chọn nơi nào?"
+     ]
+    }
+   ],
+   "nut": "Cần Giờ, Vũng Tàu hay Côn Đảo?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng cà phê Bến Thành, trưa tắm biển Vũng Tàu, vẫn chưa rời khỏi Thành phố Hồ Chí Minh mới.",
+  "Thành phố đông dân nhất Việt Nam nay có cả rừng sinh quyển, suối khoáng nóng lẫn quần đảo Côn Đảo.",
+  "Bạn đã đi hết sáu tọa độ du lịch đỉnh nhất của siêu đô thị 14 triệu dân này chưa?"
+ ],
+ "can_doi_chieu": [
+  "Rừng ngập mặn Cần Giờ là Khu dự trữ sinh quyển thế giới đầu tiên của Việt Nam (UNESCO 2000)",
+  "Đặc khu Côn Đảo thuộc TP. Hồ Chí Minh theo Nghị quyết 202/2025/QH15; Địa đạo Củ Chi, Vũng Tàu, Hồ Tràm – Bình Châu: điểm du lịch phổ biến"
+ ],
+ "nguon": [
+  "https://vnexpress.net/cam-nang-du-lich-can-gio-4673430.html",
+  "Nghị quyết 202/2025/QH15 (hợp nhất TP.HCM, Bình Dương, Bà Rịa – Vũng Tàu)"
+ ]
+}

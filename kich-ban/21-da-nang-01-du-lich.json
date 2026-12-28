@@ -1,0 +1,334 @@
+{
+ "ma": 21,
+ "ten": "Đà Nẵng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Hai di sản thế giới + Bán đảo + Đảo xanh)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Hai di sản thế giới, một bán đảo xanh và một quần đảo. Tất cả nay nằm gọn trong Đà Nẵng mới.",
+   "gan": [
+    {
+     "ten": "Bán đảo Sơn Trà",
+     "lon": 108.27,
+     "lat": 16.11,
+     "span": 16.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Đà Nẵng mới • Tập 1/4",
+     "dong": [
+      "Hai di sản một thành phố"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "6 điểm phải đến"
+     ],
+     "mau": "#ffd84a",
+     "khi": "Đà Nẵng mới"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Cung đường di sản",
+     "gt": "6 TỌA ĐỘ VÀNG",
+     "khi": "bán đảo"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Đà Nẵng mới trải dài từ bán đảo Sơn Trà, qua núi Bà Nà, phố cổ Hội An, thánh địa Mỹ Sơn ra tới Cù Lao Chàm.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "Từ đỉnh núi ra đảo xanh"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Sơn Trà – Bà Nà",
+     "lon": 108.27,
+     "lat": 16.11,
+     "khi": "Sơn Trà",
+     "dx": 115,
+     "dy": -60
+    },
+    {
+     "ten": "Mỹ Sơn",
+     "lon": 108.124,
+     "lat": 15.764,
+     "khi": "Hội An",
+     "dx": -125,
+     "dy": 45
+    },
+    {
+     "ten": "Hội An – Cù Lao Chàm",
+     "lon": 108.52,
+     "lat": 15.95,
+     "khi": "Mỹ Sơn",
+     "ngoai": true,
+     "dx": 120,
+     "dy": 65
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Bờ biển trải dài từ vịnh Đà Nẵng, qua bãi biển Mỹ Khê, An Bàng xuống tới vùng biển hoang sơ phía nam.",
+   "tieu_de": [
+    {
+     "nho": "Cung đường biển đẹp",
+     "dong": [
+      "Từ vịnh Đà Nẵng xuống Chu Lai"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và đường sắt chạy dọc bờ biển, còn quốc lộ 14B dẫn thẳng lên miền núi phía tây.",
+   "tieu_de": [
+    {
+     "nho": "Di chuyển thuận tiện",
+     "dong": [
+      "Trục du lịch xuyên thành phố"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Đường sắt",
+     "khi": "đường sắt",
+     "sat": true
+    },
+    {
+     "nhan": "Quốc lộ 14B",
+     "khi": "quốc lộ 14B",
+     "ref": [
+      "QL.14B",
+      "QL14B"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Quảng Nam cũ và Đà Nẵng cũ về một, nối liền thành phố biển hiện đại với hai di sản văn hóa thế giới nổi tiếng.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Hành lang di sản liền mạch"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng một là bán đảo Sơn Trà, lá phổi xanh vươn ra biển ôm trọn thành phố bên sông Hàn và bãi biển Mỹ Khê.",
+   "vung": "Đà Nẵng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Đà Nẵng cũ",
+     "dong": [
+      "Bán đảo Sơn Trà"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sơn Trà",
+     "lon": 108.27,
+     "lat": 16.11,
+     "span": 16.0,
+     "khi": "Chặng một"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng hai lên đỉnh Bà Nà bốn mùa mát lạnh phía tây, và ghé cụm núi đá vôi Ngũ Hành Sơn ngay sát bờ biển.",
+   "vung": "Đà Nẵng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Trên núi xuống hang",
+     "dong": [
+      "Bà Nà – Ngũ Hành Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bà Nà",
+     "lon": 108.052,
+     "lat": 16.0127,
+     "span": 16.0,
+     "khi": "Chặng hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng ba xuống Quảng Nam cũ là phố cổ Hội An, di sản văn hóa thế giới từ năm 1999 rực rỡ ánh đèn lồng bên sông Hoài.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • UNESCO 1999",
+     "dong": [
+      "Phố cổ Hội An"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Phố cổ Hội An",
+     "lon": 108.328,
+     "lat": 15.877,
+     "span": 12.0,
+     "khi": "Chặng ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng bốn vào sâu trong thung lũng núi là thánh địa Mỹ Sơn, quần thể đền tháp Chăm cổ cũng được UNESCO ghi danh năm 1999.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • UNESCO 1999",
+     "dong": [
+      "Thánh địa Mỹ Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thánh địa Mỹ Sơn",
+     "lon": 108.124,
+     "lat": 15.764,
+     "span": 13.0,
+     "khi": "Chặng bốn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng năm ra khơi gần bờ là Cù Lao Chàm, khu dự trữ sinh quyển thế giới nổi tiếng với nước biển trong vắt và san hô.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Khu sinh quyển",
+     "dong": [
+      "Cù Lao Chàm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cù Lao Chàm",
+     "lon": 108.52,
+     "lat": 15.95,
+     "span": 16.0,
+     "khi": "Chặng năm",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và vươn xa nhất ngoài Biển Đông là đặc khu Hoàng Sa thiêng liêng thuộc thành phố Đà Nẵng.",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Biển đảo tiền tiêu",
+     "dong": [
+      "Đặc khu Hoàng Sa"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hoàng Sa",
+     "lon": 110.6,
+     "lat": 16.3,
+     "span": 900.0,
+     "khi": "Biển Đông",
+     "ngoai": true,
+     "xa": true,
+     "an": true,
+     "nghieng": 0,
+     "xoay": 0
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Bán đảo xanh, đỉnh núi mây, hai di sản thế giới và biển đảo. Một cung đường du lịch khó đâu sánh bằng.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết du lịch",
+     "dong": [
+      "Thủ phủ du lịch miền Trung"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đến Đà Nẵng mới, bạn ghé biển Sơn Trà, phố cổ Hội An hay Cù Lao Chàm trước? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Đà Nẵng • Tập 1/4",
+     "dong": [
+      "Bạn chọn nơi nào?"
+     ]
+    }
+   ],
+   "nut": "Sơn Trà, Hội An hay Cù Lao Chàm?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng tắm biển Mỹ Khê, trưa ăn trưa ở Hội An, chiều vào thánh địa Mỹ Sơn. Tất cả vẫn là Đà Nẵng mới.",
+  "Thành phố duy nhất ở Việt Nam gom trọn hai di sản văn hóa thế giới UNESCO ngay trong cùng một bản đồ.",
+  "Bạn nghĩ Đà Nẵng chỉ có cầu Rồng và biển Mỹ Khê? Bây giờ bản đồ du lịch đã rộng tới tận núi Ngọc Linh."
+ ],
+ "can_doi_chieu": [
+  "Phố cổ Hội An và Khu đền tháp Mỹ Sơn được UNESCO ghi danh năm 1999; Cù Lao Chàm – Hội An là Khu dự trữ sinh quyển thế giới (UNESCO 2009)",
+  "Đặc khu Hoàng Sa thuộc TP. Đà Nẵng theo Nghị quyết 202/2025/QH15"
+ ],
+ "nguon": [
+  "https://baovanhoa.vn/van-hoa/hoi-an-my-son-26-nam-duoc-cong-nhan-di-san-van-hoa-the-gioi-185551.html",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Quảng Nam và Đà Nẵng thành TP. Đà Nẵng)"
+ ]
+}

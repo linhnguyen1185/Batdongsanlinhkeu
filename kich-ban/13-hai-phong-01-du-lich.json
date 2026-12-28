@@ -1,0 +1,326 @@
+{
+ "ma": 13,
+ "ten": "Hải Phòng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Thành phố du lịch từ di sản Cát Bà tới đất thiêng Côn Sơn)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "UNESCO": "iu nét cô"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Quần đảo di sản thế giới Cát Bà và núi thiêng Côn Sơn nay nằm chung một thành phố.",
+   "gan": [
+    {
+     "ten": "Quần đảo Cát Bà",
+     "lon": 107.02,
+     "lat": 20.78,
+     "span": 22.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Hải Phòng mới • Tập 1/4",
+     "dong": [
+      "Cát Bà gặp Côn Sơn"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Du lịch biển đảo & tâm linh",
+     "dong": [
+      "Trọn vịnh Bắc Bộ một cung"
+     ],
+     "mau": "#ffd84a",
+     "khi": "chung một"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Điểm nhấn 2023",
+     "gt": "DI SẢN THẾ GIỚI",
+     "khi": "di sản"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Trên bản đồ Hải Phòng mới, du khách đi một mạch từ non thiêng Côn Sơn qua nội đô phố cảng ra thẳng Đồ Sơn và đảo Cát Bà.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "Từ non thiêng ra biển đảo"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Côn Sơn – Kiếp Bạc",
+     "lon": 106.334,
+     "lat": 21.1457,
+     "khi": "Côn Sơn",
+     "dx": -90,
+     "dy": -55
+    },
+    {
+     "ten": "Đồ Sơn",
+     "lon": 106.7857,
+     "lat": 20.7198,
+     "khi": "Đồ Sơn",
+     "dx": -70,
+     "dy": 65
+    },
+    {
+     "ten": "Quần đảo Cát Bà",
+     "lon": 107.02,
+     "lat": 20.78,
+     "khi": "ra thẳng",
+     "dx": 110,
+     "dy": -15
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Dải ven biển vịnh Bắc Bộ mở ra hàng trăm đảo đá vôi kỳ vĩ, vịnh Lan Hạ xanh ngọc và hai đặc khu biển đảo Cát Hải, Bạch Long Vĩ.",
+   "tieu_de": [
+    {
+     "nho": "Cửa ngõ vịnh Bắc Bộ",
+     "dong": [
+      "Vịnh Lan Hạ & đảo đá vôi"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc Hà Nội Hải Phòng, Quốc lộ 5 và Quốc lộ 10 biến thành phố cảng thành tâm điểm du lịch cuối tuần của miền Bắc.",
+   "tieu_de": [
+    {
+     "nho": "Kết nối siêu nhanh",
+     "dong": [
+      "Cao tốc – Quốc lộ 5 & 10"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc Hà Nội – Hải Phòng",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.04",
+      "CT04"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 5",
+     "khi": "Quốc lộ 5",
+     "ref": [
+      "QL.5",
+      "QL5"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 10",
+     "khi": "Quốc lộ 10",
+     "ref": [
+      "QL.10",
+      "QL10"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Từ năm 2025, Hải Dương cũ và Hải Phòng cũ về chung một thành phố trực thuộc trung ương, ghép du lịch tâm linh với du lịch biển đảo.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Hải Phòng cũ + Hải Dương cũ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng một là quần đảo Cát Bà và vịnh Lan Hạ, nơi cùng vịnh Hạ Long được UNESCO công nhận di sản thiên nhiên thế giới năm 2023.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Di sản thế giới",
+     "dong": [
+      "Quần đảo Cát Bà – Lan Hạ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Quần đảo Cát Bà",
+     "lon": 107.02,
+     "lat": 20.78,
+     "span": 22.0,
+     "khi": "Chặng một"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng hai là bán đảo Đồ Sơn bên bờ biển với những bãi tắm lâu đời, rừng thông xanh và di tích bến tàu không số K15.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Bán đảo ven biển",
+     "dong": [
+      "Đồ Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đồ Sơn",
+     "lon": 106.7857,
+     "lat": 20.7198,
+     "span": 15.0,
+     "khi": "Chặng hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng ba vào lõi nội đô Hồng Bàng với Nhà hát lớn cổ kính, phố hoa phượng đỏ và những chuyến tàu khám phá ẩm thực nức tiếng.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Phố cảng hoa phượng",
+     "dong": [
+      "Trung tâm Hồng Bàng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Nhà hát lớn Hải Phòng",
+     "lon": 106.6818,
+     "lat": 20.8571,
+     "span": 13.0,
+     "khi": "Chặng ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng bốn sang Chí Linh của Hải Dương cũ là quần thể Côn Sơn Kiếp Bạc giữa rừng thông cổ thụ, điểm du lịch sinh thái và tâm linh hàng đầu.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • Non thiêng đất Bắc",
+     "dong": [
+      "Côn Sơn – Kiếp Bạc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Côn Sơn – Kiếp Bạc",
+     "lon": 106.334,
+     "lat": 21.1457,
+     "span": 16.0,
+     "khi": "Chặng bốn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng năm về vùng Thanh Hà yên bình mùa hè, trải nghiệm miệt vườn vải thiều trĩu quả và sông nước đồng bằng trù phú.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Miệt vườn Bắc Bộ",
+     "dong": [
+      "Vùng vải thiều Thanh Hà"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thanh Hà",
+     "lon": 106.4262,
+     "lat": 20.8982,
+     "span": 16.0,
+     "khi": "Chặng năm"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và vươn ra giữa vịnh Bắc Bộ là đặc khu Bạch Long Vĩ, hòn đảo tiền tiêu hoang sơ mang vẻ đẹp hùng vĩ của biển cả.",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Đảo tiền tiêu",
+     "dong": [
+      "Đặc khu Bạch Long Vĩ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bạch Long Vĩ",
+     "lon": 107.73,
+     "lat": 20.133,
+     "span": 14.0,
+     "khi": "giữa vịnh Bắc Bộ",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Cát Bà, Đồ Sơn, nội đô hoa phượng đỏ, Côn Sơn Kiếp Bạc và Bạch Long Vĩ. Một cung du lịch đủ cả biển, đảo lẫn núi rừng.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết du lịch",
+     "dong": [
+      "Biển đảo di sản & non thiêng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đến Hải Phòng mới, bạn đi vịnh Lan Hạ Cát Bà, Đồ Sơn hay Côn Sơn trước? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Hải Phòng • Tập 1/4",
+     "dong": [
+      "Bạn chọn chặng nào trước?"
+     ]
+    }
+   ],
+   "nut": "Cát Bà, Đồ Sơn hay Côn Sơn?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng vãn cảnh rừng thông Côn Sơn, chiều chèo thuyền giữa vịnh Lan Hạ Cát Bà ngay trong một thành phố.",
+  "Thành phố duy nhất miền Bắc có cả di sản thiên nhiên thế giới lẫn đảo tiền tiêu giữa vịnh Bắc Bộ.",
+  "Không chỉ có food tour nội đô, Hải Phòng mới giờ có trọn cung du lịch từ đồng bằng tới đảo xa."
+ ],
+ "can_doi_chieu": [
+  "Vịnh Hạ Long – Quần đảo Cát Bà được UNESCO ghi danh Di sản Thiên nhiên Thế giới năm 2023; Côn Sơn – Kiếp Bạc, Đồ Sơn, đặc khu Cát Hải và Bạch Long Vĩ: kiến thức địa lý du lịch phổ biến",
+  "Lưu ý nghe lại cách máy đọc tên riêng: UNESCO, K15"
+ ],
+ "nguon": [
+  "https://whc.unesco.org/en/decisions/8740",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Hải Dương và Hải Phòng)"
+ ]
+}

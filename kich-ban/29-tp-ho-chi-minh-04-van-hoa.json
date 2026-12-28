@@ -1,0 +1,326 @@
+{
+ "ma": 29,
+ "ten": "TP. Hồ Chí Minh",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Văn hóa 300 năm Sài Gòn – Nghề sơn mài – Côn Đảo)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Phố thị hơn ba trăm năm, làng sơn mài truyền thống và hòn đảo lịch sử thiêng liêng. Tất cả nay ở Thành phố Hồ Chí Minh mới.",
+   "gan": [
+    {
+     "ten": "Bến Thành – Sài Gòn",
+     "lon": 106.698,
+     "lat": 10.773,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "TP. Hồ Chí Minh mới • Tập 4/4",
+     "dong": [
+      "Ký ức ba trăm năm"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Hội tụ trong siêu đô thị"
+     ],
+     "mau": "#ffd84a",
+     "khi": "Tất cả"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Chiều sâu Nam Bộ",
+     "gt": "6 DI SẢN ĐẶC SẮC",
+     "khi": "lịch sử"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ văn hóa siêu đô thị mới nối liền làng nghề đất Thủ, địa đạo Củ Chi, lõi di sản Sài Gòn tới lễ hội biển Vũng Tàu và Côn Đảo.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ di sản",
+     "dong": [
+      "Từ đất Thủ tới Côn Đảo"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Làng nghề Thủ Dầu Một",
+     "lon": 106.66,
+     "lat": 10.99,
+     "khi": "đất Thủ",
+     "dx": -115,
+     "dy": -65
+    },
+    {
+     "ten": "Di sản Sài Gòn",
+     "lon": 106.698,
+     "lat": 10.773,
+     "khi": "Sài Gòn",
+     "dx": -130,
+     "dy": 45
+    },
+    {
+     "ten": "Vũng Tàu",
+     "lon": 107.08,
+     "lat": 10.345,
+     "khi": "Vũng Tàu",
+     "dx": 125,
+     "dy": 55
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vùng ven biển Cần Giờ và Vũng Tàu nổi tiếng với lễ hội Nghinh Ông cầu ngư rộn ràng mỗi mùa thu, đậm bản sắc ngư dân phương Nam.",
+   "tieu_de": [
+    {
+     "nho": "Lễ hội vùng biển",
+     "dong": [
+      "Lễ hội Nghinh Ông"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 13, quốc lộ 51 và quốc lộ 1 kết nối mạch lịch sử từ đất thép Củ Chi, làng nghề truyền thống tới các di tích ven biển.",
+   "tieu_de": [
+    {
+     "nho": "Hành trình di sản",
+     "dong": [
+      "Nối liền ký ức phương Nam"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 13",
+     "khi": "Quốc lộ 13",
+     "ref": [
+      "QL.13",
+      "QL13"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 51",
+     "khi": "quốc lộ 51",
+     "ref": [
+      "QL.51",
+      "QL51"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Bình Dương cũ, Bà Rịa – Vũng Tàu cũ và Thành phố Hồ Chí Minh cũ về một, nối liền mạch văn hóa giao thương, nghệ thuật và lịch sử hào hùng.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Mạch văn hóa Đông Nam Bộ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ nhất là quần thể kiến trúc trăm năm giữa lõi Sài Gòn như Dinh Độc Lập, Bưu điện trung tâm, Chợ Bến Thành và văn hóa Chợ Lớn.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • Sài Gòn – Gia Định",
+     "dong": [
+      "Kiến trúc & Chợ Lớn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Trung tâm Sài Gòn",
+     "lon": 106.698,
+     "lat": 10.773,
+     "span": 12.0,
+     "khi": "Di sản thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Phía tây bắc là Di tích quốc gia đặc biệt địa đạo Củ Chi, biểu tượng bất khuất của vùng đất thép thành đồng.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • Đất thép thành đồng",
+     "dong": [
+      "Địa đạo Củ Chi"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Địa đạo Củ Chi",
+     "lon": 106.5291,
+     "lat": 11.063,
+     "span": 16.0,
+     "khi": "Phía tây bắc"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuyên suốt cả vùng còn là nghệ thuật Đờn ca tài tử Nam Bộ được UNESCO ghi danh năm 2013, cùng lễ hội Nghinh Ông Cần Giờ.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • UNESCO 2013",
+     "dong": [
+      "Đờn ca tài tử & Cần Giờ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cần Giờ",
+     "lon": 106.95,
+     "lat": 10.41,
+     "span": 20.0,
+     "khi": "Xuyên suốt"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lên vùng Thủ Dầu Một thuộc Bình Dương cũ nổi tiếng với làng nghề sơn mài Tương Bình Hiệp, gốm sứ Lái Thiêu và lễ hội chùa Bà Thiên Hậu.",
+   "vung": "Bình Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • Bình Dương cũ",
+     "dong": [
+      "Sơn mài & Chùa Bà Thiên Hậu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thủ Dầu Một",
+     "lon": 106.66,
+     "lat": 10.99,
+     "span": 16.0,
+     "khi": "Lên vùng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về Vũng Tàu thuộc Bà Rịa – Vũng Tàu cũ có di tích Bạch Dinh trăm tuổi, đình Thắng Tam và lễ hội Nghinh Ông rực rỡ ven biển.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • Phố biển Vũng Tàu",
+     "dong": [
+      "Bạch Dinh & Đình Thắng Tam"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vũng Tàu",
+     "lon": 107.08,
+     "lat": 10.345,
+     "span": 15.0,
+     "khi": "Về Vũng Tàu"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và ngoài khơi là Khu di tích quốc gia đặc biệt Nhà tù Côn Đảo cùng nghĩa trang Hàng Dương, địa chỉ đỏ thiêng liêng của cả dân tộc.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Địa chỉ đỏ thiêng liêng",
+     "dong": [
+      "Di tích Côn Đảo"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Côn Đảo",
+     "lon": 106.61,
+     "lat": 8.69,
+     "span": 20.0,
+     "khi": "ngoài khơi",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Kiến trúc Sài Gòn, đất thép Củ Chi, làng sơn mài đất Thủ và Côn Đảo thiêng liêng. Chiều sâu văn hóa của siêu đô thị năng động nhất nước.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Di sản sống phương Nam"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Trong bốn tập Thành phố Hồ Chí Minh mới, bạn thích nhất du lịch, đặc sản, bất động sản hay văn hóa? Bình luận tỉnh tiếp theo nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi TP.HCM • Tập 4/4",
+     "dong": [
+      "Tỉnh nào tiếp theo?"
+     ]
+    }
+   ],
+   "nut": "Bình luận tỉnh tiếp theo!"
+  }
+ ],
+ "hook_khac": [
+  "Không chỉ là siêu đô thị 14 triệu dân năng động nhất nước, nơi đây còn giữ hàng loạt di tích quốc gia đặc biệt.",
+  "Từ Đờn ca tài tử UNESCO, làng sơn mài đất Thủ tới địa chỉ đỏ Côn Đảo — tất cả đều thuộc TP.HCM mới.",
+  "Đi hết sáu biểu tượng lịch sử và văn hóa lớn nhất của siêu đô thị Thành phố Hồ Chí Minh mới."
+ ],
+ "can_doi_chieu": [
+  "Nghệ thuật Đờn ca tài tử Nam Bộ được UNESCO ghi danh năm 2013; Dinh Độc Lập, Địa đạo Củ Chi, Nhà tù Côn Đảo là Di tích quốc gia đặc biệt",
+  "Làng sơn mài Tương Bình Hiệp, gốm Lái Thiêu, Lễ hội chùa Bà Thiên Hậu, Lễ hội Nghinh Ông Cần Giờ và Thắng Tam Vũng Tàu, Bạch Dinh: di sản văn hóa phổ biến"
+ ],
+ "nguon": [
+  "https://ich.unesco.org (Nghệ thuật Đờn ca tài tử Nam Bộ – UNESCO 2013)",
+  "Di tích quốc gia đặc biệt Dinh Độc Lập, Địa đạo Củ Chi, Nhà tù Côn Đảo",
+  "Nghị quyết 202/2025/QH15 (hợp nhất TP.HCM, Bình Dương, Bà Rịa – Vũng Tàu)"
+ ]
+}

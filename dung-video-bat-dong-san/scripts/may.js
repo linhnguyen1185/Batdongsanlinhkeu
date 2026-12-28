@@ -52,9 +52,9 @@ const v3=c=>c[0]=='r'?c.match(/\d+/g).slice(0,3).map(x=>x/255):[1,3,5].map(i=>pa
 function vedat(o){G.viewport(0,0,W,H);G.clearColor(.02,.04,.07,1);G.clear(G.COLOR_BUFFER_BIT|G.DEPTH_BUFFER_BIT);G.enable(G.BLEND);G.blendFunc(G.SRC_ALPHA,G.ONE_MINUS_SRC_ALPHA);
  for(const k of['e','f','r','u'])G.uniform3fv(L(k),K[k]);G.uniform1f(L('dist'),K.d);G.uniform1f(L('exg'),EXG*(o.noi??1));G.uniform1f(L('dim'),o.dim);G.uniform1f(L('hyp'),o.hyp);G.uniform1f(L('xam'),o.xam);G.uniform1f(L('sang'),o.sang??1);G.uniform3fv(L('tint'),[...v3(MAU[0]),...v3(MAU[1]),...v3(MAU[2])]);G.uniform3fv(L('ta'),o.ta);
  ['sat','cao','mat','ct'].forEach((n,i)=>G.uniform1i(L(n),i));const T=(i,t)=>{G.activeTexture(G.TEXTURE0+i);G.bindTexture(G.TEXTURE_2D,t)};T(1,TX.cao);T(2,TX.mat);const ct=o.ct||GAN[0]||'vung';T(3,TX[ct]);G.uniform4fv(L('CB'),BB[ct]);G.uniform1f(L('cta'),o.cta||0);
- G.disable(G.DEPTH_TEST);G.uniform1f(L('vung'),0);G.bindVertexArray(LP.v);for(const n of['vn','rong']){if(n=='rong'&&K.span>900)continue;T(0,TX[n]);G.uniform4fv(L('B'),BB[n]);G.uniform1f(L('off'),0);G.drawElements(G.TRIANGLES,LP.n,G.UNSIGNED_INT,0)}
+ G.disable(G.DEPTH_TEST);G.uniform1f(L('vung'),0);G.bindVertexArray(LP.v);for(const n of['vn','rong']){if(n=='rong'&&(o.vung_tat||K.span>900))continue;T(0,TX[n]);G.uniform4fv(L('B'),BB[n]);G.uniform1f(L('off'),0);G.drawElements(G.TRIANGLES,LP.n,G.UNSIGNED_INT,0)}
  if(o.ct&&o.ngoai&&o.cta>0){G.uniform1f(L('dim'),0);G.uniform1f(L('xam'),0);T(0,TX[o.ct]);G.uniform4fv(L('B'),BB[o.ct]);G.drawElements(G.TRIANGLES,LP.n,G.UNSIGNED_INT,0);G.uniform1f(L('dim'),o.dim);G.uniform1f(L('xam'),o.xam)}
- if(K.span<900){G.enable(G.DEPTH_TEST);G.uniform1f(L('vung'),1);T(0,TX.vung);G.uniform4fv(L('B'),BB.vung);G.bindVertexArray(LV.v);G.drawElements(G.TRIANGLES,LV.n,G.UNSIGNED_INT,0)}}
+ if(!o.vung_tat&&K.span<900){G.enable(G.DEPTH_TEST);G.uniform1f(L('vung'),1);T(0,TX.vung);G.uniform4fv(L('B'),BB.vung);G.bindVertexArray(LV.v);G.drawElements(G.TRIANGLES,LV.n,G.UNSIGNED_INT,0)}}
 // ---- lớp 2D
 const cv=document.getElementById('c');cv.width=W;cv.height=H;const g=cv.getContext('2d'),FN='-apple-system,"SF Pro Display","Helvetica Neue","Be Vietnam Pro","Segoe UI","Noto Sans",Arial';
 const P=(l,b,dz=0)=>{const[x,y]=X(l,b);return chieu(x,y,cao(l,b)*EXG*NOI/1000+dz)};

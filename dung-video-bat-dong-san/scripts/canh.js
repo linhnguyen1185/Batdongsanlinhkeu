@@ -2,8 +2,10 @@
 const MAU=['#4aa3ff','#22e0b8','#ff6a4d'],VANG='#ffd84a',NEON='#5fe3ff',MD=['#6dff8e','#ff5a7a',VANG,'#ffffff','#c77bff'],MG=['#5b8cff','#c77bff','#7be04a','#ffa13d','#ff5a7a','#22e0b8','#ffd84a'];
 Object.assign(HH.cu_tam||{},KB.tam_cu||{}); // tam_cu: dời tên tỉnh cũ khi đè nhau
 const CU=Object.keys(HH.cu),TINHKHAC=HH.vn.filter(v=>v.m!=KB.ma),CN=KB.canh.length,ANH=KB.canh.flatMap(c=>(c.anh||[]).map(a=>a.tep));
+const VN_MAP=Object.fromEntries(HH.vn.map(v=>[String(v.m),v.p])),VN_PROVS=HH.vn.filter(v=>v.m!='hs'&&v.m!='ts');
 const GAN=[];KB.canh.forEach((c,i)=>(c.gan||[]).forEach((g,j)=>{g.span??=14;g.id='gan'+(i+1)+'_'+j;if(g.span<=45&&!(HH.gan_trong||[]).includes(g.id))GAN.push(g.id)}));
 const dem=(i,o,mac)=>o.khi?at(i,o.khi):mac??C0(i)+.4,co=(i,p)=>{try{return at(i,p)}catch{return null}};
+const TO_TINH=KB.canh.flatMap((c,q)=>(c.to_tinh||[]).map((o,j)=>({o,q,i:q+1,ma:String(o.ma),m:o.mau||MG[j%7],s:dem(q+1,o,C0(q+1)+.3+j*.5),e:C1(q+1)+.2})));
 // chỉ tô tỉnh cũ ở mở đầu khi lời gọi tên từ hai tỉnh cũ (tránh nhầm tỉnh mới với tỉnh cũ trùng tên)
 const NHIEU=i=>CU.filter(k=>co(i,k)!=null).length>1;
 const hien=(t,a,b,f=.6)=>cua(t,a,b,f),khungcua=R=>{const q=R.flat();return[Math.min(...q.map(p=>p[0])),Math.min(...q.map(p=>p[1])),Math.max(...q.map(p=>p[0])),Math.max(...q.map(p=>p[1]))]};
@@ -19,6 +21,7 @@ function tuthe(c,i){if(c.may)return[...c.may,...[0,0,0].slice(0,5-c.may.length)]
   case'lop':{const b=vungcua(c);return b?[...cg(b),Math.min(FIT*1.05,Math.max(FIT*.34,vua(b)*(c.vung?1:1.15))),42,i%2?10:-12]:f(.85,42,-8)}}
  return f(1,34,0)}
 KB.canh.forEach((c,q)=>{const i=q+1,a=C0(i),z=C1(i),D=z-a,vao=q?a+Math.min(1.6,D*.4):0;
+ if(KB.toan_quoc&&!q&&KB.hook_manh){const p=tuthe(c,q);key(0,[p[0],p[1],p[2]*1.22,10,-12]);key(.75,p);key(Math.max(1.2,z-.1),lech(p,.93,5,1.05));return}
  if(c.hinh=='mo_dau'){const bay=c.bay?at(i,c.bay)-.1:a+(q?Math.min(2.2,D*.5):Math.min(1.7,D*.35));key(q?a+Math.min(1.5,D*.33):0,q?VNB:VNA);key(bay,VNB);if(D-(bay-a)>2.6){key(bay+1.9,[...CT0,FIT*1.06,28,0]);key(z,[...CT0,FIT*1.0,34,-5])}else key(z+.5,[...CT0,FIT*1.03,30,0]);return}
  const G=(c.gan||[]).map(g=>({g,t:dem(i,g,a)})).sort((x,y)=>x.t-y.t),p=tuthe(c,q);
  if(c.hinh=='can_canh'||(G.length&&G[0].t<a+2.2)){}else{key(vao,p);key(G.length?G[0].t-.15:z-.15,lech(p,.94,q%2?7:-7,1.08))}
@@ -41,7 +44,7 @@ const NG=[];const mauvung=c=>c.vung?MAU[CU.indexOf(c.vung)]:c._m;let sl=0;const 
 KB.canh.forEach((c,q)=>{if(c.hinh=='lop'){const k=c.lop??c.vung??(c.tieu_de?.[0]?.nho||q);if(!daVung.includes(k))daVung.push(k);c._l=daVung.indexOf(k)+1;c._m=MAU[(c._l-1)%3]}});
 function rong(s,f){g.font=f;return g.measureText(s).width}
 function dat_nhan(){KB.canh.forEach((c,q)=>{const i=q+1,m=mauvung(c)||'#ff8a2b',b=C1(i)+(i<CN?.15:9);
-  const L=[...(c.ghim||[]).map(o=>({o,q:[o.lon,o.lat],s:o.ten,phu:o.phu,m:o.mau||m,t:dem(i,o,C0(i)+1.2)})),...(c.duong||[]).filter(d=>!d.an).map((d,j)=>({o:d,q:d.diem||diemgiua(d.nhan),s:d.nhan,m:mau(d.mau||MD[j%5],-.35),t:dem(i,d)+.6}))].filter(x=>x.q&&x.t!=null);
+  const L=[...(c.ghim||[]).map(o=>({o,q:[o.lon,o.lat],s:o.ten,phu:o.phu,m:o.mau||m,t:dem(i,o,C0(i)+1.2)})),...(c.to_tinh||[]).filter(o=>o.ten&&o.lon!=null).map((o,j)=>({o,q:[o.lon,o.lat],s:o.ten,phu:o.phu,m:o.mau||MG[j%7],t:dem(i,o,C0(i)+.3+j*.5)})),...(c.duong||[]).filter(d=>!d.an).map((d,j)=>({o:d,q:d.diem||diemgiua(d.nhan),s:d.nhan,m:mau(d.mau||MD[j%5],-.35),t:dem(i,d)+.6}))].filter(x=>x.q&&x.t!=null);
   const GA=(c.gan||[]).map(o=>({o,q:[o.lon,o.lat],s:o.ten,phu:o.phu,m:o.mau||m,t:dem(i,o,C0(i))+(q?.75:.1),gan:1})).sort((x,y)=>x.t-y.t);
   GA.forEach((x,j)=>x.b=j<GA.length-1?GA[j+1].t-.6:b);const cat=GA.length&&(c.hinh!='can_canh')?GA[0].t-.3:b;L.forEach(x=>x.b=x.t<cat?Math.max(cat,x.t+.8):b);
   const da=[],diem=[];for(const x of[...L,...GA].filter(x=>!x.o.an)){const tm=Math.min(x.b-.4,Math.max(x.t+.9,C0(i)+1.8)),cam=may(tm);NOI=noi(cam[2]);datMay(cam);const p=P(...x.q),n=Math.max(rong(x.s,`800 42px ${FN}`),x.phu?rong(x.phu,`600 27px ${FN}`):0)+62,h=x.phu?104:72;let best=null;const du=c.thanh||c.so?1090:1400;
@@ -73,7 +76,31 @@ function lop1(t,c,i){const a=C0(i),b=C1(i)+(i<CN?.1:9),m=mauvung(c)||{do_cao:'#f
  if(c.hinh=='mo_dau'&&NHIEU(i)&&K.span<600)tencu(t,44,'',k=>{const s=co(i,k);return s==null?null:Math.max(s,a)},b+.4);
  if(c.hinh=='tong_ket'&&!c.nhan)tencu(t,42,'cũ',(k,j)=>a+.6+j*.2,b);
  if(c.hinh=='keu_goi'){const n=co(i,c.khi_nut||'Bình luận')??C1(i)-2,u=seg(t,n,.3);if(u>0){const s=1+.045*Math.sin((t-n)*7);g.save();g.translate(540,1245);g.scale(s*u,s*u);g.shadowColor='#ff2f55';g.shadowBlur=40;g.fillStyle='#ff2f55';RR(-380,-58,760,116,58);g.fill();g.shadowBlur=0;g.strokeStyle='#fff';g.lineWidth=4;g.stroke();g.restore();T((c.nut||'Bình luận cho mình').toUpperCase(),540,1247,46,{a:u,sh:2,max:690})}}}
-function ve(t){const cam=may(t);NOI=noi(cam[2]);datMay(cam);const c=K.span;
+function ve_toan_quoc(t){const cam=may(t);NOI=0;datMay(cam);
+ vedat({dim:.48,hyp:0,xam:.14,ta:[0,0,0],sang:1.05,noi:0,vung_tat:true});
+ g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.drawImage(gc,0,0);
+ let q=g.createLinearGradient(0,0,0,470);q.addColorStop(0,'rgba(2,7,13,.84)');q.addColorStop(1,'rgba(2,7,13,0)');g.fillStyle=q;g.fillRect(0,0,W,470);q=g.createLinearGradient(0,1120,0,H);q.addColorStop(0,'rgba(2,7,13,0)');q.addColorStop(.5,'rgba(2,7,13,.74)');q.addColorStop(1,'rgba(2,7,13,.96)');g.fillStyle=q;g.fillRect(0,1120,W,800);
+ const allP=VN_PROVS.flatMap(v=>v.p);
+ duong(allP,{c:'#5fe3ff',w:12,glow:0,a:.18,dong:true});
+ duong(allP,{c:'rgba(120,230,255,.45)',w:1.8,glow:0,a:.9,dong:true,fill:'rgba(7,18,30,.48)'});
+ if(t<C1(1)+.35){const cut=lerp(24.0,7.5,ez((t-.12)/2.3)),y=P(107,cut)[1];g.save();g.beginPath();g.rect(0,0,W,y);g.clip();duong(allP,{c:'#ffd84a',w:3.2,glow:18,a:.85*cua(t,.05,C1(1)+.3,.35),dong:true,fill:'rgba(255,180,60,.16)'});g.restore()}
+ const finU=t>=C0(CN)-.2?seg(t,C0(CN)-.1,.6):0;
+ if(finU>0){VN_PROVS.forEach((v,idx)=>{const col=MG[idx%7];duong(v.p,{c:col,w:3.2,glow:14,a:finU*.9,dong:true,fill:mau(col,-.2).replace('rgb','rgba').replace(')',',.42)')})})}
+ else{
+  const activeSet=new Set();
+  for(const x of TO_TINH){if(t>=x.s&&t<=x.e+.15)activeSet.add(x.ma)}
+  for(const x of TO_TINH){if(t>x.e&&x.i>=3&&!activeSet.has(x.ma)){const R=VN_MAP[x.ma];if(R)duong(R,{c:'#7deeff',w:2.2,glow:6,a:.85,dong:true,fill:'rgba(48,185,245,.26)'})}}
+  for(const x of TO_TINH){if(t>=x.s&&t<=x.e+.2){const R=VN_MAP[x.ma],u=cua(t,x.s,x.e+.2,.28);if(R&&u>0){duong(R,{c:'#ffffff',gc:x.m,w:4.5,glow:22,a:u,dong:true,fill:mau(x.m,-.15).replace('rgb','rgba').replace(')',',.58)')});if(x.o.lon!=null){const p=P(x.o.lon,x.o.lat),w=(t*1.2)%1;g.save();g.globalAlpha=u*(1-w);g.strokeStyle=x.m;g.lineWidth=5;g.beginPath();g.arc(p[0],p[1],10+w*52,0,7);g.stroke();g.restore()}}}}
+ }
+ for(const id of['hs','ts']){const R=VN_MAP[id];if(R)duong(R,{c:'#ff5a7a',w:3,glow:14,a:.95,dong:true,fill:'#ff5a7a'})}
+ const phs=P(112,17.45),pts=P(114.3,12.2);
+ if(phs[0]>60&&phs[0]<W-60&&phs[1]>320&&phs[1]<1400)T('QĐ. Hoàng Sa',phs[0],phs[1],24,{a:.95,w:700,gl:'#ff5a7a'});
+ if(pts[0]>60&&pts[0]<W-60&&pts[1]>320&&pts[1]<1400)T('QĐ. Trường Sa',pts[0],pts[1],24,{a:.95,w:700,gl:'#ff5a7a'});
+ KB.canh.forEach((s,q)=>{if(t>C0(q+1)-1&&t<C1(q+1)+1)lop1(t,s,q+1)});
+ for(const n of NG)ghim(t,n.t,n.b,n.q,n.s,n.m,n.dx,n.dy,n.phu);
+ if(KB.hook_manh&&t>=.48&&t<=.85){const fl=Math.exp(-14*(t-.48))*.24;g.save();g.globalAlpha=fl;g.fillStyle='#ffe8a3';g.fillRect(0,0,W,H);g.restore()}
+ phude(t);T('Ảnh vệ tinh: Sentinel-2 cloudless 2016, EOX (dữ liệu Copernicus) • Ranh giới 34 tỉnh/thành (2025)',540,1890,18,{w:500,a:.6,sh:3})}
+function ve(t){if(KB.toan_quoc){ve_toan_quoc(t);return}const cam=may(t);NOI=noi(cam[2]);datMay(cam);const c=K.span;
  const hyp=Math.max(0,...KB.canh.map((s,q)=>s.hinh=='do_cao'?hien(t,C0(q+1)+.4,C1(q+1)+.5,.8):0));
  const tt=CU.map((k,j)=>Math.max(0,...KB.canh.map((s,q)=>{const i=q+1,a=C0(i),b=C1(i);if(s.hinh=='gop')return .62*hien(t,a+.2,b+.4);if(s.hinh=='tong_ket')return .55*hien(t,a+.3,b+.3);if(s.hinh=='lop'&&s.vung==k)return .5*hien(t,a+.2,s.gan?.length?Math.max(a+1.2,dem(i,s.gan[0],a)):b);if(s.hinh=='mo_dau'){const m=NHIEU(i)?co(i,k):null;return m==null?0:.55*hien(t,m,b+.6,.3)}return 0})));while(tt.length<3)tt.push(0);
  let ct=null,cta=0;KB.canh.forEach((s,q)=>(s.gan||[]).forEach((o,j)=>{if(!GAN.includes(o.id))return;const G=s.gan,a=q||j?dem(q+1,o,C0(q+1))+.2:-2,b=G[j+1]?dem(q+1,G[j+1])+.8:C1(q+1)+.8,u=hien(t,a,b,.5);if(u>cta)[ct,cta]=[o.id,u]}));let ngoai=false;if(ct){const b=BB[ct],v=BB.vung,m=[(b[0]+b[2])/2,(b[1]+b[3])/2];ngoai=m[0]<v[0]||m[0]>v[2]||m[1]>v[1]||m[1]<v[3]}

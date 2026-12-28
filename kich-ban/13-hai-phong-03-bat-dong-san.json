@@ -1,0 +1,325 @@
+{
+ "ma": 13,
+ "ten": "Hải Phòng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (BĐS siêu đô thị cảng gần 4,7 triệu dân, dòng tiền tụ về 4 cực)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Gần bốn phẩy bảy triệu dân trong siêu đô thị cảng biển lớn nhất miền Bắc. Dòng tiền bất động sản tụ về đúng bốn cực này.",
+   "gan": [
+    {
+     "ten": "Cảng Lạch Huyện",
+     "lon": 106.91,
+     "lat": 20.8,
+     "span": 18.0,
+     "ngoai": true
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Hải Phòng mới • Tập 3/4",
+     "dong": [
+      "Siêu đô thị cảng miền Bắc"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bất động sản dòng tiền",
+     "dong": [
+      "Chỉ đúng 4 cực này"
+     ],
+     "mau": "#ffd84a",
+     "khi": "tụ về"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Tâm điểm đô thị hóa",
+     "gt": "4 CỰC DÒNG TIỀN",
+     "khi": "Dòng tiền"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Trên bản đồ Hải Phòng mới nổi bật bốn cực lớn: trung tâm Thủy Nguyên Hồng Bàng, cảng Lạch Huyện Đình Vũ, đô thị Hải Dương cũ và Cát Bà.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đô thị hóa",
+     "dong": [
+      "Bốn cực tăng trưởng lớn"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Hải Dương cũ",
+     "lon": 106.3306,
+     "lat": 20.9331,
+     "khi": "Hải Dương cũ",
+     "dx": -115,
+     "dy": -40
+    },
+    {
+     "ten": "Thủy Nguyên – Hồng Bàng",
+     "lon": 106.6748,
+     "lat": 20.918,
+     "khi": "Thủy Nguyên",
+     "dx": -15,
+     "dy": -65
+    },
+    {
+     "ten": "Đình Vũ – Lạch Huyện",
+     "lon": 106.91,
+     "lat": 20.8,
+     "khi": "Lạch Huyện",
+     "dx": 110,
+     "dy": 55,
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Hệ thống cảng nước sâu Lạch Huyện đón tàu container siêu lớn đi thẳng quốc tế biến dải ven biển thành cửa ngõ xuất nhập khẩu số một miền Bắc.",
+   "tieu_de": [
+    {
+     "nho": "Lợi thế tuyệt đối",
+     "dong": [
+      "Cảng nước sâu quốc tế"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc Hà Nội Hải Phòng, Quốc lộ 5 và Quốc lộ 10 kết nối trọn vẹn cụm công nghiệp đất liền ra thẳng cảng biển và sân bay Cát Bi.",
+   "tieu_de": [
+    {
+     "nho": "Hạ tầng dẫn dòng vốn",
+     "dong": [
+      "Đủ 5 loại hình giao thông"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc Hà Nội – Hải Phòng",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.04",
+      "CT04"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 5",
+     "khi": "Quốc lộ 5",
+     "ref": [
+      "QL.5",
+      "QL5"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 10",
+     "khi": "Quốc lộ 10",
+     "ref": [
+      "QL.10",
+      "QL10"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Hải Phòng cũ và Hải Dương cũ hợp nhất, kết nối hoàn hảo hậu phương khu công nghiệp rộng lớn với cảng biển quốc tế. Trung tâm đặt ở Thủy Nguyên.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Trung tâm hành chính Thủy Nguyên"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ nhất là trung tâm hành chính mới Thủy Nguyên phía bắc sông Cấm. Quy hoạch đô thị hiện đại giúp khu vực này dẫn sóng đô thị hóa mạnh nhất thành phố.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Trung tâm hành chính mới",
+     "dong": [
+      "Bắc sông Cấm – Thủy Nguyên"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thủy Nguyên",
+     "lon": 106.6748,
+     "lat": 20.918,
+     "span": 14.0,
+     "khi": "Cực thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay bên kia sông là lõi nội đô Hồng Bàng và phố cổ Hải Phòng cũ, nơi mật độ dân cư, tài chính và dịch vụ thương mại giữ dòng tiền cho thuê cực ổn định.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Lõi thương mại truyền thống",
+     "dong": [
+      "Nội đô Hồng Bàng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hồng Bàng",
+     "lon": 106.6818,
+     "lat": 20.8571,
+     "span": 12.0,
+     "khi": "Ngay bên kia"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ hai là khu kinh tế Đình Vũ Cát Hải và cảng Lạch Huyện. Mật độ nhà máy công nghệ cao và cảng biển hút hàng chục nghìn chuyên gia ở thực.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Công nghiệp & Cảng biển",
+     "dong": [
+      "Đình Vũ – Cát Hải – Lạch Huyện"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đình Vũ",
+     "lon": 106.7518,
+     "lat": 20.8425,
+     "span": 16.0,
+     "khi": "Cực thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ ba là đô thị trung tâm Hải Dương cũ nằm dọc Quốc lộ 5 và cao tốc về Hà Nội. Đây là thủ phủ công nghiệp vệ tinh với nhu cầu nhà ở rất lớn.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 3 • Hậu phương công nghiệp",
+     "dong": [
+      "Đô thị Hải Dương cũ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hải Dương cũ",
+     "lon": 106.3306,
+     "lat": 20.9331,
+     "span": 16.0,
+     "khi": "Cực thứ ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ tư là trục du lịch biển đảo Cát Bà và Đồ Sơn, khai thác mạnh dòng khách du lịch miền Bắc và quốc tế quanh năm.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Đô thị du lịch biển",
+     "dong": [
+      "Cát Bà – Đồ Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Quần đảo Cát Bà",
+     "lon": 107.02,
+     "lat": 20.78,
+     "span": 22.0,
+     "khi": "Cực thứ tư"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Còn các vùng đồng bằng thuần nông xa trục khu công nghiệp có thanh khoản chậm hơn, đòi hỏi nhà đầu tư luôn bám sát nơi có việc làm thật.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Nguyên tắc dòng tiền",
+     "dong": [
+      "Bám sát cảng & khu công nghiệp"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Chí Linh",
+     "lon": 106.39,
+     "lat": 21.14,
+     "span": 18.0,
+     "khi": "thuần nông"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Thủy Nguyên Hồng Bàng, Đình Vũ Lạch Huyện, trục công nghiệp Hải Dương cũ và biển đảo Cát Bà. Bốn đầu tàu của Hải Phòng mới.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết bất động sản",
+     "dong": [
+      "Bốn cực dòng tiền Hải Phòng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Xét về dòng tiền và đô thị hóa ở Hải Phòng mới, bạn chọn Thủy Nguyên, Đình Vũ hay trục Hải Dương cũ? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Hải Phòng • Tập 3/4",
+     "dong": [
+      "Bạn chọn cực nào?"
+     ]
+    }
+   ],
+   "nut": "Thủy Nguyên, Đình Vũ, Hải Dương?"
+  }
+ ],
+ "hook_khac": [
+  "Thành phố trực thuộc trung ương gần 4,7 triệu dân hội tụ đủ cảng nước sâu, sân bay và đại công trường công nghiệp miền Bắc.",
+  "Thủy Nguyên làm trung tâm mới, Hải Dương cũ làm hậu phương công nghiệp. Bản đồ bất động sản Hải Phòng đã bước sang trang mới.",
+  "Đừng dàn trải vốn. Ở Hải Phòng mới, dòng tiền thật chỉ hội tụ mạnh nhất ở bốn cực đô thị và công nghiệp này."
+ ],
+ "can_doi_chieu": [
+  "Trung tâm hành chính Hải Phòng mới đặt tại Thủy Nguyên (dân số ~4,66 triệu người theo bảng 34-tinh-thanh.csv); Khu kinh tế Đình Vũ – Cát Hải, cảng nước sâu Lạch Huyện, sân bay Cát Bi là hạ tầng hiện hữu",
+  "Nội dung mang tính phân tích không gian đô thị và hạ tầng, không phải khuyến nghị đầu tư hay cam kết sinh lời"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Hải Dương và Hải Phòng, trung tâm tại Thủy Nguyên)",
+  "https://vneconomy.vn/dien-mao-moi-cua-sieu-do-thi-hai-phong-sau-sap-nhap-voi-hai-duong.htm"
+ ]
+}

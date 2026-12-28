@@ -1,0 +1,315 @@
+{
+ "ma": 25,
+ "ten": "Đắk Lắk",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (BĐS tỉnh Tây Nguyên lần đầu có biển, dòng tiền tụ về 4 cực)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Hơn ba phẩy ba triệu dân, nối thẳng Tây Nguyên ra Biển Đông. Dòng tiền bất động sản tụ về đúng bốn cực này.",
+   "gan": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "span": 15.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Đắk Lắk mới • Tập 3/4",
+     "dong": [
+      "Tây Nguyên mở lối ra biển"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bất động sản dòng tiền",
+     "dong": [
+      "Chỉ đúng 4 cực này"
+     ],
+     "mau": "#ffd84a",
+     "khi": "tụ về"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Tâm điểm đô thị hóa",
+     "gt": "4 CỰC DÒNG TIỀN",
+     "khi": "Dòng tiền"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Trên bản đồ Đắk Lắk mới nổi bật bốn cực lớn: lõi Buôn Ma Thuột, đô thị biển Tuy Hòa, khu kinh tế Nam Phú Yên và vịnh Sông Cầu.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đô thị hóa",
+     "dong": [
+      "Hai đầu tàu rừng và biển"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "khi": "Buôn Ma Thuột",
+     "dx": -115,
+     "dy": -55
+    },
+    {
+     "ten": "Tuy Hòa – Nam Phú Yên",
+     "lon": 109.2992,
+     "lat": 13.095,
+     "khi": "Tuy Hòa",
+     "dx": 115,
+     "dy": 45
+    },
+    {
+     "ten": "Sông Cầu",
+     "lon": 109.2236,
+     "lat": 13.4621,
+     "khi": "Nam Phú Yên",
+     "dx": 105,
+     "dy": -55
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Lần đầu tiên trung tâm Tây Nguyên có mặt tiền biển dài cùng cửa ngõ cảng biển và sân bay ven biển để xuất thẳng hàng hóa.",
+   "tieu_de": [
+    {
+     "nho": "Động lực mới",
+     "dong": [
+      "Cửa ngõ biển của Tây Nguyên"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 29 kết nối trực tiếp hai cực đông tây, gặp đường Hồ Chí Minh và hai sân bay Buôn Ma Thuột cùng Tuy Hòa.",
+   "tieu_de": [
+    {
+     "nho": "Hạ tầng dẫn dòng vốn",
+     "dong": [
+      "Hai sân bay – Trục đông tây"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 29",
+     "khi": "Quốc lộ 29",
+     "ref": [
+      "QL.29",
+      "QL29"
+     ]
+    },
+    {
+     "nhan": "Đường Hồ Chí Minh",
+     "khi": "đường Hồ Chí Minh",
+     "ref": [
+      "QL.14",
+      "QL14"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Khi Phú Yên cũ hợp nhất với Đắk Lắk cũ, trung tâm hành chính đặt ở Buôn Ma Thuột, tạo trục kinh tế hai cực rõ rệt.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Trung tâm đặt tại Buôn Ma Thuột"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ nhất là lõi đô thị Buôn Ma Thuột. Là trung tâm hành chính, thương mại và dịch vụ lớn nhất Tây Nguyên, nơi đây giữ sức cầu ở thực rất chắc.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Trung tâm hành chính",
+     "dong": [
+      "Lõi đô thị Buôn Ma Thuột"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "span": 14.0,
+     "khi": "Cực thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Bám sát phía đông Buôn Ma Thuột là vùng Krông Pắc, trung tâm nông sản chế biến và đô thị vệ tinh hưởng lợi trực tiếp từ lực lan tỏa của trung tâm tỉnh.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đô thị vệ tinh",
+     "dong": [
+      "Hành lang Krông Pắc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Krông Pắc",
+     "lon": 108.2951,
+     "lat": 12.6872,
+     "span": 16.0,
+     "khi": "Bám sát"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ hai là đô thị biển Tuy Hòa, trung tâm cũ của Phú Yên với bãi biển chạy dọc nội đô, hạ tầng đồng bộ và sân bay sát thành phố.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Đô thị biển trung tâm",
+     "dong": [
+      "Nội đô biển Tuy Hòa"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tuy Hòa",
+     "lon": 109.2992,
+     "lat": 13.095,
+     "span": 14.0,
+     "khi": "Cực thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ ba nằm ngay phía nam Tuy Hòa là khu kinh tế Nam Phú Yên, định hướng công nghiệp, cảng biển và dịch vụ logistics đón hàng từ Tây Nguyên xuống.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 3 • Công nghiệp & Cảng biển",
+     "dong": [
+      "Khu kinh tế Nam Phú Yên"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Nam Phú Yên",
+     "lon": 109.3368,
+     "lat": 13.048,
+     "span": 16.0,
+     "khi": "Cực thứ ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ tư ở phía đông bắc là đô thị vịnh Sông Cầu, nổi bật với dịch vụ du lịch nghỉ dưỡng và kinh tế biển sôi động dọc trục duyên hải.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Đô thị du lịch vịnh",
+     "dong": [
+      "Vịnh biển Sông Cầu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sông Cầu",
+     "lon": 109.2236,
+     "lat": 13.4621,
+     "span": 15.0,
+     "khi": "Cực thứ tư"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngoài ra, trục du lịch Gành Đá Đĩa tới Mũi Điện đóng vai trò vệ tinh dịch vụ, nhưng dòng tiền ổn định nhất vẫn tập trung ở các lõi đô thị và khu kinh tế.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Nguyên tắc chọn lọc",
+     "dong": [
+      "Ưu tiên lõi dân cư & việc làm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Gành Đá Đĩa",
+     "lon": 109.293,
+     "lat": 13.352,
+     "span": 16.0,
+     "khi": "trục du lịch"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Buôn Ma Thuột, đô thị biển Tuy Hòa, Nam Phú Yên và Sông Cầu. Bốn cực đô thị hóa dẫn dắt dòng tiền Đắk Lắk mới.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết bất động sản",
+     "dong": [
+      "Bốn cực dòng tiền Đắk Lắk"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Xét về dòng tiền và đô thị hóa ở Đắk Lắk mới, bạn chọn Buôn Ma Thuột, Tuy Hòa hay Nam Phú Yên? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Đắk Lắk • Tập 3/4",
+     "dong": [
+      "Bạn chọn cực nào?"
+     ]
+    }
+   ],
+   "nut": "Buôn Ma Thuột hay Tuy Hòa?"
+  }
+ ],
+ "hook_khac": [
+  "Một tỉnh Tây Nguyên nay có tới hai sân bay và mặt tiền Biển Đông. Bất động sản Đắk Lắk mới đã đổi hoàn toàn cuộc chơi.",
+  "Buôn Ma Thuột giữ lõi hành chính, Tuy Hòa giữ cửa biển. Đâu là cực hút dòng tiền mạnh hơn?",
+  "Đừng mua đất theo tin đồn. Ở Đắk Lắk mới, dòng tiền thật chỉ chảy về bốn cực đô thị và kinh tế này."
+ ],
+ "can_doi_chieu": [
+  "Đắk Lắk mới có 2 sân bay (Buôn Ma Thuột và Tuy Hòa), Khu kinh tế Nam Phú Yên và trung tâm hành chính đặt tại Buôn Ma Thuột theo Nghị quyết 202/2025/QH15",
+  "Nội dung mang tính phân tích không gian đô thị và hạ tầng, không phải khuyến nghị đầu tư hay cam kết sinh lời"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Phú Yên và Đắk Lắk, trung tâm tại Buôn Ma Thuột)",
+  "Bảng 34-tinh-thanh.csv của skill (dân số ~3,35 triệu người)"
+ ]
+}

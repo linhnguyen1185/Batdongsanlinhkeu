@@ -1,0 +1,316 @@
+{
+ "ma": 25,
+ "ten": "Đắk Lắk",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Bản đồ ẩm thực từ cà phê đại ngàn đến mắt cá ngừ đại dương)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "robusta": "rô bút ta"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Sáng nhâm nhi cà phê Buôn Ma Thuột, tối ăn mắt cá ngừ đại dương. Cả hai nay chung một bản đồ.",
+   "gan": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "span": 16.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Đắk Lắk mới • Tập 2/4",
+     "dong": [
+      "Sáng cà phê, tối cá ngừ"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Đặc sản vùng miền",
+     "dong": [
+      "Hương núi quyện vị biển"
+     ],
+     "mau": "#ffd84a",
+     "khi": "nay chung"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Hai miền vị giác",
+     "gt": "ĐẠI NGÀN & BIỂN",
+     "khi": "mắt cá ngừ"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Đặc sản Đắk Lắk mới trải dài từ thủ phủ cà phê, vựa sầu riêng Krông Pắc tới cảng cá Tuy Hòa và vịnh Sông Cầu.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Bốn vùng hương vị trứ danh"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "khi": "thủ phủ",
+     "dx": -120,
+     "dy": -55
+    },
+    {
+     "ten": "Krông Pắc",
+     "lon": 108.2951,
+     "lat": 12.6872,
+     "khi": "Krông Pắc",
+     "dx": 20,
+     "dy": 60
+    },
+    {
+     "ten": "Tuy Hòa – Sông Cầu",
+     "lon": 109.2992,
+     "lat": 13.095,
+     "khi": "Tuy Hòa",
+     "dx": 115,
+     "dy": -35
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vùng biển Phú Yên cũ là một trong những cái nôi nghề câu cá ngừ đại dương, tôm hùm và sò huyết đầm nước lợ.",
+   "tieu_de": [
+    {
+     "nho": "Sản vật Biển Đông",
+     "dong": [
+      "Cá ngừ đại dương & hải sản"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Theo Quốc lộ 29 và đường Hồ Chí Minh, nông sản cao nguyên gặp hải sản miền biển trên cùng bàn tiệc Đắk Lắk mới.",
+   "tieu_de": [
+    {
+     "nho": "Hành lang vị giác",
+     "dong": [
+      "Giao thoa hai miền sản vật"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 29",
+     "khi": "Quốc lộ 29",
+     "ref": [
+      "QL.29",
+      "QL29"
+     ]
+    },
+    {
+     "nhan": "Đường Hồ Chí Minh",
+     "khi": "đường Hồ Chí Minh",
+     "ref": [
+      "QL.14",
+      "QL14"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Đắk Lắk cũ góp vị đậm của đất đỏ bazan. Phú Yên cũ góp vị ngọt mặn mòi của cá biển, bánh hỏi và cơm gà.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Đất đỏ bazan + Biển Phú Yên"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Món đầu tiên không thể thiếu là cà phê robusta Buôn Ma Thuột, đậm hương đất đỏ cùng bát bún đỏ trứ danh phố núi.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Thủ phủ cà phê",
+     "dong": [
+      "Cà phê & Bún đỏ phố núi"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "lon": 108.04,
+     "lat": 12.675,
+     "span": 16.0,
+     "khi": "Món đầu tiên"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về Buôn Đôn là gà nướng than hồng ăn kèm cơm lam dẻo thơm và muối sả ớt xanh cay nồng hương rừng.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Hương vị đại ngàn",
+     "dong": [
+      "Gà nướng & Cơm lam Buôn Đôn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Buôn Đôn",
+     "lon": 107.712,
+     "lat": 12.8786,
+     "span": 18.0,
+     "khi": "Về Buôn Đôn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sang phía đông Buôn Ma Thuột là Krông Pắc, vùng trái cây nổi tiếng với những vườn sầu riêng thơm béo và bơ sáp đất đỏ.",
+   "vung": "Đắk Lắk",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Vựa trái cây",
+     "dong": [
+      "Sầu riêng & Bơ sáp Krông Pắc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Krông Pắc",
+     "lon": 108.2951,
+     "lat": 12.6872,
+     "span": 16.0,
+     "khi": "Sang phía đông"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuống Tuy Hòa nhất định phải thử mắt cá ngừ đại dương tiềm thuốc bắc, cơm gà Phú Yên và bánh hỏi lòng heo nóng hổi.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • Phố biển Tuy Hòa",
+     "dong": [
+      "Mắt cá ngừ & Cơm gà"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tuy Hòa",
+     "lon": 109.2992,
+     "lat": 13.095,
+     "span": 15.0,
+     "khi": "Xuống Tuy Hòa"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Dọc vùng biển phía bắc Tuy Hòa là những đầm nước lợ nổi tiếng với sò huyết dày thịt, hàu sữa và bánh canh hẹ xanh mướt.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Đầm biển miền Trung",
+     "dong": [
+      "Sò huyết & Bánh canh hẹ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Gành Đá Đĩa",
+     "lon": 109.293,
+     "lat": 13.352,
+     "span": 16.0,
+     "khi": "Dọc vùng biển"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lên tới vịnh Sông Cầu là vùng nuôi tôm hùm nổi tiếng, mang lại vị ngọt giòn khó quên bên bờ biển xanh.",
+   "vung": "Phú Yên",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Vịnh Sông Cầu",
+     "dong": [
+      "Tôm hùm vịnh biển"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sông Cầu",
+     "lon": 109.2236,
+     "lat": 13.4621,
+     "span": 15.0,
+     "khi": "Lên tới"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Cà phê, gà nướng cơm lam, sầu riêng, mắt cá ngừ đại dương và tôm hùm. Đắk Lắk mới đủ vị từ rừng xuống biển.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Trọn vị đại ngàn & biển xanh"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Ở Đắk Lắk mới, bạn chấm điểm cao nhất cho cà phê, cơm gà Tuy Hòa hay mắt cá ngừ? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Đắk Lắk • Tập 2/4",
+     "dong": [
+      "Món nào ngon nhất?"
+     ]
+    }
+   ],
+   "nut": "Cà phê, cơm gà hay cá ngừ?"
+  }
+ ],
+ "hook_khac": [
+  "Tỉnh duy nhất ở Việt Nam vừa là thủ phủ cà phê, vừa là cái nôi nghề câu cá ngừ đại dương.",
+  "Bún đỏ Buôn Ma Thuột gặp bánh canh hẹ Tuy Hòa. Thực đơn Đắk Lắk mới giờ dài gấp đôi.",
+  "Ăn một vòng đặc sản Đắk Lắk mới, bạn đi trọn từ vị cay nồng núi rừng tới vị ngọt hải sản Biển Đông."
+ ],
+ "can_doi_chieu": [
+  "Cà phê robusta Buôn Ma Thuột, bún đỏ, gà nướng cơm lam Buôn Đôn, sầu riêng Krông Pắc, mắt cá ngừ đại dương, bánh canh hẹ, cơm gà Tuy Hòa, sò huyết đầm Ô Loan, tôm hùm Sông Cầu: đặc sản phổ biến của Đắk Lắk cũ và Phú Yên cũ"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Phú Yên và Đắk Lắk)",
+  "Ẩm thực địa phương Đắk Lắk và Phú Yên"
+ ]
+}

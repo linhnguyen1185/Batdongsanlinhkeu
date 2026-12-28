@@ -1,0 +1,318 @@
+{
+ "ma": 32,
+ "ten": "An Giang",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Văn hóa Kinh – Hoa – Chăm – Khmer)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Khmer": "Khơ-me"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Lễ hội đầu tiên của miền Tây được UNESCO ghi danh. Cùng vương quốc cổ hai nghìn năm ở An Giang mới.",
+   "gan": [
+    {
+     "ten": "Miếu Bà Chúa Xứ Núi Sam",
+     "lon": 105.08,
+     "lat": 10.68,
+     "span": 13.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "An Giang mới • Tập 4/4",
+     "dong": [
+      "Di sản UNESCO 2024"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Giao thoa bốn dân tộc"
+     ],
+     "mau": "#ffd84a",
+     "khi": "vương quốc cổ"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Bản sắc Tây Nam Bộ",
+     "gt": "6 DI SẢN ĐẶC SẮC",
+     "khi": "UNESCO"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "An Giang mới là điểm giao thoa sâu đậm nhất miền Tây của bốn cộng đồng Kinh, Khmer, Chăm và Hoa từ sông Hậu ra biển.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Kinh – Khmer – Chăm – Hoa"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Núi Sam – Tân Châu",
+     "lon": 105.08,
+     "lat": 10.68,
+     "khi": "cộng đồng",
+     "dx": 125,
+     "dy": -55
+    },
+    {
+     "ten": "Óc Eo",
+     "lon": 105.153,
+     "lat": 10.235,
+     "khi": "giao thoa",
+     "dx": 120,
+     "dy": 15
+    },
+    {
+     "ten": "Rạch Giá – Hà Tiên",
+     "lon": 105.0796,
+     "lat": 10.0119,
+     "khi": "sông Hậu",
+     "dx": -125,
+     "dy": 75
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vùng ven biển Rạch Giá và Hà Tiên mang đậm dấu ấn mở cõi phương nam hơn ba trăm năm qua lễ hội và đình miếu cổ.",
+   "tieu_de": [
+    {
+     "nho": "Dấu ấn mở cõi",
+     "dong": [
+      "Văn hóa vùng biển Tây"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 91 và quốc lộ 80 nối liền chuỗi lễ hội tâm linh, chùa Khmer, làng Chăm và di tích anh hùng dân tộc.",
+   "tieu_de": [
+    {
+     "nho": "Hành trình di sản",
+     "dong": [
+      "Kết nối các miền lễ hội"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 91",
+     "khi": "Quốc lộ 91",
+     "ref": [
+      "QL.91",
+      "QL91"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 80",
+     "khi": "quốc lộ 80",
+     "ref": [
+      "QL.80",
+      "QL80"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Kiên Giang cũ và An Giang cũ về một, nối liền mạch văn hóa Óc Eo cổ đại, lễ hội vía Bà với di sản khai hoang biển Tây.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Hội tụ di sản Tây Nam"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ nhất là Lễ hội Vía Bà Chúa Xứ Núi Sam ở Châu Đốc, được UNESCO ghi danh tháng 12 năm 2024.",
+   "vung": "An Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • UNESCO 2024",
+     "dong": [
+      "Vía Bà Chúa Xứ Núi Sam"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Núi Sam – Châu Đốc",
+     "lon": 105.08,
+     "lat": 10.68,
+     "span": 13.0,
+     "khi": "Di sản thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuôi về Thoại Sơn là khu di tích khảo cổ Óc Eo, lưu giữ dấu tích nền văn hóa rực rỡ của vương quốc cổ gần hai nghìn năm.",
+   "vung": "An Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • Đô thị cổ 2.000 năm",
+     "dong": [
+      "Di tích khảo cổ Óc Eo"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Óc Eo",
+     "lon": 105.153,
+     "lat": 10.235,
+     "span": 13.0,
+     "khi": "Xuôi về"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Vùng Tri Tôn – Bảy Núi rộn ràng lễ hội Đua bò truyền thống của đồng bào Khmer, hòa cùng tiếng nhạc ngũ âm và chùa tháp vàng.",
+   "vung": "An Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • Văn hóa Khmer",
+     "dong": [
+      "Lễ hội Đua bò Bảy Núi"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tri Tôn – Bảy Núi",
+     "lon": 105.001,
+     "lat": 10.4205,
+     "span": 15.0,
+     "khi": "Vùng Tri Tôn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Bên dòng sông Hậu ở Tân Châu là những làng Chăm với thánh đường Hồi giáo uy nghiêm, nhà sàn gỗ và nghề dệt thổ cẩm lâu đời.",
+   "vung": "An Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • Làng Chăm sông Hậu",
+     "dong": [
+      "Tân Châu – Châu Giang"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tân Châu",
+     "lon": 105.245,
+     "lat": 10.8009,
+     "span": 14.0,
+     "khi": "Bên dòng sông"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sang Rạch Giá thuộc Kiên Giang cũ là đình thờ anh hùng dân tộc Nguyễn Trung Trực, nơi lễ hội hằng năm đón hàng trăm nghìn lượt khách.",
+   "vung": "Kiên Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • Kiên Giang cũ",
+     "dong": [
+      "Đình Nguyễn Trung Trực"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đình Nguyễn Trung Trực",
+     "lon": 105.0796,
+     "lat": 10.0119,
+     "span": 13.0,
+     "khi": "Sang Rạch Giá"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Còn ở Hà Tiên cổ lưu giữ dấu ấn Tao đàn Chiêu Anh Các từ thế kỷ mười tám, gắn với lịch sử mở đất vùng biên viễn tây nam.",
+   "vung": "Kiên Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Đất thơ biên viễn",
+     "dong": [
+      "Hà Tiên – Chiêu Anh Các"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hà Tiên",
+     "lon": 104.49,
+     "lat": 10.385,
+     "span": 15.0,
+     "khi": "Còn ở Hà Tiên"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Vía Bà Chúa Xứ, di chỉ Óc Eo, đua bò Bảy Núi, làng Chăm và lễ hội Nguyễn Trung Trực. Bản sắc hiếm nơi nào sánh bằng.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Đa sắc văn hóa An Giang"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Trong bốn tập An Giang mới, bạn thích nhất du lịch, đặc sản, bất động sản hay văn hóa? Bình luận tỉnh tiếp theo nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi An Giang • Tập 4/4",
+     "dong": [
+      "Tỉnh nào tiếp theo?"
+     ]
+    }
+   ],
+   "nut": "Bình luận tỉnh tiếp theo!"
+  }
+ ],
+ "hook_khac": [
+  "Gần hai nghìn năm trước, dưới lớp ruộng lúa ở tỉnh này từng là một thương cảng cổ nổi tiếng châu Á.",
+  "Bốn dân tộc Kinh, Khmer, Chăm và Hoa cùng tạo nên bản đồ lễ hội rực rỡ nhất miền Tây Nam Bộ.",
+  "Vừa có lễ hội đầu tiên của miền Tây được UNESCO ghi danh, vừa giữ dấu tích văn hóa Óc Eo cổ đại."
+ ],
+ "can_doi_chieu": [
+  "Lễ hội Vía Bà Chúa Xứ Núi Sam được UNESCO ghi danh ngày 04/12/2024 (lễ hội truyền thống đầu tiên của vùng ĐBSCL được UNESCO công nhận)",
+  "Di tích khảo cổ Óc Eo – Ba Thê (Di tích quốc gia đặc biệt), Lễ hội Đua bò Bảy Núi, Làng Chăm Châu Giang – Tân Châu, Lễ hội Nguyễn Trung Trực (Di sản văn hóa phi vật thể quốc gia), Tao đàn Chiêu Anh Các (1736): di sản lịch sử – văn hóa phổ biến"
+ ],
+ "nguon": [
+  "https://baochinhphu.vn (Lễ hội Vía Bà Chúa Xứ Núi Sam – Di sản văn hóa phi vật thể đại diện của nhân loại UNESCO 2024)",
+  "https://vietnamtourism.gov.vn (Di tích khảo cổ Óc Eo, Lễ hội Nguyễn Trung Trực, Lễ hội Đua bò Bảy Núi)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Kiên Giang và An Giang thành tỉnh An Giang)"
+ ]
+}

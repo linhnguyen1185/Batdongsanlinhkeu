@@ -1,0 +1,323 @@
+{
+ "ma": 21,
+ "ten": "Đà Nẵng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Mì Quảng + Cao lầu + Sâm Ngọc Linh)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Mì Quảng, cao lầu Hội An và quốc bảo sâm Ngọc Linh. Giờ cả ba ở chung trong Đà Nẵng mới.",
+   "gan": [
+    {
+     "ten": "Phố cổ Hội An",
+     "lon": 108.328,
+     "lat": 15.877,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Đà Nẵng mới • Tập 2/4",
+     "dong": [
+      "Tinh hoa xứ Quảng"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Nay chung thành phố"
+     ],
+     "mau": "#ffd84a",
+     "khi": "cả ba"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Kho ẩm thực miền Trung",
+     "gt": "6 ĐẶC SẢN TRỨ DANH",
+     "khi": "sâm Ngọc Linh"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ đặc sản Đà Nẵng mới trải từ làng mắm Nam Ô, phố biển sông Hàn, phố cổ Hội An lên tận đỉnh Ngọc Linh.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ ẩm thực",
+     "dong": [
+      "Từ biển khơi lên núi sâm"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Sông Hàn – Hải Châu",
+     "lon": 108.2195,
+     "lat": 16.059,
+     "khi": "sông Hàn",
+     "dx": -110,
+     "dy": -65
+    },
+    {
+     "ten": "Hội An – Tam Kỳ",
+     "lon": 108.328,
+     "lat": 15.877,
+     "khi": "Hội An",
+     "dx": 135,
+     "dy": -10
+    },
+    {
+     "ten": "Vùng sâm Ngọc Linh",
+     "lon": 107.97,
+     "lat": 15.1,
+     "khi": "đỉnh Ngọc Linh",
+     "dx": -115,
+     "dy": 60
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Biển miền Trung giàu cá cơm, mực tươi và cua đá Cù Lao Chàm tạo nên nền ẩm thực biển đậm vị, khó quên.",
+   "tieu_de": [
+    {
+     "nho": "Hải sản miền Trung",
+     "dong": [
+      "Tươi ngon từ vịnh ra đảo"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và quốc lộ 14B đưa đặc sản từ rừng quế, vùng sâm miền núi xuống phố biển và ra khắp cả nước.",
+   "tieu_de": [
+    {
+     "nho": "Kết nối đặc sản",
+     "dong": [
+      "Từ đại ngàn xuống phố biển"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 14B",
+     "khi": "quốc lộ 14B",
+     "ref": [
+      "QL.14B",
+      "QL14B"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Quảng Nam cũ và Đà Nẵng cũ về chung một nhà, trả lại trọn vẹn bản đồ ẩm thực xứ Quảng vốn gắn bó hàng trăm năm.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Ẩm thực xứ Quảng hội tụ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đầu tiên tại lõi Đà Nẵng cũ là mì Quảng đậm nước nhân, bánh tráng cuốn thịt heo hai đầu da và gỏi cá Nam Ô trứ danh.",
+   "vung": "Đà Nẵng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Phố biển Đà Nẵng",
+     "dong": [
+      "Mì Quảng & Gỏi cá Nam Ô"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hải Châu – Đà Nẵng",
+     "lon": 108.2195,
+     "lat": 16.059,
+     "span": 14.0,
+     "khi": "Đầu tiên"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuống Hội An là cao lầu sợi dai nấu bằng nước giếng cổ, ăn cùng thịt xá xíu và rau sống thơm từ làng Trà Quế.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Phố cổ Hội An",
+     "dong": [
+      "Cao lầu & Rau Trà Quế"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hội An",
+     "lon": 108.328,
+     "lat": 15.877,
+     "span": 12.0,
+     "khi": "Xuống Hội An"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về Tam Kỳ thuộc Quảng Nam cũ nức tiếng cơm gà xé phay vàng óng, hạt cơm nấu bằng nước luộc gà béo thơm đặc trưng.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Phố Tam Kỳ",
+     "dong": [
+      "Cơm gà Tam Kỳ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tam Kỳ",
+     "lon": 108.4994,
+     "lat": 15.5756,
+     "span": 15.0,
+     "khi": "Về Tam Kỳ"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cũng ở vùng đất Quảng là bê thui Cầu Mống nổi danh với lớp da giòn trong, thịt hồng mềm chấm mắm cá cơm đậm vị.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • Xứ Quảng",
+     "dong": [
+      "Bê thui Cầu Mống"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Mỹ Sơn – Quảng Nam cũ",
+     "lon": 108.124,
+     "lat": 15.764,
+     "span": 16.0,
+     "khi": "Cũng ở"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ra Cù Lao Chàm có đặc sản cua đá ăn lá rừng, bánh ít lá gai và hải sản tươi đánh bắt ngay quanh đảo.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Đảo xanh",
+     "dong": [
+      "Cua đá Cù Lao Chàm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cù Lao Chàm",
+     "lon": 108.52,
+     "lat": 15.95,
+     "span": 16.0,
+     "khi": "Ra Cù Lao Chàm",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và trên đỉnh núi Ngọc Linh phía tây nam là sâm Ngọc Linh cùng quế Trà My, hai dược liệu quý bậc nhất Việt Nam.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Quốc bảo núi cao",
+     "dong": [
+      "Sâm Ngọc Linh & Quế Trà My"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Núi Ngọc Linh",
+     "lon": 107.97,
+     "lat": 15.1,
+     "span": 18.0,
+     "khi": "núi Ngọc Linh"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Mì Quảng, cao lầu, cơm gà Tam Kỳ, bê thui và sâm Ngọc Linh. Đủ mọi tầng vị từ biển sâu tới đỉnh núi.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Bản đồ ẩm thực xứ Quảng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Về Đà Nẵng mới, bạn chọn mì Quảng, cao lầu Hội An hay cơm gà Tam Kỳ? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Đà Nẵng • Tập 2/4",
+     "dong": [
+      "Bạn chọn món nào?"
+     ]
+    }
+   ],
+   "nut": "Mì Quảng, cao lầu hay cơm gà?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng ăn mì Quảng sông Hàn, trưa ăn cao lầu Hội An, tối ăn cơm gà Tam Kỳ. Tất cả vẫn ở trong Đà Nẵng mới.",
+  "Quốc bảo sâm Ngọc Linh và món cao lầu phố cổ nay đã nằm chung bản đồ một thành phố.",
+  "Gỏi cá Nam Ô, bê thui Cầu Mống và cua đá Cù Lao Chàm: bạn đã thử mấy món của Đà Nẵng mới?"
+ ],
+ "can_doi_chieu": [
+  "Mì Quảng, bánh tráng cuốn thịt heo, gỏi cá Nam Ô, cao lầu Hội An, rau Trà Quế, cơm gà Tam Kỳ, bê thui Cầu Mống, cua đá Cù Lao Chàm, sâm Ngọc Linh và quế Trà My: đặc sản phổ biến của Đà Nẵng và Quảng Nam cũ"
+ ],
+ "nguon": [
+  "Đặc sản ẩm thực và dược liệu truyền thống Đà Nẵng cũ và Quảng Nam cũ",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Quảng Nam và Đà Nẵng thành TP. Đà Nẵng)"
+ ]
+}

@@ -19,18 +19,18 @@ for f in sys.argv[1:]:
         def khi(o,ten):
             q=o.get('khi')
             if q and not any([nz(x) for x in q.split()]==T[k:k+len(q.split())] for k in range(len(T))):L.append(f'{i}: {ten} chờ "{q}" không có trong lời')
-        for ten in('tieu_de','so','ghim','giap','thanh','duong','gan','nhan'):
+        for ten in('tieu_de','so','ghim','giap','thanh','duong','gan','nhan','to_tinh'):
             for o in c.get(ten,[]):
                 khi(o,ten)
-                if ten in('ghim','gan') and not o.get('ngoai') and not any(trong((o['lon']+dx,o['lat']+dy),P) for dx in(-.02,0,.02) for dy in(-.02,0,.02)):L.append(f'{i}: {ten} {o.get("ten","")} ({o["lon"]},{o["lat"]}) nằm ngoài tỉnh')
+                if ten in('ghim','gan') and not K.get('toan_quoc') and not o.get('ngoai') and not any(trong((o['lon']+dx,o['lat']+dy),P) for dx in(-.02,0,.02) for dy in(-.02,0,.02)):L.append(f'{i}: {ten} {o.get("ten","")} ({o["lon"]},{o["lat"]}) nằm ngoài tỉnh')
                 if ten=='giap' and 'ma' in o and TINH[o['ma']]['ten'] not in [g[0] for g in SO[str(ma)]['giap']]:L.append(f'{i}: {TINH[o["ma"]]["ten"]} không giáp tỉnh này')
         if c.get('vung') and c['vung'] not in [x[1] for x in XA[str(ma)].get('cu',[])]:L.append(f'{i}: vùng cũ lạ {c["vung"]}')
         if c['hinh']=='giap':
             thieu=[g[0] for g in SO[str(ma)]['giap'] if g[0] not in [TINH[o['ma']]['ten'] for o in c['giap'] if 'ma' in o]]
             if thieu:N.append(f'{i}: chưa nhắc giáp {", ".join(thieu)}')
     if not L:N+=tre(K,uoc(K)['canh'])
-    if not 300<=tong<=460:N.append(f'tổng {tong} âm tiết (nên 320–440)')
-    if len(set(x['hinh'] for x in C))<6:N.append('ít kiểu hình')
+    if not K.get('toan_quoc') and not 300<=tong<=460:N.append(f'tổng {tong} âm tiết (nên 320–440)')
+    if not K.get('toan_quoc') and len(set(x['hinh'] for x in C))<6:N.append('ít kiểu hình')
     if not K.get('nguon'):L.append('thiếu nguồn')
     am0=sum(len(doc_tu(w).split()) for w in re.split(r'(?<=[.?!]) ',C[0]['loi'])[0].split())
     if am0>18:N.append(f'câu mở đầu dài {am0} âm tiết')

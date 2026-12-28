@@ -1,0 +1,307 @@
+{
+ "ma": 33,
+ "ten": "Cần Thơ",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Chợ nổi + Ngã Bảy + Cửa biển Cù Lao Dung)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Khmer": "Khơ-me"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Cần Thơ mới giờ có cả biển, ngã bảy sông hình ngôi sao và chợ nổi lớn nhất miền Tây.",
+   "gan": [
+    {
+     "ten": "Chợ nổi Cái Răng",
+     "lon": 105.745,
+     "lat": 10.003,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Cần Thơ mới • Tập 1/4",
+     "dong": [
+      "Thủ phủ sông nước có biển"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "6 điểm phải đến"
+     ],
+     "mau": "#ffd84a",
+     "khi": "chợ nổi"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Cung đường Tây Đô",
+     "gt": "6 TỌA ĐỘ VÀNG",
+     "khi": "ngôi sao"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ du lịch Cần Thơ mới trải từ bến Ninh Kiều bên sông Hậu, qua Ngã Bảy xuống Sóc Trăng và cửa biển Cù Lao Dung.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "Từ bến sông ra cửa biển"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Bến Ninh Kiều",
+     "lon": 105.788,
+     "lat": 10.032,
+     "khi": "Ninh Kiều",
+     "dx": -115,
+     "dy": -60
+    },
+    {
+     "ten": "Ngã Bảy",
+     "lon": 105.82,
+     "lat": 9.815,
+     "khi": "Ngã Bảy",
+     "dx": -125,
+     "dy": 25
+    },
+    {
+     "ten": "Cù Lao Dung – Trần Đề",
+     "lon": 106.18,
+     "lat": 9.62,
+     "khi": "Sóc Trăng",
+     "dx": 115,
+     "dy": 60
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Nhờ có Sóc Trăng cũ, Cần Thơ nay vươn ra Biển Đông với dải ven biển từ Trần Đề tới Vĩnh Châu và bến tàu đi Côn Đảo.",
+   "tieu_de": [
+    {
+     "nho": "Cửa biển mới",
+     "dong": [
+      "Trần Đề – Vĩnh Châu"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cầu Cần Thơ bắc qua sông Hậu kết nối quốc lộ 1 chạy thẳng xuống Sóc Trăng, mở hành trình khám phá trọn vẹn miền Tây.",
+   "tieu_de": [
+    {
+     "nho": "Kết nối thuận tiện",
+     "dong": [
+      "Trục du lịch sông Hậu"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Cần Thơ cũ, Hậu Giang cũ và Sóc Trăng cũ về một, nối liền du lịch chợ nổi, miệt vườn với rừng ngập mặn ven biển.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Ba miền sông nước về một"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng một là chợ nổi Cái Răng, nơi hàng trăm ghe thuyền tụ họp mỗi bình minh, treo nông sản lên cây bẹo giữa dòng sông.",
+   "vung": "Cần Thơ",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Cần Thơ cũ",
+     "dong": [
+      "Chợ nổi Cái Răng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Chợ nổi Cái Răng",
+     "lon": 105.745,
+     "lat": 10.003,
+     "span": 12.0,
+     "khi": "Chặng một"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay gần đó là bến Ninh Kiều bên sông Hậu, trái tim phố thị Tây Đô rực rỡ ánh đèn và du thuyền mỗi tối.",
+   "vung": "Cần Thơ",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Trái tim Tây Đô",
+     "dong": [
+      "Bến Ninh Kiều"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bến Ninh Kiều",
+     "lon": 105.788,
+     "lat": 10.032,
+     "span": 12.0,
+     "khi": "Ngay gần đó"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng ba về Hậu Giang cũ là Ngã Bảy, nơi bảy nhánh sông tỏa ra như ngôi sao, nổi danh với bài ca Tình anh bán chiếu.",
+   "vung": "Hậu Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Hậu Giang cũ",
+     "dong": [
+      "Ngã Bảy hình ngôi sao"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ngã Bảy",
+     "lon": 105.82,
+     "lat": 9.815,
+     "span": 13.0,
+     "khi": "Chặng ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng bốn sang Sóc Trăng cũ là chuỗi chùa Khmer lộng lẫy như chùa Dơi, chùa Som Rong với kiến trúc mái nhọn rực rỡ.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • Sóc Trăng cũ",
+     "dong": [
+      "Quần thể chùa Khmer"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sóc Trăng",
+     "lon": 105.974,
+     "lat": 9.6,
+     "span": 15.0,
+     "khi": "Chặng bốn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng năm là Cù Lao Dung nằm ngay cửa sông Hậu, nổi bật với những vườn cây ăn trái trĩu quả và rừng bần ven biển.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Cửa sông Hậu",
+     "dong": [
+      "Cù Lao Dung"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cù Lao Dung",
+     "lon": 106.18,
+     "lat": 9.62,
+     "span": 22.0,
+     "khi": "Chặng năm"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và cuối hành trình là cửa biển Trần Đề, điểm xuất phát tàu cao tốc đưa du khách từ đất liền ra thẳng Côn Đảo.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Cửa ngõ biển Đông",
+     "dong": [
+      "Cửa biển Trần Đề"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Trần Đề",
+     "lon": 106.19,
+     "lat": 9.52,
+     "span": 16.0,
+     "khi": "cuối hành trình"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Chợ nổi Cái Răng, bến Ninh Kiều, Ngã Bảy, chùa Khmer và cửa biển Trần Đề. Một Cần Thơ mới trọn vẹn từ sông ra biển.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết du lịch",
+     "dong": [
+      "Tây Đô vươn ra Biển Đông"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đi Cần Thơ mới, bạn thích chợ nổi Cái Răng, chùa Khmer Sóc Trăng hay Cù Lao Dung nhất? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Cần Thơ • Tập 1/4",
+     "dong": [
+      "Bạn chọn nơi nào?"
+     ]
+    }
+   ],
+   "nut": "Cái Răng, Sóc Trăng hay Cù Lao Dung?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng ăn hủ tiếu trên chợ nổi Cái Răng, chiều ra cửa biển Trần Đề. Vẫn chưa rời khỏi Cần Thơ mới.",
+  "Thành phố Cần Thơ nay lần đầu tiên có đường bờ biển dài và cù lao rừng ngập mặn.",
+  "Bảy nhánh sông chụm lại hình ngôi sao và chợ nổi trên sông: bản đồ du lịch Cần Thơ mới có gì?"
+ ],
+ "can_doi_chieu": [
+  "Chợ nổi Cái Răng, bến Ninh Kiều, Ngã Bảy, chùa Dơi – Som Rong Sóc Trăng, Cù Lao Dung, bến tàu Trần Đề đi Côn Đảo: điểm du lịch phổ biến"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Cần Thơ, Hậu Giang, Sóc Trăng thành TP. Cần Thơ)"
+ ]
+}

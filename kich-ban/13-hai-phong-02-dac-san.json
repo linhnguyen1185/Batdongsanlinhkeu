@@ -1,0 +1,322 @@
+{
+ "ma": 13,
+ "ten": "Hải Phòng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Bản đồ ẩm thực từ bánh đa cua phố cảng tới bánh đậu xanh & vải thiều)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Bánh đa cua, nem cua bể nay gặp bánh đậu xanh và vải thiều Thanh Hà trong cùng một thành phố.",
+   "gan": [
+    {
+     "ten": "Trung tâm Hải Phòng",
+     "lon": 106.6818,
+     "lat": 20.8571,
+     "span": 13.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Hải Phòng mới • Tập 2/4",
+     "dong": [
+      "Bánh đa cua gặp bánh đậu xanh"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Đặc sản vùng miền",
+     "dong": [
+      "Thiên đường ẩm thực đất Bắc"
+     ],
+     "mau": "#ffd84a",
+     "khi": "trong cùng"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Bản đồ ẩm thực",
+     "gt": "PHỐ CẢNG & ĐẤT ĐÔNG",
+     "khi": "vải thiều"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Hành trình đặc sản Hải Phòng mới nối từ vựa vải Thanh Hà, phố bánh đậu xanh Hải Dương cũ ra nội đô cảng và đảo Cát Bà.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Bốn tọa độ ẩm thực trứ danh"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Hải Dương cũ",
+     "lon": 106.3306,
+     "lat": 20.9331,
+     "khi": "Hải Dương cũ",
+     "dx": -110,
+     "dy": -45
+    },
+    {
+     "ten": "Thanh Hà",
+     "lon": 106.4262,
+     "lat": 20.8982,
+     "khi": "Thanh Hà",
+     "dx": -40,
+     "dy": 65
+    },
+    {
+     "ten": "Nội đô – Cát Bà",
+     "lon": 106.6818,
+     "lat": 20.8571,
+     "khi": "nội đô",
+     "dx": 110,
+     "dy": -35
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vùng cửa biển và vịnh đảo mang về nguồn cua bể, bề bề, tu hài và sá sùng tươi ngon làm nên bản sắc ẩm thực phố cảng.",
+   "tieu_de": [
+    {
+     "nho": "Sản vật cửa biển",
+     "dong": [
+      "Cua bể, bề bề & hải sản tươi"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Chỉ một chuyến đi dọc Quốc lộ 5, cao tốc và Quốc lộ 10 là thưởng thức trọn vẹn đặc sản đồng bằng lẫn hải sản miền biển.",
+   "tieu_de": [
+    {
+     "nho": "Cung đường ẩm thực",
+     "dong": [
+      "Một tuyến đi qua hai miền vị"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 5",
+     "khi": "Quốc lộ 5",
+     "ref": [
+      "QL.5",
+      "QL5"
+     ]
+    },
+    {
+     "nhan": "Cao tốc Hà Nội – Hải Phòng",
+     "khi": "cao tốc",
+     "ref": [
+      "CT.04",
+      "CT04"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 10",
+     "khi": "Quốc lộ 10",
+     "ref": [
+      "QL.10",
+      "QL10"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Hải Phòng cũ nổi tiếng với ẩm thực đường phố đậm vị biển. Hải Dương cũ góp bánh đậu xanh, bánh gai và trái cây trứ danh.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Hội tụ tinh hoa ẩm thực"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Món mở đầu tại nội đô Hồng Bàng là bát bánh đa cua đỏ sóng sánh riêu cua, chả lá lốt cùng bánh mì que chấm chí chương cay nồng.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Nội đô phố cảng",
+     "dong": [
+      "Bánh đa cua & Bánh mì que"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hồng Bàng",
+     "lon": 106.6818,
+     "lat": 20.8571,
+     "span": 13.0,
+     "khi": "Món mở đầu"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Tiếp đến là nem cua bể gói vuông giòn rụm và những nồi lẩu cua đồng, bún cá cay nóng hổi đặc trưng đất cảng.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Đậm vị phố cảng",
+     "dong": [
+      "Nem cua bể & Bún cá cay"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thủy Nguyên",
+     "lon": 106.6748,
+     "lat": 20.918,
+     "span": 15.0,
+     "khi": "Tiếp đến"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ra đảo Cát Bà và vùng biển Đồ Sơn là thiên đường hải sản tươi sống với sam biển, tu hài nướng mỡ hành và nước mắm Cát Hải thơm lừng.",
+   "vung": "Hải Phòng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Hải sản biển đảo",
+     "dong": [
+      "Sam biển & Nước mắm Cát Hải"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cát Hải – Cát Bà",
+     "lon": 107.0464,
+     "lat": 20.7318,
+     "span": 20.0,
+     "khi": "Ra đảo"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Vào khu vực Hải Dương cũ là bánh đậu xanh tan mịn thơm dịu cùng bánh cuốn và bánh gai đậm hồn quê xứ Đông.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • Tinh hoa xứ Đông",
+     "dong": [
+      "Bánh đậu xanh & Bánh gai"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hải Dương cũ",
+     "lon": 106.3306,
+     "lat": 20.9331,
+     "span": 15.0,
+     "khi": "Vào khu vực"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về Thanh Hà mùa hè là vải thiều vỏ mỏng cùi dày ngọt thanh, đặc sản nông sản nổi tiếng khắp trong và ngoài nước.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Miệt vườn Thanh Hà",
+     "dong": [
+      "Vải thiều Thanh Hà"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thanh Hà",
+     "lon": 106.4262,
+     "lat": 20.8982,
+     "span": 16.0,
+     "khi": "Về Thanh Hà"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và đặc biệt vào mùa thu đông, vùng đồng bãi ven sông nước lợ còn có rươi thơm béo, món quà hiếm làm chả rươi nức lòng thực khách.",
+   "vung": "Hải Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Quà hiếm theo mùa",
+     "dong": [
+      "Chả rươi vùng nước lợ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vĩnh Bảo",
+     "lon": 106.4807,
+     "lat": 20.6871,
+     "span": 17.0,
+     "khi": "vùng đồng bãi"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Bánh đa cua, nem cua bể, nước mắm Cát Hải, bánh đậu xanh và vải thiều Thanh Hà. Thực đơn Hải Phòng mới vừa đậm vừa tinh tế.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Đủ vị biển cả & đồng bằng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đi Hải Phòng mới, bạn mê nhất bánh đa cua, nem cua bể hay bánh đậu xanh vải thiều? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Hải Phòng • Tập 2/4",
+     "dong": [
+      "Món nào gây thương nhớ nhất?"
+     ]
+    }
+   ],
+   "nut": "Bánh đa cua hay nem cua bể?"
+  }
+ ],
+ "hook_khac": [
+  "Chuyến ăn sập Hải Phòng mới giờ phải cộng thêm cả bánh đậu xanh, bánh gai và vải thiều Thanh Hà.",
+  "Sáng ăn bánh đa cua phố cảng, chiều nhâm nhi bánh đậu xanh xứ Đông ngay trong một thành phố.",
+  "Từ bát bánh mì que cay nồng tới đặc sản chả rươi mùa thu, bản đồ ẩm thực Hải Phòng mới cực kỳ hấp dẫn."
+ ],
+ "can_doi_chieu": [
+  "Bánh đa cua, bánh mì que, nem cua bể, bún cá cay, nước mắm Cát Hải, bánh đậu xanh, bánh gai, vải thiều Thanh Hà, chả rươi: đặc sản phổ biến của Hải Phòng cũ và Hải Dương cũ"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Hải Dương và Hải Phòng)",
+  "Ẩm thực truyền thống Hải Phòng và Hải Dương"
+ ]
+}

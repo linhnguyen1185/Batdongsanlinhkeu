@@ -1,0 +1,306 @@
+{
+ "ma": 33,
+ "ten": "Cần Thơ",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (BĐS thành phố trung tâm ĐBSCL có cảng biển)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Hơn bốn triệu dân và lần đầu tiên có cửa biển lớn. Dòng tiền bất động sản Cần Thơ mới chỉ tụ về bốn cực này.",
+   "gan": [
+    {
+     "ten": "Trung tâm Ninh Kiều",
+     "lon": 105.788,
+     "lat": 10.032,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Cần Thơ mới • Tập 3/4",
+     "dong": [
+      "Thủ phủ Tây Đô vươn ra biển"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bất động sản dòng tiền",
+     "dong": [
+      "Chỉ đúng 4 cực này"
+     ],
+     "mau": "#ffd84a",
+     "khi": "bốn cực"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Tâm điểm đô thị miền Tây",
+     "gt": "4 CỰC HÚT TIỀN",
+     "khi": "Dòng tiền"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Cần Thơ mới hình thành bốn cực đô thị lớn: lõi Ninh Kiều – Cái Răng, cực công nghiệp Hậu Giang cũ, đô thị Sóc Trăng và cửa biển Trần Đề.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đô thị hóa",
+     "dong": [
+      "Bốn cực tăng trưởng lớn"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Ninh Kiều – Cái Răng",
+     "lon": 105.788,
+     "lat": 10.032,
+     "khi": "Ninh Kiều",
+     "dx": 120,
+     "dy": -55
+    },
+    {
+     "ten": "Vị Thanh – Ngã Bảy",
+     "lon": 105.4576,
+     "lat": 9.7737,
+     "khi": "Hậu Giang",
+     "dx": -115,
+     "dy": 15
+    },
+    {
+     "ten": "Sóc Trăng – Trần Đề",
+     "lon": 106.19,
+     "lat": 9.52,
+     "khi": "Sóc Trăng",
+     "dx": 115,
+     "dy": 70
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Mặt tiền biển Đông qua Trần Đề và Vĩnh Châu giải bài toán cửa ngõ xuất khẩu đường biển cho toàn vùng Đồng bằng sông Cửu Long.",
+   "tieu_de": [
+    {
+     "nho": "Đột phá chiến lược",
+     "dong": [
+      "Cửa ngõ ra Biển Đông"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cầu Cần Thơ, quốc lộ 1 cùng trục cao tốc Bắc Nam và cao tốc ngang Châu Đốc – Cần Thơ – Sóc Trăng gom dòng hàng hóa về đúng một đầu mối.",
+   "tieu_de": [
+    {
+     "nho": "Hạ tầng dẫn dòng vốn",
+     "dong": [
+      "Ngã tư cao tốc miền Tây"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Cần Thơ cũ, Hậu Giang cũ và Sóc Trăng cũ về một, nối liền trung tâm dịch vụ – giáo dục – y tế lớn nhất miền Tây với quỹ đất công nghiệp và cảng biển.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Trung tâm vùng nối cảng biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ nhất là lõi trung tâm Ninh Kiều. Tập trung hệ thống trường đại học, bệnh viện tuyến cuối và thương mại giúp dòng tiền cho thuê luôn bền vững.",
+   "vung": "Cần Thơ",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Dòng tiền lõi Tây Đô",
+     "dong": [
+      "Lõi đô thị Ninh Kiều"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ninh Kiều",
+     "lon": 105.788,
+     "lat": 10.032,
+     "span": 12.0,
+     "khi": "Cực thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Mở rộng ngay bên cạnh là khu Nam Cần Thơ – Cái Răng dọc trục cầu Cần Thơ, nơi tập trung các khu đô thị mới quy hoạch bài bản cho người ở thực.",
+   "vung": "Cần Thơ",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Mở rộng ở thực",
+     "dong": [
+      "Nam Cần Thơ – Cái Răng"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cái Răng – Cầu Cần Thơ",
+     "lon": 105.81,
+     "lat": 10.033,
+     "span": 14.0,
+     "khi": "Mở rộng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ hai là hành lang đô thị và khu công nghiệp phía nam sông Hậu thuộc Hậu Giang cũ, trải từ Ngã Bảy tới Vị Thanh.",
+   "vung": "Hậu Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Công nghiệp sông Hậu",
+     "dong": [
+      "Ngã Bảy – Vị Thanh"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ngã Bảy",
+     "lon": 105.82,
+     "lat": 9.815,
+     "span": 14.0,
+     "khi": "Cực thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ ba là đô thị Sóc Trăng cũ, trung tâm dân cư thương mại lớn nhất phía nam thành phố, hưởng lợi lớn từ trục cao tốc mới.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Cực 3 • Trung tâm phía nam",
+     "dong": [
+      "Đô thị Sóc Trăng cũ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đô thị Sóc Trăng",
+     "lon": 105.974,
+     "lat": 9.6,
+     "span": 15.0,
+     "khi": "Cực thứ ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ tư là cửa biển Trần Đề, điểm cuối tuyến cao tốc ngang miền Tây và được quy hoạch cảng biển nước sâu chiến lược của vùng.",
+   "vung": "Sóc Trăng",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Động lực cảng biển",
+     "dong": [
+      "Cửa biển Trần Đề"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cửa biển Trần Đề",
+     "lon": 106.19,
+     "lat": 9.52,
+     "span": 18.0,
+     "khi": "Cực thứ tư"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cùng với đó, vùng Vị Thanh ở phía tây giữ vai trò cực đô thị hành chính cũ có hạ tầng hoàn chỉnh, kết nối thuận tiện về trung tâm.",
+   "vung": "Hậu Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đô thị vệ tinh",
+     "dong": [
+      "Đô thị Vị Thanh"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vị Thanh",
+     "lon": 105.4576,
+     "lat": 9.7737,
+     "span": 15.0,
+     "khi": "Vị Thanh"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Lõi dịch vụ Ninh Kiều, công nghiệp sông Hậu, đô thị Sóc Trăng và cảng biển Trần Đề. Bốn trụ cột của thủ phủ miền Tây mới.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết bất động sản",
+     "dong": [
+      "Bốn cực dòng tiền Cần Thơ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Xét về dòng tiền và đô thị hóa ở Cần Thơ mới, bạn chọn Ninh Kiều – Cái Răng, Sóc Trăng hay Trần Đề? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Cần Thơ • Tập 3/4",
+     "dong": [
+      "Bạn chọn cực nào?"
+     ]
+    }
+   ],
+   "nut": "Ninh Kiều, Sóc Trăng hay Trần Đề?"
+  }
+ ],
+ "hook_khac": [
+  "Ninh Kiều, Sóc Trăng hay Trần Đề? Đâu mới là cực giữ dòng tiền mạnh nhất ở Cần Thơ mới?",
+  "Thủ phủ miền Tây gần 4,2 triệu dân nay lần đầu có cửa biển. Bốn cực đô thị này đang hút dòng vốn lớn nhất.",
+  "Ngã tư cao tốc Bắc Nam và cao tốc ngang miền Tây hội tụ ngay tại đây. Bản đồ bất động sản Cần Thơ mới đã thay đổi."
+ ],
+ "can_doi_chieu": [
+  "Dân số 4.199.824 người theo bảng 34-tinh-thanh.csv (2025), trung tâm đặt tại Ninh Kiều; định hướng quy hoạch cảng biển nước sâu Trần Đề và tiến độ cao tốc Cần Thơ – Cà Mau, Châu Đốc – Cần Thơ – Sóc Trăng: thông tin quy hoạch – hạ tầng phổ biến",
+  "Nội dung mang tính phân tích không gian đô thị và hạ tầng, không phải khuyến nghị đầu tư hay cam kết sinh lời"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 (hợp nhất Cần Thơ, Hậu Giang, Sóc Trăng thành TP. Cần Thơ)"
+ ]
+}

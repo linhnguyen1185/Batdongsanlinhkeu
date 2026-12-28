@@ -1,0 +1,324 @@
+{
+ "ma": 29,
+ "ten": "TP. Hồ Chí Minh",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Ẩm thực 14 triệu dân: Sài Gòn – Bình Dương – Vũng Tàu)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Cơm tấm Sài Gòn, gỏi gà măng cụt Lái Thiêu và bánh khọt Vũng Tàu. Giờ cả ba ở chung một thành phố.",
+   "gan": [
+    {
+     "ten": "Trung tâm Sài Gòn",
+     "lon": 106.698,
+     "lat": 10.773,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "TP. Hồ Chí Minh mới • Tập 2/4",
+     "dong": [
+      "Ẩm thực 14 triệu dân"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Nay chung thành phố"
+     ],
+     "mau": "#ffd84a",
+     "khi": "cả ba"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Thiên đường ăn uống",
+     "gt": "6 ĐẶC SẢN TRỨ DANH",
+     "khi": "bánh khọt"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ đặc sản siêu đô thị mới trải từ miệt vườn Lái Thiêu phía bắc, qua lõi Sài Gòn, xuống biển Vũng Tàu và Côn Đảo.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ ẩm thực",
+     "dong": [
+      "Từ miệt vườn ra biển khơi"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Lái Thiêu – Thủ Dầu Một",
+     "lon": 106.6985,
+     "lat": 10.8813,
+     "khi": "Lái Thiêu",
+     "dx": -115,
+     "dy": -65
+    },
+    {
+     "ten": "Sài Gòn – Cần Giờ",
+     "lon": 106.698,
+     "lat": 10.773,
+     "khi": "Sài Gòn",
+     "dx": -130,
+     "dy": 45
+    },
+    {
+     "ten": "Vũng Tàu",
+     "lon": 107.08,
+     "lat": 10.345,
+     "khi": "Vũng Tàu",
+     "dx": 125,
+     "dy": 60
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Hải sản tươi từ biển Cần Giờ, Vũng Tàu và Côn Đảo cung cấp nguồn nguyên liệu dồi dào cho bàn tiệc ẩm thực lớn nhất nước.",
+   "tieu_de": [
+    {
+     "nho": "Hải sản biển Đông",
+     "dong": [
+      "Tươi ngon quanh năm"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 13, quốc lộ 51 và quốc lộ 1 kết nối trực tiếp vùng cây ăn trái, làng nghề thực phẩm với hàng nghìn quán ăn trung tâm.",
+   "tieu_de": [
+    {
+     "nho": "Mạng lưới ẩm thực",
+     "dong": [
+      "Giao thoa ba vùng nguyên liệu"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 13",
+     "khi": "Quốc lộ 13",
+     "ref": [
+      "QL.13",
+      "QL13"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 51",
+     "khi": "quốc lộ 51",
+     "ref": [
+      "QL.51",
+      "QL51"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Bình Dương cũ, Bà Rịa – Vũng Tàu cũ và Thành phố Hồ Chí Minh cũ về một, gom đủ ẩm thực đường phố, trái cây vườn và hải sản biển.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Hội tụ tinh hoa ẩm thực Nam Bộ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Đầu tiên tại lõi Sài Gòn là cơm tấm sườn bì chả, bánh mì giòn rụm và hủ tiếu gõ — những biểu tượng ẩm thực đường phố nổi tiếng thế giới.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Lõi Sài Gòn",
+     "dong": [
+      "Cơm tấm & Bánh mì"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bến Thành – Sài Gòn",
+     "lon": 106.698,
+     "lat": 10.773,
+     "span": 12.0,
+     "khi": "Đầu tiên"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuôi về Cần Giờ có khô cá dứa một nắng thơm béo, tôm sắt và hải sản đánh bắt giữa vùng rừng ngập mặn ven biển.",
+   "vung": "TP. Hồ Chí Minh",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Vùng rừng biển",
+     "dong": [
+      "Khô cá dứa Cần Giờ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cần Giờ",
+     "lon": 106.95,
+     "lat": 10.41,
+     "span": 18.0,
+     "khi": "Xuôi về"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lên vùng Lái Thiêu thuộc Bình Dương cũ nức tiếng vườn cây ăn trái hơn trăm năm với món gỏi gà măng cụt gây sốt mỗi mùa hè.",
+   "vung": "Bình Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Bình Dương cũ",
+     "dong": [
+      "Gỏi gà măng cụt Lái Thiêu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Lái Thiêu",
+     "lon": 106.6985,
+     "lat": 10.8813,
+     "span": 14.0,
+     "khi": "Lên vùng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cũng ở Thủ Dầu Một còn có bánh bèo bì Mỹ Liên, bò nướng ngói và bánh phồng tôm thủ công đậm đà vị Đông Nam Bộ.",
+   "vung": "Bình Dương",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • Đất Thủ",
+     "dong": [
+      "Bánh bèo bì Thủ Dầu Một"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thủ Dầu Một",
+     "lon": 106.66,
+     "lat": 10.99,
+     "span": 16.0,
+     "khi": "Thủ Dầu Một"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuống Vũng Tàu thuộc Bà Rịa – Vũng Tàu cũ là bánh khọt giòn rụm nhân tôm tươi, lẩu cá đuối và bánh bông lan trứng muối trứ danh.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Phố biển Vũng Tàu",
+     "dong": [
+      "Bánh khọt & Lẩu cá đuối"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vũng Tàu",
+     "lon": 107.08,
+     "lat": 10.345,
+     "span": 15.0,
+     "khi": "Xuống Vũng Tàu"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và ngoài khơi đặc khu Côn Đảo nổi tiếng với mứt hạt bàng rang mặn ngọt và ốc vú nàng tươi ngon khó tìm nơi khác.",
+   "vung": "Bà Rịa - Vũng Tàu",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Đặc khu Côn Đảo",
+     "dong": [
+      "Mứt hạt bàng Côn Đảo"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Côn Đảo",
+     "lon": 106.61,
+     "lat": 8.69,
+     "span": 20.0,
+     "khi": "ngoài khơi",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Cơm tấm Sài Gòn, gỏi gà măng cụt, khô cá dứa, bánh khọt Vũng Tàu và mứt hạt bàng. Thiên đường ẩm thực không giới hạn.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Bản đồ ẩm thực siêu đô thị"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Ở Thành phố Hồ Chí Minh mới, bạn mê cơm tấm Sài Gòn, gỏi gà măng cụt hay bánh khọt Vũng Tàu nhất? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi TP.HCM • Tập 2/4",
+     "dong": [
+      "Bạn mê món nào nhất?"
+     ]
+    }
+   ],
+   "nut": "Cơm tấm, gỏi gà hay bánh khọt?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng ăn cơm tấm Sài Gòn, trưa ăn gỏi gà măng cụt Lái Thiêu, chiều ăn bánh khọt Vũng Tàu. Vẫn cùng một thành phố.",
+  "Siêu đô thị 14 triệu dân có những món đặc sản nào mà từ vườn cây ra tới đảo xa đều nức tiếng?",
+  "Bánh mì Sài Gòn, cá dứa Cần Giờ và mứt hạt bàng Côn Đảo: bạn đã thử hết mấy món của thành phố mới?"
+ ],
+ "can_doi_chieu": [
+  "Cơm tấm – bánh mì Sài Gòn, khô cá dứa Cần Giờ, gỏi gà măng cụt Lái Thiêu, bánh bèo bì Thủ Dầu Một, bánh khọt – lẩu cá đuối Vũng Tàu, mứt hạt bàng Côn Đảo: đặc sản ẩm thực phổ biến"
+ ],
+ "nguon": [
+  "Đặc sản ẩm thực truyền thống TP. Hồ Chí Minh cũ, Bình Dương cũ và Bà Rịa – Vũng Tàu cũ",
+  "Nghị quyết 202/2025/QH15 (hợp nhất TP.HCM, Bình Dương, Bà Rịa – Vũng Tàu)"
+ ]
+}

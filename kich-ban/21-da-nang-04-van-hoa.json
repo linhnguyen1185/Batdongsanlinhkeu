@@ -1,0 +1,326 @@
+{
+ "ma": 21,
+ "ten": "Đà Nẵng",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Hai di sản UNESCO + Bài Chòi + Làng nghề)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Gươl": "gươn"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Thương cảng cổ hơn bốn trăm năm và thung lũng đền tháp nghìn năm. Cả hai nay ở Đà Nẵng mới.",
+   "gan": [
+    {
+     "ten": "Thánh địa Mỹ Sơn",
+     "lon": 108.124,
+     "lat": 15.764,
+     "span": 13.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Đà Nẵng mới • Tập 4/4",
+     "dong": [
+      "Kinh đô di sản miền Trung"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Hội tụ trong một thành phố"
+     ],
+     "mau": "#ffd84a",
+     "khi": "Đà Nẵng mới"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Chiều sâu xứ Quảng",
+     "gt": "6 DI SẢN ĐẶC SẮC",
+     "khi": "đền tháp"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Từ làng đá Non Nước bên biển, qua phố cổ Hội An, thánh địa Mỹ Sơn lên tới buôn làng vùng cao xứ Quảng.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ di sản",
+     "dong": [
+      "Giao thoa Chăm – Việt – Quốc tế"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Non Nước – Hải Châu",
+     "lon": 108.2628,
+     "lat": 16.004,
+     "khi": "Non Nước",
+     "dx": -115,
+     "dy": -60
+    },
+    {
+     "ten": "Hội An",
+     "lon": 108.328,
+     "lat": 15.877,
+     "khi": "Hội An",
+     "dx": 135,
+     "dy": 10
+    },
+    {
+     "ten": "Mỹ Sơn",
+     "lon": 108.124,
+     "lat": 15.764,
+     "khi": "Mỹ Sơn",
+     "dx": -120,
+     "dy": 60
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Cửa biển Hội An và vịnh Đà Nẵng xưa từng đón thuyền buôn Nhật Bản, Trung Hoa và phương Tây, tạo nên văn hóa mở phóng khoáng.",
+   "tieu_de": [
+    {
+     "nho": "Cửa biển giao thương",
+     "dong": [
+      "Nơi hội tụ văn hóa Đông – Tây"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và quốc lộ 14B nối liền các bảo tàng, làng nghề trăm tuổi và lễ hội dân gian suốt từ biển lên núi.",
+   "tieu_de": [
+    {
+     "nho": "Hành trình di sản",
+     "dong": [
+      "Nối biển xanh với đại ngàn"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 14B",
+     "khi": "quốc lộ 14B",
+     "ref": [
+      "QL.14B",
+      "QL14B"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Quảng Nam cũ và Đà Nẵng cũ về một, nối liền Bảo tàng Điêu khắc Chăm bên sông Hàn với chính thánh địa Mỹ Sơn.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Một mạch văn hóa xứ Quảng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ nhất là phố cổ Hội An, thương cảng quốc tế sầm uất thế kỷ mười sáu, bảo tồn gần nguyên vẹn nhà cổ và Chùa Cầu.",
+   "vung": "Quảng Nam",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • UNESCO 1999",
+     "dong": [
+      "Phố cổ Hội An"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Phố cổ Hội An",
+     "lon": 108.328,
+     "lat": 15.877,
+     "span": 12.0,
+     "khi": "Di sản thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ hai là thánh địa Mỹ Sơn, trung tâm tôn giáo lớn nhất vương quốc Chăm Pa xưa với kỹ thuật xây gạch bí ẩn không vữa.",
+   "vung": "Quảng Nam",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • UNESCO 1999",
+     "dong": [
+      "Thánh địa Mỹ Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thánh địa Mỹ Sơn",
+     "lon": 108.124,
+     "lat": 15.764,
+     "span": 13.0,
+     "khi": "Di sản thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay bên sông Hàn là Bảo tàng Điêu khắc Chăm hơn trăm năm tuổi, lưu giữ bộ sưu tập tượng cổ Chăm Pa lớn bậc nhất thế giới.",
+   "vung": "Đà Nẵng",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • Lõi Đà Nẵng cũ",
+     "dong": [
+      "Bảo tàng Điêu khắc Chăm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hải Châu – Bảo tàng Chăm",
+     "lon": 108.2195,
+     "lat": 16.059,
+     "span": 13.0,
+     "khi": "Ngay bên sông"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Dưới chân núi Ngũ Hành Sơn là làng đá mỹ nghệ Non Nước hơn ba trăm năm, cùng lễ hội Quán Thế Âm lớn mỗi mùa xuân.",
+   "vung": "Đà Nẵng",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • Làng nghề trăm tuổi",
+     "dong": [
+      "Non Nước – Ngũ Hành Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Ngũ Hành Sơn",
+     "lon": 108.2628,
+     "lat": 16.004,
+     "span": 14.0,
+     "khi": "Dưới chân núi"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuyên suốt cả vùng là nghệ thuật hô hát Bài Chòi Trung Bộ, được UNESCO ghi danh năm 2017, vẫn rộn ràng mỗi đêm phố cổ.",
+   "vung": "Quảng Nam",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • UNESCO 2017",
+     "dong": [
+      "Nghệ thuật Bài Chòi"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tam Kỳ – Xứ Quảng",
+     "lon": 108.4994,
+     "lat": 15.5756,
+     "span": 16.0,
+     "khi": "Xuyên suốt"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Còn vùng núi phía tây lưu giữ văn hóa nhà Gươl, điệu múa tung tung da dá đặc sắc của đồng bào Cơ Tu giữa đại ngàn Trường Sơn.",
+   "vung": "Quảng Nam",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Đại ngàn Trường Sơn",
+     "dong": [
+      "Văn hóa đồng bào Cơ Tu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vùng cao Trường Sơn",
+     "lon": 107.65,
+     "lat": 15.82,
+     "span": 22.0,
+     "khi": "vùng núi"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Phố cổ Hội An, đền tháp Mỹ Sơn, bảo tàng Chăm, nghệ thuật Bài Chòi và nhà Gươl Trường Sơn. Một kho tàng văn hóa sống.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Di sản sống xứ Quảng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Trong bốn tập Đà Nẵng mới, bạn thích nhất du lịch, đặc sản, bất động sản hay văn hóa? Bình luận tỉnh tiếp theo nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Đà Nẵng • Tập 4/4",
+     "dong": [
+      "Tỉnh nào tiếp theo?"
+     ]
+    }
+   ],
+   "nut": "Bình luận tỉnh tiếp theo!"
+  }
+ ],
+ "hook_khac": [
+  "Bảo tàng Chăm bên sông Hàn và thánh địa Mỹ Sơn trong thung lũng nay đã về chung một thành phố.",
+  "Ba di sản UNESCO cùng hội tụ trong một thành phố: Hội An, Mỹ Sơn và nghệ thuật Bài Chòi.",
+  "Từ đêm đèn lồng phố cổ tới điệu múa tung tung da dá trên đỉnh Trường Sơn, tất cả đều là Đà Nẵng mới."
+ ],
+ "can_doi_chieu": [
+  "Hội An và Mỹ Sơn được UNESCO ghi danh năm 1999; Nghệ thuật Bài Chòi Trung Bộ được UNESCO ghi danh năm 2017",
+  "Bảo tàng Điêu khắc Chăm (khánh thành 1919), Làng đá mỹ nghệ Non Nước, Lễ hội Quán Thế Âm, văn hóa nhà Gươl và múa tung tung da dá của người Cơ Tu: di sản lịch sử – văn hóa phổ biến"
+ ],
+ "nguon": [
+  "https://baovanhoa.vn/van-hoa/hoi-an-my-son-26-nam-duoc-cong-nhan-di-san-van-hoa-the-gioi-185551.html",
+  "https://ich.unesco.org (Nghệ thuật Bài Chòi Trung Bộ – UNESCO 2017)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Quảng Nam và Đà Nẵng thành TP. Đà Nẵng)"
+ ]
+}

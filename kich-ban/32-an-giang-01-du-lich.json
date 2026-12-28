@@ -1,0 +1,323 @@
+{
+ "ma": 32,
+ "ten": "An Giang",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Đảo ngọc + Ba đặc khu + Bảy Núi)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "APEC": "ây-péc"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Phú Quốc nay thuộc tỉnh nào? Rất nhiều người vẫn đoán nhầm. Đây là bản đồ du lịch An Giang mới.",
+   "gan": [
+    {
+     "ten": "Đặc khu Phú Quốc",
+     "lon": 103.9722,
+     "lat": 10.1826,
+     "span": 22.0,
+     "ngoai": true
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "An Giang mới • Tập 1/4",
+     "dong": [
+      "Phú Quốc thuộc tỉnh nào?"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "An Giang mới 3 đặc khu"
+     ],
+     "mau": "#ffd84a",
+     "khi": "An Giang mới"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Tỉnh duy nhất cả nước",
+     "gt": "3 ĐẶC KHU BIỂN ĐẢO",
+     "khi": "đoán nhầm"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ du lịch An Giang mới trải từ vùng Bảy Núi và rừng tràm Trà Sư, qua Hà Tiên, ra tới Phú Quốc và Kiên Hải.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "Từ Bảy Núi ra biển Tây"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Bảy Núi – Trà Sư",
+     "lon": 105.0583,
+     "lat": 10.5859,
+     "khi": "Bảy Núi",
+     "dx": 135,
+     "dy": -55
+    },
+    {
+     "ten": "Hà Tiên",
+     "lon": 104.49,
+     "lat": 10.385,
+     "khi": "Hà Tiên",
+     "dx": -115,
+     "dy": -50
+    },
+    {
+     "ten": "Phú Quốc",
+     "lon": 103.98,
+     "lat": 10.22,
+     "khi": "ra tới",
+     "ngoai": true,
+     "dx": -80,
+     "dy": 85
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vùng biển Tây êm sóng với hàng trăm hòn đảo lớn nhỏ tạo nên thiên đường du lịch biển đảo lớn nhất miền Tây.",
+   "tieu_de": [
+    {
+     "nho": "Vùng biển Tây",
+     "dong": [
+      "Hàng trăm hòn đảo xanh"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Quốc lộ 91 nối vùng biên giới Châu Đốc, quốc lộ 80 chạy dọc biển từ Rạch Giá tới Hà Tiên, kết nối tàu cao tốc ra đảo.",
+   "tieu_de": [
+    {
+     "nho": "Kết nối hành trình",
+     "dong": [
+      "Từ sông Hậu ra đảo ngọc"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Quốc lộ 91",
+     "khi": "Quốc lộ 91",
+     "ref": [
+      "QL.91",
+      "QL91"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 80",
+     "khi": "quốc lộ 80",
+     "ref": [
+      "QL.80",
+      "QL80"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Kiên Giang cũ và An Giang cũ về một, trở thành tỉnh duy nhất Việt Nam có tới ba đặc khu biển đảo.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Núi thiêng gặp biển đảo"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng một là đặc khu Phú Quốc, hòn đảo lớn nhất Việt Nam và là nơi đăng cai tuần lễ cấp cao APEC 2027.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Đảo lớn nhất Việt Nam",
+     "dong": [
+      "Đặc khu Phú Quốc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Phú Quốc",
+     "lon": 103.98,
+     "lat": 10.22,
+     "span": 46.0,
+     "khi": "Chặng một",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng hai là đặc khu Kiên Hải với Hòn Sơn và quần đảo Nam Du, nổi tiếng bởi làn nước trong xanh và bãi biển hoang sơ.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Đặc khu thứ hai",
+     "dong": [
+      "Kiên Hải – Hòn Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đặc khu Kiên Hải",
+     "lon": 104.6365,
+     "lat": 9.808,
+     "span": 16.0,
+     "khi": "Chặng hai",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng ba là Hà Tiên ở góc biển tây bắc, nơi núi đá vôi, hang động và biển gặp nhau ngay sát đường biên giới.",
+   "vung": "Kiên Giang",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Phố biển biên giới",
+     "dong": [
+      "Hà Tiên"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hà Tiên",
+     "lon": 104.49,
+     "lat": 10.385,
+     "span": 16.0,
+     "khi": "Chặng ba"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng bốn về An Giang cũ là rừng tràm Trà Sư. Mùa nước nổi, thuyền rẽ thảm bèo xanh mướt đi giữa rừng tràm ngập nước.",
+   "vung": "An Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • An Giang cũ",
+     "dong": [
+      "Rừng tràm Trà Sư"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Rừng tràm Trà Sư",
+     "lon": 105.0583,
+     "lat": 10.5859,
+     "span": 14.0,
+     "khi": "Chặng bốn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay bên cạnh là vùng Bảy Núi với đỉnh núi Cấm cao hơn 700 mét, ngọn núi cao nhất miền Tây Nam Bộ.",
+   "vung": "An Giang",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Nóc nhà miền Tây",
+     "dong": [
+      "Núi Cấm – Thất Sơn"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Núi Cấm",
+     "lon": 104.988,
+     "lat": 10.499,
+     "span": 15.0,
+     "khi": "Ngay bên cạnh"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Và vươn xa nhất ngoài khơi là đặc khu Thổ Châu, hòn đảo tiền tiêu yên bình giữa vùng biển tây nam Tổ quốc.",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Đặc khu thứ ba",
+     "dong": [
+      "Đặc khu Thổ Châu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đặc khu Thổ Châu",
+     "lon": 103.475,
+     "lat": 9.305,
+     "span": 15.0,
+     "khi": "ngoài khơi",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Rừng tràm mùa nước nổi, đỉnh núi Cấm và ba đặc khu biển đảo. Bản đồ du lịch độc nhất miền Tây Nam Bộ.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết du lịch",
+     "dong": [
+      "Từ Bảy Núi ra đảo ngọc"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đi An Giang mới, bạn chọn Phú Quốc, rừng tràm Trà Sư hay núi Cấm trước? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi An Giang • Tập 1/4",
+     "dong": [
+      "Bạn chọn nơi nào trước?"
+     ]
+    }
+   ],
+   "nut": "Phú Quốc, Trà Sư hay Núi Cấm?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng đi thuyền rừng tràm Trà Sư, chiều tắm biển Phú Quốc. Nay cả hai đã ở chung một tỉnh.",
+  "Ai bảo miền Tây không có núi và đảo lớn? Tỉnh này có cả nóc nhà miền Tây lẫn ba đặc khu biển đảo.",
+  "Tỉnh duy nhất Việt Nam có tới ba đặc khu: Phú Quốc, Kiên Hải và Thổ Châu. Bạn đã đi hết chưa?"
+ ],
+ "can_doi_chieu": [
+  "Phú Quốc đăng cai Tuần lễ Cấp cao APEC 2027; An Giang mới có 3 đặc khu (Phú Quốc, Kiên Hải, Thổ Châu) theo Nghị quyết 202/2025/QH15",
+  "Đỉnh núi Cấm các nguồn ghi 705 m đến 716 m nên lời đọc dùng \"hơn 700 mét\"; Thổ Châu không có ảnh vệ tinh trong bộ này nên máy tự tô màu đảo"
+ ],
+ "nguon": [
+  "https://www.vcci.com.vn/tin-tuc/an-giang-moi-tinh-duy-nhat-co-ba-dac-khu-phu-quoc-la-trung-tam-kinh-te-bien",
+  "https://baotintuc.vn (Phú Quốc đăng cai Tuần lễ Cấp cao APEC 2027)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Kiên Giang và An Giang thành tỉnh An Giang)"
+ ]
+}
