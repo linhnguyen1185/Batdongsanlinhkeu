@@ -1,0 +1,305 @@
+{
+ "ma": 21,
+ "ten": "Đà Nẵng",
+ "kieu_hook": "Lật quan niệm",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "mo_dau",
+   "loi": "Đà Nẵng bây giờ có biên giới với nước Lào. Bạn không nghe nhầm đâu.",
+   "tieu_de": [
+    {
+     "nho": "Địa danh Việt Nam",
+     "dong": [
+      "Đà Nẵng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Thành phố mới rộng gần 11.860 cây số vuông, gấp hơn ba lần Hà Nội.",
+   "so": [
+    {
+     "nho": "Diện tích",
+     "gt": "11.859,59 km²",
+     "khi": "rộng"
+    }
+   ]
+  },
+  {
+   "hinh": "toa_do",
+   "loi": "Phần đất liền trải từ 14 độ 57 phút đến 16 độ 12 phút vĩ bắc, và từ 107 độ 12 phút đến 108 độ 44 phút kinh đông."
+  },
+  {
+   "hinh": "giap",
+   "loi": "Phía bắc giáp Huế, phía nam giáp Quảng Ngãi. Phía tây là nước Lào, phía đông là Biển Đông.",
+   "giap": [
+    {
+     "ma": 20,
+     "phu": "phía bắc",
+     "khi": "Huế"
+    },
+    {
+     "ma": 22,
+     "phu": "phía nam",
+     "khi": "Quảng Ngãi"
+    },
+    {
+     "ten": "Lào",
+     "khi": "Lào",
+     "lon": 107.1,
+     "lat": 15.6
+    },
+    {
+     "ten": "Biển Đông",
+     "khi": "Biển Đông",
+     "lon": 108.75,
+     "lat": 15.95,
+     "bien": true
+    }
+   ]
+  },
+  {
+   "hinh": "do_cao",
+   "loi": "Từ bãi biển, đất dâng thẳng lên núi cao. Phía tây nam là khối núi Ngọc Linh.",
+   "mui_ten": {
+    "tu": [
+     108.35,
+     15.85
+    ],
+    "den": [
+     107.7,
+     15.5
+    ],
+    "khi": "dâng"
+   },
+   "ghim": [
+    {
+     "ten": "Núi Ngọc Linh",
+     "lon": 107.97,
+     "lat": 15.1,
+     "khi": "Ngọc"
+    }
+   ]
+  },
+  {
+   "hinh": "do_cao",
+   "loi": "Khoảng 9 phần trăm thành phố thấp dưới 10 mét. Phần trên 200 mét chừng 64 phần trăm.",
+   "thanh": [
+    {
+     "nhan": "Dưới 10 m",
+     "gt": 8.5
+    },
+    {
+     "nhan": "Từ 10 đến 200 m",
+     "gt": 27.8
+    },
+    {
+     "nhan": "Trên 200 m",
+     "gt": 63.7
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Tự tính từ dữ liệu độ cao",
+     "dong": [
+      "Cao thấp ra sao?"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Bờ biển kéo dài từ vịnh Đà Nẵng, qua Hội An, xuống tới Chu Lai.",
+   "ghim": [
+    {
+     "ten": "Chu Lai",
+     "lon": 108.7,
+     "lat": 15.42,
+     "khi": "Chu Lai"
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và đường sắt cùng đi dọc bờ biển. Quốc lộ 14B rẽ lên vùng núi.",
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Đường sắt",
+     "khi": "đường sắt",
+     "sat": true
+    },
+    {
+     "nhan": "Quốc lộ 14B",
+     "khi": "Quốc lộ 14B",
+     "ref": [
+      "QL.14B",
+      "QL14B"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Từ ngày 1 tháng 7 năm 2025, Quảng Nam và Đà Nẵng về một. Trước năm 1997, họ từng chung tỉnh Quảng Nam – Đà Nẵng.",
+   "tieu_de": [
+    {},
+    {
+     "nho": "Trước năm 1997",
+     "dong": [
+      "Từng là tỉnh",
+      "Quảng Nam – Đà Nẵng"
+     ],
+     "khi": "Trước"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lớp thứ nhất là Đà Nẵng cũ. Bán đảo Sơn Trà che chắn cho thành phố bên sông Hàn.",
+   "vung": "Đà Nẵng",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "dong": [
+      "Thành phố biển"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Sơn Trà",
+     "lon": 108.27,
+     "lat": 16.11,
+     "span": 16.0,
+     "khi": "Sơn Trà"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lớp thứ hai là Quảng Nam cũ. Phố cổ Hội An là di sản thế giới từ năm 1999.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "dong": [
+      "Phố cổ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hội An",
+     "lon": 108.328,
+     "lat": 15.877,
+     "span": 11.0,
+     "khi": "Hội An"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cùng năm đó, Mỹ Sơn cũng được ghi danh. Đây là thung lũng đền tháp của người Chăm.",
+   "vung": "Quảng Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "dong": [
+      "Đền tháp"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Mỹ Sơn",
+     "lon": 108.124,
+     "lat": 15.764,
+     "span": 11.0,
+     "khi": "Mỹ Sơn"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lớp thứ ba là biển đảo. Cù Lao Chàm ở gần bờ. Xa hơn nhiều là đặc khu Hoàng Sa của Việt Nam.",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "dong": [
+      "Biển đảo"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cù Lao Chàm",
+     "lon": 108.52,
+     "lat": 15.95,
+     "span": 18.0,
+     "khi": "Cù Lao Chàm"
+    },
+    {
+     "ten": "Hoàng Sa",
+     "lon": 110.6,
+     "lat": 16.3,
+     "span": 900.0,
+     "khi": "Xa",
+     "ngoai": true,
+     "xa": true,
+     "an": true,
+     "nghieng": 0,
+     "xoay": 0
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Bãi biển, phố cổ và núi rừng. Hơn ba triệu người trong một thành phố mới.",
+   "so": [
+    {
+     "nho": "Dân số",
+     "gt": "> 3 triệu người",
+     "khi": "Hơn"
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Với bạn, Hội An nay là Đà Nẵng, hay vẫn là Quảng Nam? Bình luận nhé.",
+   "nut": "Đà Nẵng hay Quảng Nam?"
+  }
+ ],
+ "hook_khac": [
+  "Hai di sản thế giới, một bán đảo và một quần đảo. Tất cả trong một thành phố.",
+  "Sáng tắm biển, trưa phố cổ, chiều lên núi sâm. Vẫn là một thành phố."
+ ],
+ "can_doi_chieu": [
+  "Quảng Nam – Đà Nẵng tách từ 1/1/1997: kiến thức phổ biến"
+ ],
+ "nguon": [
+  "https://baovanhoa.vn/van-hoa/hoi-an-my-son-26-nam-duoc-cong-nhan-di-san-van-hoa-the-gioi-185551.html",
+  "https://vnexpress.net/sap-nhap-doi-quang-nam-va-da-nang-4917093.html",
+  "Nghị quyết 202/2025/QH15 (tỉnh, thành sau sắp xếp); diện tích, dân số theo bảng 34-tinh-thanh.csv của skill",
+  "Tọa độ, giáp ranh, tỉ lệ độ cao: tự tính từ ranh giới và Terrain Tiles, không phải số công bố chính thức"
+ ]
+}

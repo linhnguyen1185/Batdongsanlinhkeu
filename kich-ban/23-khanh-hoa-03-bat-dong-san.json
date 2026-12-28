@@ -1,0 +1,317 @@
+{
+ "ma": 23,
+ "ten": "Khánh Hòa",
+ "kieu_hook": "Bất động sản dòng tiền",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Muốn tìm dòng tiền thật ở Khánh Hòa mới, đừng nhìn đất trống. Hãy nhìn đúng bốn cực đô thị này.",
+   "gan": [
+    {
+     "ten": "Nha Trang",
+     "lon": 109.1843,
+     "lat": 12.2485,
+     "span": 14.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Khánh Hòa • Bất động sản",
+     "dong": [
+      "Bốn cực dòng tiền"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Khánh Hòa mới gom trọn dải đô thị biển từ Vân Phong, qua Nha Trang, Cam Ranh, xuống tới Phan Rang.",
+   "tieu_de": [
+    {
+     "nho": "Đô thị hóa ven biển",
+     "dong": [
+      "Trục tăng trưởng mới"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Vân Phong",
+     "lon": 109.2726,
+     "lat": 12.5972,
+     "khi": "từ Vân Phong",
+     "ngoai": true
+    },
+    {
+     "ten": "Nha Trang",
+     "lon": 109.1843,
+     "lat": 12.2485,
+     "khi": "qua Nha Trang"
+    },
+    {
+     "ten": "Phan Rang",
+     "lon": 108.9865,
+     "lat": 11.577,
+     "khi": "Cam Ranh"
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Gần 490 cây số bờ biển là nền tảng lớn nhất để hút dòng tiền lưu trú, thương mại và dịch vụ quanh năm.",
+   "tieu_de": [
+    {
+     "nho": "Lợi thế cốt lõi",
+     "dong": [
+      "Chuỗi đô thị mặt biển"
+     ]
+    }
+   ],
+   "so": [
+    {
+     "nho": "Bờ biển",
+     "gt": "≈ 490 km",
+     "khi": "Gần"
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc Bắc Nam, quốc lộ 1 và đường sắt chạy song song, nối thẳng cả bốn cực đô thị trong một trục.",
+   "tieu_de": [
+    {
+     "nho": "Hạ tầng dẫn dòng vốn",
+     "dong": [
+      "Trục giao thông xương sống"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Đường sắt",
+     "khi": "đường sắt",
+     "sat": true
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Khánh Hòa cũ và Ninh Thuận cũ về chung một tỉnh, mở rộng hành lang đô thị biển liền mạch từ bắc xuống nam.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Hành lang đô thị liền mạch"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ nhất là lõi đô thị Nha Trang. Mật độ dân cư, khách sạn và dịch vụ cao nhất tỉnh, giữ dòng tiền cho thuê ổn định.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Dòng tiền lõi",
+     "dong": [
+      "Đô thị Nha Trang"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Nha Trang",
+     "lon": 109.1843,
+     "lat": 12.2485,
+     "span": 14.0,
+     "khi": "Cực thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Khi lõi ven biển dần chật kín, đô thị hóa Nha Trang mở mạnh sang khu tây và khu bắc để đón thêm dân sinh sống.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 1 • Đô thị mở rộng",
+     "dong": [
+      "Tây và Bắc Nha Trang"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Trung tâm Nha Trang",
+     "lon": 109.193,
+     "lat": 12.24,
+     "khi": "lõi ven biển",
+     "dx": -110,
+     "dy": 90
+    },
+    {
+     "ten": "Bắc Nha Trang",
+     "lon": 109.205,
+     "lat": 12.288,
+     "khi": "mở mạnh",
+     "dx": 95,
+     "dy": -125
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ hai là Cam Lâm và Bãi Dài Cam Ranh. Sân bay quốc tế sát biển kéo theo đô thị mới và chuỗi nghỉ dưỡng lớn.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Cực 2 • Đô thị sân bay",
+     "dong": [
+      "Cam Lâm – Bãi Dài"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bãi Dài – Cam Ranh",
+     "lon": 109.212,
+     "lat": 12.025,
+     "span": 18.0,
+     "khi": "Cực thứ hai"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ ba ở phía bắc là khu kinh tế Vân Phong. Vịnh nước sâu hút mạnh vốn cảng biển, công nghiệp và đô thị hậu cần.",
+   "vung": "Khánh Hòa",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Cực 3 • Cảng biển – Công nghiệp",
+     "dong": [
+      "Khu kinh tế Vân Phong"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vịnh Vân Phong",
+     "lon": 109.2726,
+     "lat": 12.5972,
+     "span": 32.0,
+     "khi": "Cực thứ ba",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực thứ tư là Phan Rang – Tháp Chàm thuộc Ninh Thuận cũ. Đô thị biển phía nam này hưởng lợi trực tiếp từ cao tốc nối lên Nha Trang.",
+   "vung": "Ninh Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Đô thị phía nam",
+     "dong": [
+      "Phan Rang – Tháp Chàm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Phan Rang – Tháp Chàm",
+     "lon": 108.9865,
+     "lat": 11.577,
+     "span": 16.0,
+     "khi": "Cực thứ tư"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Dọc bờ biển Bình Sơn và Ninh Chữ, hạ tầng thương mại và lưu trú đang mở rộng, tạo thêm cực đô thị biển mới cho phía nam tỉnh.",
+   "vung": "Ninh Thuận",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Cực 4 • Dải ven biển",
+     "dong": [
+      "Bình Sơn – Ninh Chữ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Biển Ninh Chữ",
+     "lon": 109.042,
+     "lat": 11.588,
+     "span": 14.0,
+     "khi": "Dọc bờ biển"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Dòng tiền hiện hữu ở Nha Trang, cửa ngõ Cam Ranh, công nghiệp Vân Phong và dư địa mở rộng tại Phan Rang.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết bất động sản",
+     "dong": [
+      "Bốn cực đô thị Khánh Hòa"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Xét về dòng tiền và đô thị hóa, bạn chọn Nha Trang, Cam Lâm hay Phan Rang? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Khánh Hòa • Tập 3/4",
+     "dong": [
+      "Bạn chọn cực nào?"
+     ]
+    }
+   ],
+   "nut": "Nha Trang, Cam Lâm hay Phan Rang?"
+  }
+ ],
+ "hook_khac": [
+  "Khánh Hòa mới có gần 490 cây số bờ biển. Nhưng dòng tiền bất động sản chỉ tập trung vào đúng bốn điểm này.",
+  "Sân bay quốc tế, cảng nước sâu và cao tốc Bắc Nam cùng đi qua một tỉnh. Đâu là cực đô thị hóa mạnh nhất?",
+  "Đừng mua đất theo tin đồn sau sáp nhập. Nhìn từ vệ tinh, bốn cực đô thị này mới là nơi giữ dòng tiền thật."
+ ],
+ "can_doi_chieu": [
+  "Định hướng phát triển đô thị sân bay Cam Lâm, Khu kinh tế Vân Phong (cảng biển – logistics – công nghiệp) và cao tốc Bắc Nam (Nha Trang – Cam Lâm – Vĩnh Hảo) theo Quy hoạch chung tỉnh Khánh Hòa; cần kiểm tra thêm điều chỉnh quy hoạch chi tiết sau sáp nhập 2025",
+  "Độ dài bờ biển khoảng 490 km: số liệu báo chí công bố sau khi hợp nhất Khánh Hòa và Ninh Thuận",
+  "Nội dung mang tính phân tích không gian đô thị và hạ tầng, không phải khuyến nghị đầu tư hay cam kết sinh lời"
+ ],
+ "nguon": [
+  "https://vietnamnews.vn/life-style/1716377/new-khanh-hoa-province-will-have-longest-coastline-in-viet-nam.html",
+  "https://baokhanhhoa.vn (Quy hoạch chung đô thị Khánh Hòa, đô thị mới Cam Lâm, Khu kinh tế Vân Phong)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Ninh Thuận và Khánh Hòa thành tỉnh Khánh Hòa)"
+ ]
+}

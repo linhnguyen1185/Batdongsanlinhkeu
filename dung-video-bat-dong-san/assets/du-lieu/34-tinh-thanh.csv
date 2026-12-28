@@ -1,0 +1,35 @@
+﻿ma,ten,loai,trung_tam,vung,dien_tich_km2,dan_so,mat_do,gop_tu,dac_khu
+1,Hà Nội,Thành phố trực thuộc trung ương,Hoàn Kiếm,Đồng bằng sông Hồng,3359.84,8807523,2621,Giữ nguyên,
+2,Cao Bằng,Tỉnh,Thục Phán,Trung du và miền núi phía Bắc,6700.39,573119,86,Giữ nguyên,
+3,Tuyên Quang,Tỉnh,Minh Xuân,Trung du và miền núi phía Bắc,13795.5,1865270,135,"Hà Giang, Tuyên Quang",
+4,Lào Cai,Tỉnh,Yên Bái,Trung du và miền núi phía Bắc,13256.92,1778785,134,"Yên Bái, Lào Cai",
+5,Điện Biên,Tỉnh,Điện Biên Phủ,Trung du và miền núi phía Bắc,9539.93,673091,71,Giữ nguyên,
+6,Lai Châu,Tỉnh,Tân Phong,Trung du và miền núi phía Bắc,9068.73,512601,57,Giữ nguyên,
+7,Sơn La,Tỉnh,Chiềng Cơi,Trung du và miền núi phía Bắc,14108.89,1404587,100,Giữ nguyên,
+8,Thái Nguyên,Tỉnh,Phan Đình Phùng,Trung du và miền núi phía Bắc,8375.21,1799489,215,"Bắc Kạn, Thái Nguyên",
+9,Lạng Sơn,Tỉnh,Lương Văn Tri,Trung du và miền núi phía Bắc,8310.18,881384,106,Giữ nguyên,
+10,Quảng Ninh,Thành phố trực thuộc trung ương,Hạ Long,Đồng bằng sông Hồng,6207.95,1497447,241,Giữ nguyên,"Vân Đồn, Cô Tô"
+11,Phú Thọ,Tỉnh,Việt Trì,Trung du và miền núi phía Bắc,9361.38,4022638,430,"Vĩnh Phúc, Hòa Bình, Phú Thọ",
+12,Bắc Ninh,Thành phố trực thuộc trung ương,Bắc Giang,Đồng bằng sông Hồng,4718.6,3619433,767,"Bắc Giang, Bắc Ninh",
+13,Hải Phòng,Thành phố trực thuộc trung ương,Thủy Nguyên,Đồng bằng sông Hồng,3194.72,4664124,1460,"Hải Phòng, Hải Dương","Bạch Long Vĩ, Cát Hải"
+14,Hưng Yên,Tỉnh,Phố Hiến,Đồng bằng sông Hồng,2514.81,3567943,1419,"Thái Bình, Hưng Yên",
+15,Ninh Bình,Tỉnh,Hoa Lư,Đồng bằng sông Hồng,3942.62,4412264,1119,"Hà Nam, Nam Định, Ninh Bình",
+16,Thanh Hóa,Tỉnh,Hạc Thành,Bắc Trung Bộ,11114.71,4324783,389,Giữ nguyên,
+17,Nghệ An,Tỉnh,Trường Vinh,Bắc Trung Bộ,16486.5,3831694,232,Giữ nguyên,
+18,Hà Tĩnh,Tỉnh,Thành Sen,Bắc Trung Bộ,5994.45,1622901,271,Giữ nguyên,
+19,Quảng Trị,Tỉnh,Đồng Hới,Bắc Trung Bộ,12700.0,1870845,147,"Quảng Bình, Quảng Trị",Cồn Cỏ
+20,Huế,Thành phố trực thuộc trung ương,Thuận Hóa,Bắc Trung Bộ,4947.11,1432986,290,Giữ nguyên,
+21,Đà Nẵng,Thành phố trực thuộc trung ương,Hải Châu,Duyên hải Nam Trung Bộ và Tây Nguyên,11859.59,3065628,258,"Đà Nẵng, Quảng Nam",Hoàng Sa
+22,Quảng Ngãi,Tỉnh,Cẩm Thành,Duyên hải Nam Trung Bộ và Tây Nguyên,14832.55,2161755,146,"Kon Tum, Quảng Ngãi",Lý Sơn
+23,Khánh Hòa,Tỉnh,Nha Trang,Duyên hải Nam Trung Bộ và Tây Nguyên,8555.86,2243554,262,"Ninh Thuận, Khánh Hòa",Trường Sa
+24,Gia Lai,Tỉnh,Quy Nhơn,Duyên hải Nam Trung Bộ và Tây Nguyên,21576.53,3583693,166,"Bình Định, Gia Lai",
+25,Đắk Lắk,Tỉnh,Buôn Ma Thuột,Duyên hải Nam Trung Bộ và Tây Nguyên,18096.4,3346853,185,"Phú Yên, Đắk Lắk",
+26,Lâm Đồng,Tỉnh,Xuân Hương - Đà Lạt,Duyên hải Nam Trung Bộ và Tây Nguyên,24233.07,3872999,160,"Đắk Nông, Bình Thuận, Lâm Đồng",Phú Quý
+27,Tây Ninh,Tỉnh,Long An,Đông Nam Bộ,8536.44,3254170,381,"Long An, Tây Ninh",
+28,Đồng Nai,Thành phố trực thuộc trung ương,Trấn Biên,Đông Nam Bộ,12737.18,4491408,353,"Bình Phước, Đồng Nai",
+29,TP. Hồ Chí Minh,Thành phố trực thuộc trung ương,Sài Gòn,Đông Nam Bộ,6772.59,14002598,2068,"TP. Hồ Chí Minh, Bà Rịa - Vũng Tàu, Bình Dương",Côn Đảo
+30,Vĩnh Long,Tỉnh,Long Châu,Đồng bằng sông Cửu Long,6296.2,4257581,676,"Bến Tre, Trà Vinh, Vĩnh Long",
+31,Đồng Tháp,Tỉnh,Mỹ Tho,Đồng bằng sông Cửu Long,5938.64,4370046,736,"Tiền Giang, Đồng Tháp",
+32,An Giang,Tỉnh,Rạch Giá,Đồng bằng sông Cửu Long,9888.91,4952238,501,"Kiên Giang, An Giang","Kiên Hải, Phú Quốc, Thổ Châu"
+33,Cần Thơ,Thành phố trực thuộc trung ương,Ninh Kiều,Đồng bằng sông Cửu Long,6360.83,4199824,660,"Cần Thơ, Sóc Trăng, Hậu Giang",
+34,Cà Mau,Tỉnh,Tân Thành,Đồng bằng sông Cửu Long,7942.39,2606672,328,"Bạc Liêu, Cà Mau",

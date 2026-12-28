@@ -1,0 +1,11 @@
+# riêng từng máy
+duong-dan.json
+.DS_Store
+__pycache__/
+.venv*/
+
+# tệp nặng, dựng lại được
+dung/
+DONE/
+*.mp4
+*.wav
