@@ -32,6 +32,13 @@ def nen():
         t=tt(.5);k=int(q*SR);f=H[(q//8)%4][q%4]*2;y[k:k+len(t)]+=np.sin(2*np.pi*f*t)*np.exp(-t*7)*.55
     return y
 fx+=nen()*.035;put(tram(1.4,46),.05,.4)
+if KB.get('hook_manh'):
+    # Hook âm thanh 3-5 giây đầu: riser lao vào -> impact khóa mục tiêu -> nhịp xung điện tử
+    put(tua(.55),0.,.42);put(vut(.55),.02,.45)
+    put(tram(1.2,48),.50,.65);put(dau(),.52,.48);put(tach(),.52,.45);put(keng(1320),.54,.22)
+    t_ht=min(E(1),5.2)
+    for t0 in np.arange(1.0,max(1.0,t_ht-.25),.45):put(tach(),float(t0),.14)
+    put(vut(.65),max(.8,E(1)-.3),.35);put(dau(),max(.9,E(1)-.08),.28)
 for i,c in enumerate(KB['canh'],1):
     if i>1:put(vut(.95),C(i)-.05,.26)
     khi=lambda o,m=None:at(i,o['khi']) if o.get('khi') else (m if m is not None else C(i)+.6)
@@ -39,8 +46,8 @@ for i,c in enumerate(KB['canh'],1):
     for g in c.get('gan',[]):put(vut(1),khi(g),.24);put(bop(560),khi(g)+.8,.15)
     for k in('ghim','giap','nhan','thanh','duong'):
         for g in c.get(k,[]):put(bop(560),khi(g),.16);put(tach(),khi(g),.2)
-    for g in c.get('so',[]):put(keng(980),khi(g),.12)
-    for g in c.get('tieu_de',[])[1:]:put(keng(880),khi(g),.1)
+    for g in c.get('so',[]):put(keng(1480 if i==1 and KB.get('hook_manh') else 980),khi(g),.22 if i==1 and KB.get('hook_manh') else .12)
+    for g in c.get('tieu_de',[])[1:]:put(keng(1180 if i==1 and KB.get('hook_manh') else 880),khi(g),.18 if i==1 and KB.get('hook_manh') else .1)
     if c['hinh']=='toa_do':
         for k in(.14,.3,.5,.68):put(tach(),C(i)+(E(i)-C(i))*k,.4)
     if c['hinh']=='gop':put(tram(1.1,58),C(i)+.4,.3)

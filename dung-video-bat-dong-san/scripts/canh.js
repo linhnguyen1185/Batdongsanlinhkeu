@@ -22,7 +22,9 @@ KB.canh.forEach((c,q)=>{const i=q+1,a=C0(i),z=C1(i),D=z-a,vao=q?a+Math.min(1.6,D
  if(c.hinh=='mo_dau'){const bay=c.bay?at(i,c.bay)-.1:a+(q?Math.min(2.2,D*.5):Math.min(1.7,D*.35));key(q?a+Math.min(1.5,D*.33):0,q?VNB:VNA);key(bay,VNB);if(D-(bay-a)>2.6){key(bay+1.9,[...CT0,FIT*1.06,28,0]);key(z,[...CT0,FIT*1.0,34,-5])}else key(z+.5,[...CT0,FIT*1.03,30,0]);return}
  const G=(c.gan||[]).map(g=>({g,t:dem(i,g,a)})).sort((x,y)=>x.t-y.t),p=tuthe(c,q);
  if(c.hinh=='can_canh'||(G.length&&G[0].t<a+2.2)){}else{key(vao,p);key(G.length?G[0].t-.15:z-.15,lech(p,.94,q%2?7:-7,1.08))}
- G.forEach(({g,t},j)=>{const y=[g.lon,g.lat,g.span,g.nghieng??54,g.xoay??-14],den=!q&&!j?0:Math.max(t,a)+1.3,di=j<G.length-1?G[j+1].t-.15:z-.1;key(den,y);key(Math.max(den+.4,di),lech(y,.88,16,1.05))})});
+ G.forEach(({g,t},j)=>{const y=[g.lon,g.lat,g.span,g.nghieng??54,g.xoay??-14],di=j<G.length-1?G[j+1].t-.15:z-.1;
+  if(KB.hook_manh&&!q&&!j&&c.hinh=='can_canh'){key(0,[g.lon,g.lat,g.span*3.4,18,-36]);key(.68,y);key(Math.max(1.2,di),lech(y,.84,22,1.06));return}
+  const den=!q&&!j?0:Math.max(t,a)+1.3;key(den,y);key(Math.max(den+.4,di),lech(y,.88,16,1.05))})});
 key(C1(CN)+.5,lech(tuthe(KB.canh[CN-1],CN),1.05,14));
 function may(t){let i=0;while(i<KM.length-2&&t>KM[i+1][0])i++;const a=KM[i],b=KM[i+1],lin=cl((t-a[0])/Math.max(.01,b[0]-a[0])),u=ez(lin),xa=Math.hypot((a[1]-b[1])*kx,(a[2]-b[2])*110);const q=Math.abs(Math.log(a[3]/b[3]))<.15&&xa<a[3]*.1?lin*.35+u*.65:u;
  // bay giữa hai điểm xa nhau thì lùi máy ra giữa chừng
@@ -84,6 +86,12 @@ function ve(t){const cam=may(t);NOI=noi(cam[2]);datMay(cam);const c=K.span;
  CU.forEach((k,j)=>{if(tt[j]>.02&&c<900)vien(HH.cu[k].slice(0,3),mau(MAU[j],.35),cl(tt[j]*1.9),4,16)});
  KB.canh.forEach((s,q)=>{if(t>C0(q+1)-1&&t<C1(q+1)+1)lop1(t,s,q+1)});
  for(const n of NG)ghim(t,n.t,n.b,n.q,n.s,n.m,n.dx,n.dy,n.phu);
+ if(KB.hook_manh&&t<C1(1)+.35&&KB.canh[0].gan?.[0]){
+  const o=KB.canh[0].gan[0],u=cua(t,.22,C1(1)+.2,.25),p=P(o.lon,o.lat);
+  if(u>0){const sp=1+1.6*(1-seg(t,.22,.48)),r1=92*sp,r2=134*sp;g.save();g.translate(...p);g.globalAlpha=u*.92;g.strokeStyle='#ffd84a';g.shadowColor='#ff6a4d';g.shadowBlur=18;g.lineWidth=4;g.save();g.rotate(t*1.6);g.setLineDash([24,16]);g.beginPath();g.arc(0,0,r1,0,7);g.stroke();g.restore();g.save();g.rotate(-t*1.1);g.strokeStyle='#5fe3ff';g.lineWidth=3;g.setLineDash([14,22]);g.beginPath();g.arc(0,0,r2,0,7);g.stroke();g.restore();
+   const b=72*sp,l=22;g.strokeStyle='#fff';g.lineWidth=5;g.setLineDash([]);for(const[sx,sy]of[[-1,-1],[1,-1],[1,1],[-1,1]]){g.beginPath();g.moveTo(sx*b,sy*(b-l));g.lineTo(sx*b,sy*b);g.lineTo(sx*(b-l),sy*b);g.stroke()}g.restore()}
+  if(t>=.48&&t<=.85){const fl=Math.exp(-14*(t-.48))*.24;g.save();g.globalAlpha=fl;g.fillStyle='#ffe8a3';g.fillRect(0,0,W,H);g.restore()}
+ }
  phude(t);T('Ảnh vệ tinh: Sentinel-2 cloudless 2016, EOX (dữ liệu Copernicus) • Đường: © OpenStreetMap • Độ cao: Terrain Tiles',540,1890,18,{w:500,a:.6,sh:3})}
 // ---- phụ đề: chia theo dấu câu, tránh cắt giữa tên riêng và con số
 const CUM=['ki lô mét vuông','cây số vuông','cây số','triệu người','phần trăm','vĩ bắc','kinh đông','diện tích','đường bờ','bờ biển','cao tốc','quốc lộ','đường sắt','biên giới','khu công nghiệp','di sản','thế giới','hỗn hợp','thiên nhiên','văn hóa','vườn quốc gia','cửa khẩu','sân bay','cảng biển','đồng bằng','cao nguyên','thành phố','đền tháp','rừng già','công viên','địa chất','núi lửa','vệ tinh','nhà máy','hồ nước','Việt Nam','Trung Quốc','Biển Đông','bình luận','cho mình','chính thức','Lớp thứ nhất','Lớp thứ hai','Lớp thứ ba','tháng 7','năm 2025','cao nhất','láng giềng','trung tâm','phía bắc','phía nam','phía đông','phía tây'].map(x=>nz(x).split(' '));

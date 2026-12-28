@@ -1,0 +1,330 @@
+{
+ "ma": 15,
+ "ten": "Ninh Bình",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Du lịch 3 miền cảnh sắc)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Một chuyến đi qua ba miền cảnh sắc. Đây là sáu tọa độ du lịch đẹp nhất Ninh Bình mới.",
+   "gan": [
+    {
+     "ten": "Tràng An",
+     "lon": 105.9181,
+     "lat": 20.2527,
+     "span": 14.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Ninh Bình mới • Tập 1/4",
+     "dong": [
+      "Ba miền cảnh sắc"
+     ],
+     "mau": "#22e0b8"
+    },
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "6 điểm phải đến"
+     ],
+     "mau": "#ffd84a",
+     "khi": "sáu tọa độ"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Hành trình nổi bật",
+     "gt": "6 TỌA ĐỘ VÀNG",
+     "khi": "sáu tọa độ"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Ninh Bình mới trải từ hồ chùa Tam Chúc phía bắc, qua lõi di sản Tràng An, ra tới cửa biển Xuân Thủy.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "Từ núi đá ra cửa biển"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Hồ Tam Chúc",
+     "lon": 105.8002,
+     "lat": 20.5632,
+     "khi": "Tam Chúc",
+     "dx": -125,
+     "dy": -65
+    },
+    {
+     "ten": "Tràng An",
+     "lon": 105.9181,
+     "lat": 20.2527,
+     "khi": "Tràng An",
+     "dx": -135,
+     "dy": 65
+    },
+    {
+     "ten": "Xuân Thủy",
+     "lon": 106.5826,
+     "lat": 20.2279,
+     "khi": "ra tới",
+     "dx": 115,
+     "dy": 30
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Không chỉ có núi đá và hang động, Ninh Bình mới còn có bờ biển dài với bãi tắm Thịnh Long, Quất Lâm và rừng ngập mặn.",
+   "tieu_de": [
+    {
+     "nho": "Không gian mới",
+     "dong": [
+      "Bờ biển và rừng ngập mặn"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và đường sắt nối thẳng từ Hà Nội xuống, giúp bạn đi trọn cả sáu điểm chỉ trong hai ngày cuối tuần.",
+   "tieu_de": [
+    {
+     "nho": "Di chuyển dễ dàng",
+     "dong": [
+      "Cách Hà Nội một giờ chạy xe"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Đường sắt",
+     "khi": "đường sắt",
+     "sat": true
+    },
+    {
+     "nhan": "Quốc lộ 10",
+     "khi": "hai ngày",
+     "ref": [
+      "QL.10",
+      "QL10"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Hà Nam, Nam Định và Ninh Bình cũ về một, ghép trọn ba cung đường du lịch núi, hồ và biển liền nhau.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Ba cung đường về một"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng một là quần thể Tràng An và Tam Cốc. Di sản thế giới hỗn hợp duy nhất Việt Nam đưa thuyền luồn qua hang đá giữa đồng lúa.",
+   "vung": "Ninh Bình",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Di sản UNESCO 2014",
+     "dong": [
+      "Tràng An – Tam Cốc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tràng An – Tam Cốc",
+     "lon": 105.922,
+     "lat": 20.235,
+     "span": 15.0,
+     "khi": "Chặng một"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay gần đó là Hang Múa với đỉnh núi nhìn trọn đồng lúa, cùng quần thể chùa Bái Đính rộng lớn bên sườn núi.",
+   "vung": "Ninh Bình",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Săn cảnh từ trên cao",
+     "dong": [
+      "Hang Múa – Bái Đính"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hang Múa",
+     "lon": 105.9357,
+     "lat": 20.2391,
+     "span": 13.0,
+     "khi": "Ngay gần đó"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngược về phía tây là vườn quốc gia Cúc Phương. Đây là vườn quốc gia đầu tiên của Việt Nam, nổi tiếng với rừng già và mùa bướm.",
+   "vung": "Ninh Bình",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Rừng già 1962",
+     "dong": [
+      "Vườn quốc gia Cúc Phương"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "VQG Cúc Phương",
+     "lon": 105.6177,
+     "lat": 20.3163,
+     "span": 18.0,
+     "khi": "Ngược về phía tây"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lên phía bắc thuộc Hà Nam cũ là hồ Tam Chúc. Mặt hồ rộng lớn tựa lưng vào dãy núi đá vôi, là điểm du lịch tâm linh nổi tiếng.",
+   "vung": "Hà Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • Hà Nam cũ",
+     "dong": [
+      "Hồ Tam Chúc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Hồ Tam Chúc",
+     "lon": 105.8002,
+     "lat": 20.5632,
+     "span": 14.0,
+     "khi": "Lên phía bắc"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuôi ra cửa sông Hồng thuộc Nam Định cũ là vườn quốc gia Xuân Thủy. Khu Ramsar đầu tiên của Việt Nam là sân ga của chim di cư.",
+   "vung": "Nam Định",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Khu Ramsar 1989",
+     "dong": [
+      "Vườn quốc gia Xuân Thủy"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Xuân Thủy",
+     "lon": 106.5826,
+     "lat": 20.2279,
+     "span": 18.0,
+     "khi": "Xuôi ra cửa"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Dọc bờ biển còn có Thịnh Long và Quất Lâm, mang tới không gian gió biển ngay trong cùng một chuyến đi Ninh Bình.",
+   "vung": "Nam Định",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Biển Nam Định cũ",
+     "dong": [
+      "Biển Thịnh Long – Quất Lâm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Biển Thịnh Long",
+     "lon": 106.2223,
+     "lat": 20.0416,
+     "span": 16.0,
+     "khi": "Dọc bờ biển"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Di sản Tràng An, rừng già Cúc Phương, hồ Tam Chúc và biển Xuân Thủy. Một bản đồ du lịch đủ cả núi, rừng lẫn biển.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết du lịch",
+     "dong": [
+      "Ninh Bình mới ba miền cảnh"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Sáu tọa độ du lịch Ninh Bình mới, bạn đã đi được mấy nơi? Bình luận để đón xem tập đặc sản nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Ninh Bình • Tập 1/4",
+     "dong": [
+      "Bạn đã đi mấy trên 6?"
+     ]
+    }
+   ],
+   "nut": "Bạn đã đi mấy trên 6?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng chèo thuyền Tràng An, trưa sang hồ Tam Chúc, chiều ngắm chim di cư ở Xuân Thủy. Tất cả nay chung một tỉnh.",
+  "Cách Hà Nội chỉ hơn một giờ chạy xe, nhưng tỉnh này gom đủ di sản thế giới, rừng già lẫn cửa biển.",
+  "Đừng chỉ ghé Tràng An rồi về. Ninh Bình mới còn tận năm tọa độ du lịch đỉnh cao khác."
+ ],
+ "can_doi_chieu": [
+  "Ảnh nền vệ tinh chụp năm 2016 nên khu Tam Chúc thấy rõ hồ nước và núi đá vôi hơn là cụm công trình mới",
+  "Tràng An UNESCO 2014, VQG Cúc Phương thành lập 1962, VQG Xuân Thủy Ramsar 1989; Hang Múa, Bái Đính, biển Thịnh Long và Quất Lâm: điểm du lịch phổ biến"
+ ],
+ "nguon": [
+  "https://whc.unesco.org/en/list/1438/ (Tràng An – Di sản Thế giới hỗn hợp 2014)",
+  "https://vuonquocgiacucphuong.vn (VQG Cúc Phương – 1962)",
+  "https://vuonquocgiaxuanthuy.org.vn (VQG Xuân Thủy – Khu Ramsar đầu tiên của VN 1989)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Hà Nam, Nam Định, Ninh Bình thành tỉnh Ninh Bình)"
+ ]
+}

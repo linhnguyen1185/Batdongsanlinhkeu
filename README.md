@@ -1,24 +1,31 @@
-# Batdongsanlinhkeu — Quy trình Dựng Video Bất Động Sản Tỉnh Thành Từ Bản Đồ Vệ Tinh
+# Batdongsanlinhkeu — Bộ Quy Trình Chuỗi 4 Video Chuyên Đề Tỉnh Thành (Bản Đồ Vệ Tinh + Hook 3 Lớp)
 
-Bộ quy trình và mã nguồn dựng **video dọc 9:16 (1080×1920, 75–85 giây)** chuyên đề **Bất động sản tỉnh, thành Việt Nam sau sáp nhập 2025** — tập trung vào các **cực có giá trị dòng tiền cao, đô thị hóa lớn và trục hạ tầng liên kết**, loại bỏ hoàn toàn các phần địa lý cơ bản (*tọa độ, diện tích, độ cao, giáp ranh*).
+Bộ quy trình và mã nguồn dựng **chuỗi 4 video dọc 9:16 (1080×1920, 75–85 giây/tập)** cho **34 tỉnh, thành Việt Nam sau sáp nhập 2025** — loại bỏ hoàn toàn phần địa lý cơ bản (*tọa độ, diện tích, độ cao, giáp ranh*) và tích hợp **Hook 3 lớp trong 3–5 giây đầu (`hook_manh: true`)**:
+1. **Hook âm thanh (`am.py`):** Riser lao tốc độ cao → Sub-bass impact + tiếng khóa mục tiêu → nhịp xung radar `0.45s`.
+2. **Hook hình ảnh (`canh.js`):** Cú lao vệ tinh `3,4×` → chớp sáng nhẹ + 2 vòng radar xoay ngược chiều & khung ngắm HUD 4 góc → tiêu đề nhảy 2 nhịp + con số bùng sáng.
+3. **Hook audio (JSON):** Lời mở đầu 2 nhịp ngắn dưới 5 giây tạo tò mò tức thì.
 
-## Tài liệu & cấu trúc kho
+## 4 tệp quy trình `.md` cho 4 chủ đề
 
-| Đường dẫn | Nội dung |
-|---|---|
-| [`QUY-TRINH-VIDEO-BAT-DONG-SAN.md`](QUY-TRINH-VIDEO-BAT-DONG-SAN.md) | **Tài liệu quy trình đầy đủ từ A–Z** (kiến trúc chuỗi 4 tập/tỉnh, công thức 12–14 cảnh BĐS, chọn cực dòng tiền, hook, mẹo tránh lỗi, lệnh chạy 6 bước) |
-| [`dung-video-bat-dong-san/SKILL.md`](dung-video-bat-dong-san/SKILL.md) | Tệp Skill chuẩn để kích hoạt nhanh với trợ lý AI (Antigravity, Claude Code…) |
-| [`dung-video-bat-dong-san/scripts/`](dung-video-bat-dong-san/scripts/) | Toàn bộ mã Python/JS tải ảnh vệ tinh, đường OSM, thu giọng VieNeu, khớp phụ đề Whisper và dựng MP4 |
-| [`dung-video-bat-dong-san/assets/du-lieu/`](dung-video-bat-dong-san/assets/du-lieu/) | Dữ liệu ranh giới 34 tỉnh, thành sau sáp nhập 2025 và bảng dân số/tỉnh cũ |
-| [`dung-video-bat-dong-san/references/`](dung-video-bat-dong-san/references/) | Tham chiếu khóa JSON, nguồn dữ liệu và xử lý lỗi |
-| [`kich-ban/23-khanh-hoa-01-du-lich.json`](kich-ban/23-khanh-hoa-01-du-lich.json) | **Mẫu Tập 1/4 — Du lịch** Khánh Hòa (13 cảnh, ~79 giây: *Nha Trang, Bãi Dài, Vân Phong – Mũi Đôi, Vĩnh Hy, Núi Chúa, Trường Sa*) |
-| [`kich-ban/23-khanh-hoa-02-dac-san.json`](kich-ban/23-khanh-hoa-02-dac-san.json) | **Mẫu Tập 2/4 — Đặc sản vùng miền** Khánh Hòa (13 cảnh, ~84 giây: *Yến sào Hòn Nội, Tôm hùm Bình Ba, Xoài Cam Lâm, Nho Ninh Phước, Muối Đầm Vua, Mắm Cà Ná & Cừu*) |
-| [`kich-ban/23-khanh-hoa-03-bat-dong-san.json`](kich-ban/23-khanh-hoa-03-bat-dong-san.json) | **Mẫu Tập 3/4 — Bất động sản** Khánh Hòa (13 cảnh, ~82 giây: 4 cực dòng tiền & đô thị hóa *Nha Trang, Cam Lâm – Bãi Dài, Vân Phong, Phan Rang – Ninh Chữ*) |
-| [`kich-ban/23-khanh-hoa-04-van-hoa.json`](kich-ban/23-khanh-hoa-04-van-hoa.json) | **Mẫu Tập 4/4 — Văn hóa** Khánh Hòa (13 cảnh, ~86 giây: *Tháp Bà Ponagar, Thành cổ Diên Khánh, Po Klong Garai, Katê & Po Rome, Gốm Bàu Trúc UNESCO, Dệt Mỹ Nghiệp & Raglai*) |
+| Tập | Tệp quy trình `.md` | Chủ đề |
+|---|---|---|
+| **Tập 1/4** | [`QUY-TRINH-01-DU-LICH.md`](QUY-TRINH-01-DU-LICH.md) | **Du lịch** — Danh thắng, vịnh/núi/đảo, cung đường trải nghiệm |
+| **Tập 2/4** | [`QUY-TRINH-02-DAC-SAN.md`](QUY-TRINH-02-DAC-SAN.md) | **Đặc sản vùng miền** — Vùng nguyên liệu, ẩm thực, làng nghề |
+| **Tập 3/4** | [`QUY-TRINH-03-BAT-DONG-SAN.md`](QUY-TRINH-03-BAT-DONG-SAN.md) | **Bất động sản** — Các cực giá trị dòng tiền cao & đô thị hóa lớn |
+| **Tập 4/4** | [`QUY-TRINH-04-VAN-HOA.md`](QUY-TRINH-04-VAN-HOA.md) | **Văn hóa** — Di sản UNESCO, đền tháp, cố đô, lễ hội, làng nghề |
 
-## Cài đặt nhanh
+## Kịch bản mẫu đã dựng thử thành công (`kich-ban/`)
 
-Yêu cầu Python 3 (khuyên dùng Python 3.13 để tương thích tốt `openai-whisper`), `ffmpeg` và kết nối mạng.
+### Ninh Bình mới (đủ 4/4 tập có `hook_manh: true`)
+- [`15-ninh-binh-01-du-lich.json`](kich-ban/15-ninh-binh-01-du-lich.json) · [`15-ninh-binh-02-dac-san.json`](kich-ban/15-ninh-binh-02-dac-san.json) · [`15-ninh-binh-03-bat-dong-san.json`](kich-ban/15-ninh-binh-03-bat-dong-san.json) · [`15-ninh-binh-04-van-hoa.json`](kich-ban/15-ninh-binh-04-van-hoa.json)
+
+### Khánh Hòa mới (đủ 4/4 tập)
+- [`23-khanh-hoa-01-du-lich.json`](kich-ban/23-khanh-hoa-01-du-lich.json) · [`23-khanh-hoa-02-dac-san.json`](kich-ban/23-khanh-hoa-02-dac-san.json) · [`23-khanh-hoa-03-bat-dong-san.json`](kich-ban/23-khanh-hoa-03-bat-dong-san.json) · [`23-khanh-hoa-04-van-hoa.json`](kich-ban/23-khanh-hoa-04-van-hoa.json)
+
+## Cấu trúc mã nguồn & cài đặt nhanh
+
+- Skill cho trợ lý AI: [`dung-video-bat-dong-san/SKILL.md`](dung-video-bat-dong-san/SKILL.md)
+- Mã dựng video & dữ liệu 34 tỉnh, thành: `dung-video-bat-dong-san/scripts/`, `dung-video-bat-dong-san/assets/du-lieu/`, `dung-video-bat-dong-san/references/`
 
 ```bash
 python3 -m venv .venv
@@ -29,35 +36,7 @@ python3 -m venv .venv-giong
 .venv-giong/bin/pip install vieneu soundfile
 ```
 
-Chép `dung-video-bat-dong-san/duong-dan.mau.json` thành `dung-video-bat-dong-san/duong-dan.json` và điền đường dẫn thực tế trên máy:
-
-```json
-{
-  "PY_VIENEU": "/duong/dan/.venv-giong/bin/python",
-  "PY_WHISPER": "/duong/dan/.venv/bin/python"
-}
-```
-
-## Chạy thử kịch bản mẫu Khánh Hòa
-
-```bash
-# 1. Soát lỗi kịch bản
-.venv/bin/python dung-video-bat-dong-san/scripts/kiem.py kich-ban/23-khanh-hoa-03-bat-dong-san.json
-
-# 2. Tải ảnh vệ tinh, ranh giới tỉnh cũ và tuyến đường
-.venv/bin/python dung-video-bat-dong-san/scripts/chuan_bi.py kich-ban/23-khanh-hoa-03-bat-dong-san.json dung/23-khanh-hoa-03-bat-dong-san
-
-# 3. Thu giọng (thêm --uoc nếu chỉ muốn xem ảnh thử trước)
-.venv/bin/python dung-video-bat-dong-san/scripts/giong.py kich-ban/23-khanh-hoa-03-bat-dong-san.json dung/23-khanh-hoa-03-bat-dong-san
-
-# 4. Xuất bảng ảnh thử để duyệt nhãn & bố cục (mở dung/.../anh/bang.jpg)
-.venv/bin/python dung-video-bat-dong-san/scripts/xuat.py anh kich-ban/23-khanh-hoa-03-bat-dong-san.json dung/23-khanh-hoa-03-bat-dong-san dung/23-khanh-hoa-03-bat-dong-san/anh
-
-# 5. Dựng video MP4 hoàn chỉnh
-.venv/bin/python dung-video-bat-dong-san/scripts/dung.py kich-ban/23-khanh-hoa-03-bat-dong-san.json dung/23-khanh-hoa-03-bat-dong-san khanh-hoa-03-bat-dong-san.mp4
-```
-
-Chi tiết toàn bộ quy trình biên tập, chọn cực dòng tiền, viết hook và kiểm duyệt xem tại [`QUY-TRINH-VIDEO-BAT-DONG-SAN.md`](QUY-TRINH-VIDEO-BAT-DONG-SAN.md).
+Chép `dung-video-bat-dong-san/duong-dan.mau.json` thành `dung-video-bat-dong-san/duong-dan.json` và khai đường dẫn `PY_VIENEU` / `DOC_GIONG` và `PY_WHISPER`.
 
 ## Ghi công nguồn dữ liệu
 

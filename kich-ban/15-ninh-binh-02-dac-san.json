@@ -1,0 +1,322 @@
+{
+ "ma": 15,
+ "ten": "Ninh Bình",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Đặc sản huyền thoại hội tụ)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Cá kho làng Vũ Đại, phở bò Nam Định và thịt dê núi đá. Giờ cả ba ở chung một tỉnh.",
+   "gan": [
+    {
+     "ten": "Làng Vũ Đại (Lý Nhân)",
+     "lon": 106.0996,
+     "lat": 20.5473,
+     "span": 14.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Ninh Bình mới • Tập 2/4",
+     "dong": [
+      "Ba món huyền thoại"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Nay chung một tỉnh"
+     ],
+     "mau": "#ffd84a",
+     "khi": "cả ba"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Tinh hoa ẩm thực",
+     "gt": "6 ĐẶC SẢN TRỨ DANH",
+     "khi": "phở bò"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Bản đồ ẩm thực Ninh Bình mới trải từ vùng đồng trũng Lý Nhân, qua núi đá Hoa Lư, tới đất thành Nam và ven biển.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ đặc sản",
+     "dong": [
+      "Từ núi đá tới đồng chiêm"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Làng Vũ Đại",
+     "lon": 106.0996,
+     "lat": 20.5473,
+     "khi": "Lý Nhân",
+     "dx": -115,
+     "dy": -70
+    },
+    {
+     "ten": "Hoa Lư",
+     "lon": 105.9746,
+     "lat": 20.2421,
+     "khi": "Hoa Lư",
+     "dx": -135,
+     "dy": 65
+    },
+    {
+     "ten": "Nam Định – Giao Thủy",
+     "lon": 106.1744,
+     "lat": 20.4322,
+     "khi": "thành Nam",
+     "dx": 145,
+     "dy": 20
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Từ vùng bãi bồi Kim Sơn tới cửa biển Giao Thủy là nguồn hải sản, gạo nếp thơm và nghề làm mắm lâu đời.",
+   "tieu_de": [
+    {
+     "nho": "Lộc biển và phù sa",
+     "dong": [
+      "Vùng nguyên liệu trù phú"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và quốc lộ 10 nối liền các làng nghề ẩm thực, đưa đặc sản tỏa đi khắp miền Bắc mỗi dịp lễ Tết.",
+   "tieu_de": [
+    {
+     "nho": "Kết nối làng nghề",
+     "dong": [
+      "Trục ẩm thực Nam sông Hồng"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 10",
+     "khi": "quốc lộ 10",
+     "ref": [
+      "QL.10",
+      "QL10"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Hà Nam, Nam Định và Ninh Bình cũ về một, tạo thành một trong những kho đặc sản đậm đà nhất đồng bằng Bắc Bộ.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Ba miền ẩm thực hội tụ"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Món đầu tiên của Ninh Bình cũ là thịt dê núi đá và cơm cháy giòn rụm. Dê thả trên núi vôi nên thịt săn chắc, thơm khác hẳn.",
+   "vung": "Ninh Bình",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Ninh Bình cũ",
+     "dong": [
+      "Thịt dê núi & Cơm cháy"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vùng núi Hoa Lư",
+     "lon": 105.922,
+     "lat": 20.235,
+     "span": 15.0,
+     "khi": "Món đầu tiên"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuôi xuống Kim Sơn có rượu nếp nổi tiếng nấu bằng men lá truyền thống, cùng mắm tép và nem chua Yên Mạc lâu đời.",
+   "vung": "Ninh Bình",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Vùng bãi bồi",
+     "dong": [
+      "Rượu Kim Sơn & Nem Yên Mạc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Kim Sơn",
+     "lon": 106.1185,
+     "lat": 20.1048,
+     "span": 16.0,
+     "khi": "Xuôi xuống"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lên vùng Hà Nam cũ là cá kho làng Vũ Đại ở Lý Nhân. Cá trắm đen kho niêu đất bằng củi nhãn suốt nhiều giờ, nhừ xương mà chắc thịt.",
+   "vung": "Hà Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Hà Nam cũ",
+     "dong": [
+      "Cá kho làng Vũ Đại"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Làng Vũ Đại (Lý Nhân)",
+     "lon": 106.0996,
+     "lat": 20.5473,
+     "span": 15.0,
+     "khi": "Lên vùng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cùng vùng Hà Nam cũ còn có chuối ngự Đại Hoàng từng tiến vua và bánh cuốn chả nướng Phủ Lý nức tiếng khách qua đường.",
+   "vung": "Hà Nam",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • Phủ Lý – Đại Hoàng",
+     "dong": [
+      "Bánh cuốn & Chuối ngự"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Phủ Lý",
+     "lon": 105.9339,
+     "lat": 20.5446,
+     "span": 14.0,
+     "khi": "Cùng vùng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sang đất Nam Định cũ là cái nôi của phở bò gia truyền nổi danh khắp cả nước, cùng bánh xíu páo và kẹo sìu châu.",
+   "vung": "Nam Định",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Nam Định cũ",
+     "dong": [
+      "Phở bò Nam Định"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Phường Nam Định",
+     "lon": 106.1744,
+     "lat": 20.4322,
+     "span": 14.0,
+     "khi": "Sang đất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ra ven biển Giao Thủy có nem nắm trộn thính thơm bùi ăn kèm lá sung, cùng gạo tám xoan Hải Hậu dẻo ngọt.",
+   "vung": "Nam Định",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Ven biển Giao Thủy",
+     "dong": [
+      "Nem nắm & Gạo tám xoan"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Giao Thủy",
+     "lon": 106.4421,
+     "lat": 20.2849,
+     "span": 16.0,
+     "khi": "Ra ven biển"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Thịt dê núi, cá kho niêu đất, phở bò gia truyền và nem nắm biển. Một tỉnh mà ăn cả tuần chưa hết món ngon.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Kho ẩm thực Nam sông Hồng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Nếu chỉ được chọn một món ở Ninh Bình mới: phở bò Nam Định, cá kho Vũ Đại hay dê núi Hoa Lư? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Ninh Bình • Tập 2/4",
+     "dong": [
+      "Bạn chọn món nào?"
+     ]
+    }
+   ],
+   "nut": "Phở bò, cá kho hay dê núi?"
+  }
+ ],
+ "hook_khac": [
+  "Sáng ăn phở bò Nam Định, trưa ăn dê núi Hoa Lư, tối mua niêu cá kho Vũ Đại. Tất cả nay ở chung một tỉnh.",
+  "Ba món ăn làm rạng danh ẩm thực miền Bắc nay đã cùng chung một bản đồ tỉnh mới.",
+  "Đố bạn tỉnh nào sau sáp nhập gom đủ cả dê núi đá, cá kho niêu đất lẫn cái nôi phở bò Việt Nam?"
+ ],
+ "can_doi_chieu": [
+  "Thịt dê núi và cơm cháy Ninh Bình, rượu Kim Sơn, nem Yên Mạc, cá kho làng Vũ Đại (làng Đại Hoàng / Nhân Hậu, Lý Nhân), chuối ngự Đại Hoàng, bánh cuốn Phủ Lý, phở bò Nam Định, nem nắm Giao Thủy, gạo tám xoan Hải Hậu: đặc sản vùng miền phổ biến"
+ ],
+ "nguon": [
+  "Đặc sản ẩm thực truyền thống 3 vùng Ninh Bình cũ, Hà Nam cũ và Nam Định cũ",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Hà Nam, Nam Định, Ninh Bình thành tỉnh Ninh Bình)"
+ ]
+}

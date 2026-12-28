@@ -1,0 +1,326 @@
+{
+ "ma": 15,
+ "ten": "Ninh Bình",
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp (Kinh đô & Di sản nghìn năm)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "987": "chín trăm tám mươi bảy"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Cố đô nghìn năm, đất phát tích nhà Trần và cái nôi tín ngưỡng thờ Mẫu. Tất cả nay ở Ninh Bình mới.",
+   "gan": [
+    {
+     "ten": "Cố đô Hoa Lư",
+     "lon": 105.8996,
+     "lat": 20.2835,
+     "span": 13.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Ninh Bình mới • Tập 4/4",
+     "dong": [
+      "Đất kinh đô & Di sản"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Hội tụ tại một tỉnh"
+     ],
+     "mau": "#ffd84a",
+     "khi": "Tất cả"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Chiều sâu lịch sử",
+     "gt": "6 DI SẢN NGHÌN NĂM",
+     "khi": "phát tích"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Từ núi Đọi phía bắc, qua kinh đô Hoa Lư, tới Phủ Dầy và Đền Trần là trục di sản dày đặc bậc nhất miền Bắc.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ văn hóa",
+     "dong": [
+      "Trục di sản nghìn năm"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Đọi Sơn",
+     "lon": 105.9743,
+     "lat": 20.5872,
+     "khi": "núi Đọi",
+     "dx": -110,
+     "dy": -70
+    },
+    {
+     "ten": "Cố đô Hoa Lư",
+     "lon": 105.8996,
+     "lat": 20.2835,
+     "khi": "Hoa Lư",
+     "dx": -145,
+     "dy": 60
+    },
+    {
+     "ten": "Phủ Dầy – Đền Trần",
+     "lon": 106.1679,
+     "lat": 20.456,
+     "khi": "Phủ Dầy",
+     "dx": 140,
+     "dy": 10
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vùng ven biển Kim Sơn, Hải Hậu và Giao Thủy còn lưu giữ mật độ nhà thờ cổ và làng nghề truyền thống rất đặc trưng.",
+   "tieu_de": [
+    {
+     "nho": "Giao thoa văn hóa",
+     "dong": [
+      "Kiến trúc vùng ven biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và quốc lộ 10 kết nối trọn vẹn chuỗi đền chùa, cố đô và lễ hội lớn mỗi dịp đầu xuân.",
+   "tieu_de": [
+    {
+     "nho": "Hành trình văn hóa",
+     "dong": [
+      "Kết nối các miền lễ hội"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 10",
+     "khi": "quốc lộ 10",
+     "ref": [
+      "QL.10",
+      "QL10"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Hà Nam, Nam Định và Ninh Bình cũ về một, ghép liền dòng chảy lịch sử từ thời Đinh, Tiền Lê sang vương triều Trần.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Mạch sử Đinh – Lê – Trần"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Di sản thứ nhất là cố đô Hoa Lư thuộc Ninh Bình cũ. Nơi đây từng là kinh đô nước Đại Cồ Việt từ thế kỷ thứ mười.",
+   "vung": "Ninh Bình",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • Kinh đô đầu tiên",
+     "dong": [
+      "Cố đô Hoa Lư"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cố đô Hoa Lư",
+     "lon": 105.8996,
+     "lat": 20.2835,
+     "span": 13.0,
+     "khi": "Di sản thứ nhất"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuôi về Kim Sơn là nhà thờ đá Phát Diệm, quần thể kiến trúc độc đáo kết hợp mái đình chùa Việt với nghệ thuật xây đá.",
+   "vung": "Ninh Bình",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • Kiến trúc độc đáo",
+     "dong": [
+      "Nhà thờ đá Phát Diệm"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Nhà thờ đá Phát Diệm",
+     "lon": 106.0789,
+     "lat": 20.0934,
+     "span": 13.0,
+     "khi": "Xuôi về"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sang vùng Nam Định cũ là Đền Trần, đất phát tích vương triều Trần lừng lẫy ba lần thắng quân Nguyên Mông.",
+   "vung": "Nam Định",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • Hào khí Đông A",
+     "dong": [
+      "Đền Trần Nam Định"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đền Trần",
+     "lon": 106.1679,
+     "lat": 20.456,
+     "span": 13.0,
+     "khi": "Sang vùng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cách đó không xa là quần thể Phủ Dầy, trung tâm tín ngưỡng thờ Mẫu Tam phủ được UNESCO ghi danh năm 2016.",
+   "vung": "Nam Định",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • UNESCO 2016",
+     "dong": [
+      "Quần thể Phủ Dầy"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Quần thể Phủ Dầy",
+     "lon": 106.0778,
+     "lat": 20.3609,
+     "span": 13.0,
+     "khi": "Cách đó"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Vùng đất này còn có chùa Cổ Lễ nổi tiếng với tháp Cửu Phẩm Liên Hoa, lưu giữ nét kiến trúc Phật giáo đặc sắc.",
+   "vung": "Nam Định",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • Cổ tự thành Nam",
+     "dong": [
+      "Chùa Cổ Lễ"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Chùa Cổ Lễ",
+     "lon": 106.2741,
+     "lat": 20.2743,
+     "span": 13.0,
+     "khi": "Vùng đất này"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Lên Hà Nam cũ là chùa Long Đọi Sơn, nơi có lễ hội Tịch Điền vua Lê Đại Hành xuống ruộng cày từ năm 987.",
+   "vung": "Hà Nam",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Lễ hội năm 987",
+     "dong": [
+      "Đọi Sơn – Tịch Điền"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Chùa Long Đọi Sơn",
+     "lon": 105.9743,
+     "lat": 20.5872,
+     "span": 13.0,
+     "khi": "Lên Hà Nam"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Kinh đô Hoa Lư, hào khí Đền Trần, tín ngưỡng Phủ Dầy và lễ hội Tịch Điền. Một kho báu văn hóa nghìn năm.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Miền di sản nghìn năm"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Trong bốn tập Ninh Bình mới, bạn ấn tượng nhất với du lịch, đặc sản, bất động sản hay văn hóa? Bình luận tỉnh tiếp theo nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Ninh Bình • Tập 4/4",
+     "dong": [
+      "Tỉnh nào tiếp theo?"
+     ]
+    }
+   ],
+   "nut": "Bình luận tỉnh tiếp theo!"
+  }
+ ],
+ "hook_khac": [
+  "Hơn một nghìn năm trước, vua Lê Đại Hành tự tay xuống ruộng cày ở đây. Lễ hội đó nay nằm ngay tại Ninh Bình mới.",
+  "Ba vương triều Đinh, Tiền Lê và Trần đều gắn liền với một vùng đất. Nay vùng đất ấy đã gộp chung một tỉnh.",
+  "Một nhà thờ xây hoàn toàn bằng đá và gỗ, nhưng lại mang dáng mái đình chùa Việt. Nó nằm ngay tại Ninh Bình mới."
+ ],
+ "can_doi_chieu": [
+  "Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt được UNESCO ghi danh ngày 01/12/2016",
+  "Lễ hội Tịch Điền Đọi Sơn khởi nguồn từ năm 987 thời vua Lê Đại Hành; cố đô Hoa Lư (thế kỷ X), Đền Trần, Nhà thờ đá Phát Diệm, Chùa Cổ Lễ: di tích lịch sử – văn hóa phổ biến"
+ ],
+ "nguon": [
+  "https://ich.unesco.org (Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt – UNESCO 2016)",
+  "Di tích lịch sử quốc gia đặc biệt Cố đô Hoa Lư, Đền Trần, Chùa Long Đọi Sơn và Lễ hội Tịch Điền Đọi Sơn (987)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Hà Nam, Nam Định, Ninh Bình thành tỉnh Ninh Bình)"
+ ]
+}
