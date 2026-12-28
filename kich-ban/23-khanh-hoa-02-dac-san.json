@@ -1,0 +1,307 @@
+{
+ "ma": 23,
+ "ten": "Khánh Hòa",
+ "kieu_hook": "Đặc sản vùng miền",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Yến sào ngoài đảo, tôm hùm trong vịnh, lại thêm thủ phủ nho và muối trắng. Đây là bản đồ đặc sản Khánh Hòa mới.",
+   "gan": [
+    {
+     "ten": "Đồng muối Đầm Vua",
+     "lon": 109.077,
+     "lat": 11.597,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Khánh Hòa • Tập 2/4",
+     "dong": [
+      "Đặc sản vùng miền"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Khánh Hòa mới nối liền vùng hải sản vịnh sâu phía bắc với thủ phủ nông sản nắng gió phía nam.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ ẩm thực",
+     "dong": [
+      "Từ biển sâu tới đồng nắng"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Bình Ba – Hòn Nội",
+     "lon": 109.231,
+     "lat": 11.84,
+     "khi": "vịnh sâu",
+     "ngoai": true,
+     "dx": 115,
+     "dy": -75
+    },
+    {
+     "ten": "Vùng nho Ninh Phước",
+     "lon": 108.9241,
+     "lat": 11.5219,
+     "khi": "nông sản",
+     "dx": -145,
+     "dy": -5
+    },
+    {
+     "ten": "Cà Ná",
+     "lon": 108.8773,
+     "lat": 11.3498,
+     "khi": "nắng gió",
+     "dx": 95,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Vịnh biển sâu kín gió nuôi được hải sản quý, còn bờ biển nhiều nắng gió giúp kết tinh những hạt muối đậm vị.",
+   "tieu_de": [
+    {
+     "nho": "Lợi thế tự nhiên",
+     "dong": [
+      "Vịnh kín gió và biển mặn"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và đường sắt chạy dọc tỉnh, đưa hải sản tươi và trái cây đặc sản đi khắp hai đầu đất nước.",
+   "tieu_de": [
+    {
+     "nho": "Kết nối tiêu thụ",
+     "dong": [
+      "Đưa đặc sản đi khắp nước"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Đường sắt",
+     "khi": "đường sắt",
+     "sat": true
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Khánh Hòa cũ và Ninh Thuận cũ về một, gom đủ đặc sản từ đảo yến, rừng trầm cho tới vườn nho và đồng cừu.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Hai kho đặc sản về một"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Nhắc tới Khánh Hòa cũ là nhắc ngay yến sào đảo thiên nhiên. Các vách đá ngoài Hòn Nội là nơi chim yến làm tổ nổi tiếng bậc nhất nước.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 1 • Khánh Hòa cũ",
+     "dong": [
+      "Yến sào đảo thiên nhiên"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đảo yến Hòn Nội",
+     "lon": 109.3249,
+     "lat": 12.031,
+     "span": 13.0,
+     "khi": "Nhắc tới",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay cửa vịnh Cam Ranh là đảo Bình Ba, nổi danh với nghề nuôi tôm hùm lồng bè. Thịt tôm chắc, ngọt và là thương hiệu hải sản lâu đời.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 2 • Vịnh Cam Ranh",
+     "dong": [
+      "Tôm hùm Bình Ba"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đảo Bình Ba",
+     "lon": 109.231,
+     "lat": 11.84,
+     "span": 14.0,
+     "khi": "Ngay cửa vịnh",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Vào đất liền Cam Lâm có những vườn xoài lớn bên đầm Thủy Triều, cùng bún chả cá và nem nướng đậm vị phố biển Nha Trang.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 3 • Vùng trái cây & phố biển",
+     "dong": [
+      "Xoài Cam Lâm – Ẩm thực biển"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vùng xoài Cam Lâm",
+     "lon": 109.1606,
+     "lat": 12.054,
+     "span": 16.0,
+     "khi": "Vào đất liền"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Sang vùng Ninh Thuận cũ là thủ phủ nho lớn nhất cả nước. Nắng nhiều và đất khô giúp nho Ninh Phước và táo xanh ngọt đậm, giòn thơm.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 4 • Ninh Thuận cũ",
+     "dong": [
+      "Thủ phủ nho Việt Nam"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vùng nho Ninh Phước",
+     "lon": 108.9241,
+     "lat": 11.5219,
+     "span": 16.0,
+     "khi": "Sang vùng"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ven biển có những cánh đồng muối rộng lớn ở Đầm Vua và Cà Ná. Từ trên vệ tinh, từng ô muối sáng trắng nổi bật sát bờ biển.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 5 • Vựa muối miền Trung",
+     "dong": [
+      "Muối Đầm Vua – Cà Ná"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Đồng muối Đầm Vua",
+     "lon": 109.077,
+     "lat": 11.597,
+     "span": 13.0,
+     "khi": "Ven biển"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cực nam tỉnh là Cà Ná, nổi tiếng với nghề nước mắm truyền thống. Vùng nắng gió phía trong lại nổi danh đặc sản thịt cừu.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản 6 • Nắng gió duyên hải",
+     "dong": [
+      "Mắm Cà Ná & Thịt cừu"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Cà Ná",
+     "lon": 108.8773,
+     "lat": 11.3498,
+     "span": 15.0,
+     "khi": "Cực nam tỉnh"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Yến sào, tôm hùm, nho ngọt, muối trắng và thịt cừu. Một bản đồ đặc sản hiếm tỉnh nào gom đủ trong một dải biển.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết đặc sản",
+     "dong": [
+      "Hải sản quý & Nông sản nắng"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Về Khánh Hòa mới, bạn chọn thưởng thức tôm hùm, nho tươi hay thịt cừu nướng? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Khánh Hòa • Tập 2/4",
+     "dong": [
+      "Bạn thích món nào nhất?"
+     ]
+    }
+   ],
+   "nut": "Tôm hùm, nho hay thịt cừu?"
+  }
+ ],
+ "hook_khac": [
+  "Nhìn từ vệ tinh, những ô trắng sáng sát biển này là vựa muối lớn nhất miền Trung. Nhưng tỉnh này còn có cả yến sào và nho ngọt.",
+  "Sáng ăn bún chả cá Nha Trang, trưa ăn tôm hùm Bình Ba, chiều hái nho Ninh Phước. Tất cả trong một tỉnh.",
+  "Tỉnh nào gom đủ từ yến sào ngoài đảo, tôm hùm trong vịnh cho tới thủ phủ nho và thịt cừu đồng cỏ?"
+ ],
+ "can_doi_chieu": [
+  "Ninh Thuận cũ là vùng có diện tích và sản lượng trồng nho lớn nhất cả nước; yến sào đảo thiên nhiên Hòn Nội, tôm hùm Bình Ba, xoài Cam Lâm, bún chả cá – nem nướng Nha Trang, đồng muối Đầm Vua – Cà Ná, nước mắm Cà Ná, thịt cừu: đặc sản vùng miền phổ biến",
+  "Cập nhật tình trạng du lịch/khai thác dân sự tại đảo Bình Ba (khu vực quân sự có quy định ra vào riêng) nếu mở rộng nội dung du lịch ẩm thực tại đảo"
+ ],
+ "nguon": [
+  "https://nongnghiepmoitruong.vn (Ninh Thuận – thủ phủ nho lớn nhất cả nước)",
+  "Đặc sản truyền thống Khánh Hòa & Ninh Thuận cũ: yến sào đảo Hòn Nội, tôm hùm Bình Ba, xoài Cam Lâm, muối Đầm Vua – Cà Ná",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Ninh Thuận và Khánh Hòa thành tỉnh Khánh Hòa)"
+ ]
+}

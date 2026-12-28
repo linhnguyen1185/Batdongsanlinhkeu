@@ -11,7 +11,10 @@ Bộ quy trình và mã nguồn dựng **video dọc 9:16 (1080×1920, 75–85 g
 | [`dung-video-bat-dong-san/scripts/`](dung-video-bat-dong-san/scripts/) | Toàn bộ mã Python/JS tải ảnh vệ tinh, đường OSM, thu giọng VieNeu, khớp phụ đề Whisper và dựng MP4 |
 | [`dung-video-bat-dong-san/assets/du-lieu/`](dung-video-bat-dong-san/assets/du-lieu/) | Dữ liệu ranh giới 34 tỉnh, thành sau sáp nhập 2025 và bảng dân số/tỉnh cũ |
 | [`dung-video-bat-dong-san/references/`](dung-video-bat-dong-san/references/) | Tham chiếu khóa JSON, nguồn dữ liệu và xử lý lỗi |
-| [`kich-ban/23-khanh-hoa-03-bat-dong-san.json`](kich-ban/23-khanh-hoa-03-bat-dong-san.json) | **Kịch bản mẫu đã dựng thử thành công** cho tỉnh Khánh Hòa (13 cảnh, ~82 giây, 4 cực: *Nha Trang, Cam Lâm – Bãi Dài, Vân Phong, Phan Rang – Ninh Chữ*) |
+| [`kich-ban/23-khanh-hoa-01-du-lich.json`](kich-ban/23-khanh-hoa-01-du-lich.json) | **Mẫu Tập 1/4 — Du lịch** Khánh Hòa (13 cảnh, ~79 giây: *Nha Trang, Bãi Dài, Vân Phong – Mũi Đôi, Vĩnh Hy, Núi Chúa, Trường Sa*) |
+| [`kich-ban/23-khanh-hoa-02-dac-san.json`](kich-ban/23-khanh-hoa-02-dac-san.json) | **Mẫu Tập 2/4 — Đặc sản vùng miền** Khánh Hòa (13 cảnh, ~84 giây: *Yến sào Hòn Nội, Tôm hùm Bình Ba, Xoài Cam Lâm, Nho Ninh Phước, Muối Đầm Vua, Mắm Cà Ná & Cừu*) |
+| [`kich-ban/23-khanh-hoa-03-bat-dong-san.json`](kich-ban/23-khanh-hoa-03-bat-dong-san.json) | **Mẫu Tập 3/4 — Bất động sản** Khánh Hòa (13 cảnh, ~82 giây: 4 cực dòng tiền & đô thị hóa *Nha Trang, Cam Lâm – Bãi Dài, Vân Phong, Phan Rang – Ninh Chữ*) |
+| [`kich-ban/23-khanh-hoa-04-van-hoa.json`](kich-ban/23-khanh-hoa-04-van-hoa.json) | **Mẫu Tập 4/4 — Văn hóa** Khánh Hòa (13 cảnh, ~86 giây: *Tháp Bà Ponagar, Thành cổ Diên Khánh, Po Klong Garai, Katê & Po Rome, Gốm Bàu Trúc UNESCO, Dệt Mỹ Nghiệp & Raglai*) |
 
 ## Cài đặt nhanh
 

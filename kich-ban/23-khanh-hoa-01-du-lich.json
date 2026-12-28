@@ -1,0 +1,320 @@
+{
+ "ma": 23,
+ "ten": "Khánh Hòa",
+ "kieu_hook": "Du lịch bốn vịnh biển",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Một tỉnh mà gom trọn bốn vịnh biển đẹp bậc nhất Việt Nam. Đây là bản đồ du lịch Khánh Hòa mới.",
+   "gan": [
+    {
+     "ten": "Vịnh Vĩnh Hy",
+     "lon": 109.202,
+     "lat": 11.7165,
+     "span": 13.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Khánh Hòa • Tập 1/4",
+     "dong": [
+      "Du lịch biển đảo"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Từ bắc xuống nam là chuỗi bốn vịnh liền nhau: Vân Phong, Nha Trang, Cam Ranh và Vĩnh Hy.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ du lịch",
+     "dong": [
+      "Chuỗi bốn vịnh biển"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Vân Phong",
+     "lon": 109.2726,
+     "lat": 12.5972,
+     "khi": "Vân Phong",
+     "ngoai": true,
+     "dx": 95,
+     "dy": -55
+    },
+    {
+     "ten": "Nha Trang",
+     "lon": 109.193,
+     "lat": 12.24,
+     "khi": "Nha Trang",
+     "dx": -145,
+     "dy": -10
+    },
+    {
+     "ten": "Vĩnh Hy",
+     "lon": 109.202,
+     "lat": 11.7165,
+     "khi": "Cam Ranh",
+     "dx": 105,
+     "dy": 65
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Gần 490 cây số bờ biển uốn lượn quanh núi đá, tạo nên hàng chục bãi tắm xanh trong quanh năm.",
+   "tieu_de": [
+    {
+     "nho": "Cung đường ven biển",
+     "dong": [
+      "Dài nhất cả nước"
+     ]
+    }
+   ],
+   "so": [
+    {
+     "nho": "Bờ biển",
+     "gt": "≈ 490 km",
+     "khi": "Gần"
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và đường sắt chạy dọc ven biển, giúp bạn đi từ Nha Trang xuống Vĩnh Hy chỉ trong một buổi.",
+   "tieu_de": [
+    {
+     "nho": "Di chuyển thuận tiện",
+     "dong": [
+      "Trục du lịch xuyên tỉnh"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Đường sắt",
+     "khi": "đường sắt",
+     "sat": true
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Khánh Hòa cũ và Ninh Thuận cũ về một, nối liền du lịch biển đảo sôi động với nắng gió hoang sơ.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Một hành trình hai sắc biển"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Chặng đầu tiên là vịnh Nha Trang. Các hòn đảo chắn sóng giữ mặt biển êm, nổi bật là khu lặn san hô Hòn Mun.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Vịnh đảo sôi động",
+     "dong": [
+      "Vịnh Nha Trang"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vịnh Nha Trang",
+     "lon": 109.23,
+     "lat": 12.21,
+     "span": 18.0,
+     "khi": "Chặng đầu tiên",
+     "ngoai": true
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Xuôi xuống phía nam là Bãi Dài Cam Ranh. Bãi cát trắng trải dài bên mặt vịnh kín gió, quy tụ nhiều khu nghỉ dưỡng.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Nghỉ dưỡng ven biển",
+     "dong": [
+      "Bãi Dài – Cam Ranh"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Bãi Dài",
+     "lon": 109.2083,
+     "lat": 12.05,
+     "span": 16.0,
+     "khi": "Xuôi xuống"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngược lên phía bắc là vịnh Vân Phong hoang sơ. Từ đây, du khách vượt đồi cát ra Mũi Đôi đón nắng sớm trên đất liền.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Cực đông đón nắng",
+     "dong": [
+      "Vân Phong – Mũi Đôi"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Mũi Đôi",
+     "lon": 109.455,
+     "lat": 12.65,
+     "span": 16.0,
+     "khi": "Ngược lên"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về phía nam là vịnh Vĩnh Hy thuộc Ninh Thuận cũ. Ba mặt núi đá ôm lấy làn nước xanh ngọc, nhìn từ trên cao rất nổi bật.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • Ninh Thuận cũ",
+     "dong": [
+      "Vịnh Vĩnh Hy"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Vịnh Vĩnh Hy",
+     "lon": 109.202,
+     "lat": 11.7165,
+     "span": 13.0,
+     "khi": "Về phía nam"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay sát vịnh là vườn quốc gia Núi Chúa, khu dự trữ sinh quyển thế giới năm 2021. Nơi đây có rừng khô hạn sát biển và Hang Rái.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Sinh quyển UNESCO",
+     "dong": [
+      "Vườn quốc gia Núi Chúa"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Núi Chúa",
+     "lon": 109.155,
+     "lat": 11.705,
+     "span": 16.0,
+     "khi": "Ngay sát vịnh"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Vươn ra xa ngoài Biển Đông là đặc khu Trường Sa, quần đảo thiêng liêng của Khánh Hòa và cả nước.",
+   "lop": "L3",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Biển đảo tiền tiêu",
+     "dong": [
+      "Đặc khu Trường Sa"
+     ]
+    }
+   ],
+   "may": [
+    112.3,
+    13.7,
+    1300.0
+   ],
+   "ghim": [
+    {
+     "ten": "Trường Sa",
+     "lon": 111.92,
+     "lat": 8.645,
+     "khi": "Biển Đông",
+     "ngoai": true,
+     "xa": true
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Bốn vịnh biển, khu sinh quyển ven núi và quần đảo ngoài khơi. Một hành trình đi từ sôi động tới hoang sơ.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết du lịch",
+     "dong": [
+      "Thiên đường biển đảo"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Đi Khánh Hòa mới, bạn chọn Nha Trang sôi động hay Vĩnh Hy hoang sơ? Tập sau nói về đặc sản nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Khánh Hòa • Tập 1/4",
+     "dong": [
+      "Bạn chọn vịnh nào?"
+     ]
+    }
+   ],
+   "nut": "Nha Trang hay Vĩnh Hy?"
+  }
+ ],
+ "hook_khac": [
+  "Bờ biển dài gần 490 cây số của Khánh Hòa mới có gì? Bốn vịnh biển xanh ngọc và một khu rừng khô hạn sát biển.",
+  "Sáng lặn san hô ở Nha Trang, chiều ngắm hoàng hôn ở vịnh Vĩnh Hy. Nay cả hai đã ở chung một tỉnh.",
+  "Tỉnh nào đi hết từ vịnh đảo sôi động đến vịnh núi đá hoang sơ mà không cần rời khỏi đường ven biển?"
+ ],
+ "can_doi_chieu": [
+  "Độ dài bờ biển khoảng 490 km: số liệu báo chí công bố sau hợp nhất Ninh Thuận và Khánh Hòa",
+  "Cực đông đón bình minh trên đất liền: đa số nguồn ghi Mũi Đôi; vẫn có tranh luận với Mũi Điện (Phú Yên cũ)",
+  "Hòn Mun, Bãi Dài, vịnh Vĩnh Hy, Hang Rái: kiến thức du lịch phổ biến"
+ ],
+ "nguon": [
+  "https://vietnamnews.vn/life-style/1716377/new-khanh-hoa-province-will-have-longest-coastline-in-viet-nam.html",
+  "https://en.unesco.org/biosphere/aspac/nui-chua (Khu dự trữ sinh quyển thế giới Núi Chúa, UNESCO 2021)",
+  "https://tuoitre.vn/don-binh-minh-som-nhat-o-mui-doi-cuc-dong-dat-lien-bang-duong-bo-20240414143545512.htm",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Ninh Thuận và Khánh Hòa thành tỉnh Khánh Hòa)"
+ ]
+}

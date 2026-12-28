@@ -1,0 +1,312 @@
+{
+ "ma": 23,
+ "ten": "Khánh Hòa",
+ "kieu_hook": "Di sản văn hóa sống",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Ponagar": "Pô-na-ga",
+  "Po": "Pô",
+  "Klong": "Kơ-lông",
+  "Garai": "Ga-rai",
+  "Rome": "Rô-mê",
+  "Katê": "Ka-tê",
+  "Raglai": "Ra-glai"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "loi": "Những ngọn tháp gạch đỏ nghìn năm vẫn sáng đèn lễ hội. Đây là bản đồ văn hóa Khánh Hòa mới.",
+   "gan": [
+    {
+     "ten": "Tháp Bà Ponagar",
+     "lon": 109.1952,
+     "lat": 12.2654,
+     "span": 12.0
+    }
+   ],
+   "tieu_de": [
+    {
+     "nho": "Khánh Hòa • Tập 4/4",
+     "dong": [
+      "Di sản văn hóa"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "loi": "Từ Nha Trang xuống Phan Rang là chuỗi đền tháp Chăm cổ, làng nghề di sản và lễ hội biển lâu đời.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ di sản",
+     "dong": [
+      "Trục văn hóa Chăm – Việt"
+     ]
+    }
+   ],
+   "ghim": [
+    {
+     "ten": "Tháp Bà Ponagar",
+     "lon": 109.1952,
+     "lat": 12.2654,
+     "khi": "Nha Trang",
+     "dx": 125,
+     "dy": -65
+    },
+    {
+     "ten": "Po Klong Garai",
+     "lon": 108.9464,
+     "lat": 11.6019,
+     "khi": "Phan Rang",
+     "dx": -145,
+     "dy": -5
+    },
+    {
+     "ten": "Gốm Bàu Trúc",
+     "lon": 108.925,
+     "lat": 11.5298,
+     "khi": "làng nghề",
+     "dx": 115,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "bo_bien",
+   "loi": "Dọc gần 490 cây số bờ biển là hàng trăm lăng thờ cá Ông và lễ hội Cầu Ngư rộn ràng của ngư dân.",
+   "tieu_de": [
+    {
+     "nho": "Tín ngưỡng vùng biển",
+     "dong": [
+      "Lễ hội Cầu Ngư"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "giao_thong",
+   "loi": "Cao tốc, quốc lộ 1 và đường sắt nối liền chuỗi di tích văn hóa lớn nhất duyên hải Nam Trung Bộ.",
+   "tieu_de": [
+    {
+     "nho": "Hành trình di sản",
+     "dong": [
+      "Nối liền các cụm tháp cổ"
+     ]
+    }
+   ],
+   "duong": [
+    {
+     "nhan": "Cao tốc",
+     "khi": "Cao tốc",
+     "ref": [
+      "CT.01",
+      "CT01"
+     ]
+    },
+    {
+     "nhan": "Quốc lộ 1",
+     "khi": "quốc lộ 1",
+     "ref": [
+      "QL.1",
+      "QL1"
+     ]
+    },
+    {
+     "nhan": "Đường sắt",
+     "khi": "đường sắt",
+     "sat": true
+    }
+   ]
+  },
+  {
+   "hinh": "gop",
+   "loi": "Khánh Hòa cũ và Ninh Thuận cũ về một, nối liền hai vùng đất lưu giữ đậm nét nhất dấu ấn văn hóa Chăm Pa.",
+   "tieu_de": [
+    {
+     "nho": "Từ 01/07/2025",
+     "dong": [
+      "Hội tụ di sản Chăm Pa"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Bên cửa sông Cái là Tháp Bà Ponagar thờ Mẹ xứ sở. Lễ hội Tháp Bà mỗi mùa xuân quy tụ cả người Việt lẫn người Chăm.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 1 • Khánh Hòa cũ",
+     "dong": [
+      "Tháp Bà Ponagar"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tháp Bà Ponagar",
+     "lon": 109.1952,
+     "lat": 12.2654,
+     "span": 12.0,
+     "khi": "Bên cửa sông"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Cách Nha Trang khoảng mười cây số là thành cổ Diên Khánh. Tòa thành hơn hai trăm năm lưu giữ dấu ấn mở cõi phương nam.",
+   "vung": "Khánh Hòa",
+   "lop": "L1",
+   "tieu_de": [
+    {
+     "nho": "Di sản 2 • Dấu ấn lịch sử",
+     "dong": [
+      "Thành cổ Diên Khánh"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Thành cổ Diên Khánh",
+     "lon": 109.1,
+     "lat": 12.2598,
+     "span": 13.0,
+     "khi": "Cách Nha Trang"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Về phía nam là tháp Po Klong Garai, di tích quốc gia đặc biệt. Đây là cụm tháp Chăm cổ nguyên vẹn bậc nhất còn lại tới nay.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 3 • Ninh Thuận cũ",
+     "dong": [
+      "Tháp Po Klong Garai"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Po Klong Garai",
+     "lon": 108.9464,
+     "lat": 11.6019,
+     "span": 13.0,
+     "khi": "Về phía nam"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Mỗi mùa thu, Lễ hội Katê lại rộn rã tại tháp Po Klong Garai và Po Rome, với tiếng trống, kèn và điệu múa truyền thống.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 4 • Lễ hội lớn nhất",
+     "dong": [
+      "Lễ hội Katê"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Tháp Po Rome",
+     "lon": 108.8658,
+     "lat": 11.5013,
+     "span": 14.0,
+     "khi": "Mỗi mùa thu"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ở Ninh Phước có làng gốm Bàu Trúc, nặn hoàn toàn bằng tay không dùng bàn xoay. Nghệ thuật gốm Chăm được UNESCO ghi danh năm 2022.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 5 • UNESCO 2022",
+     "dong": [
+      "Làng gốm Bàu Trúc"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Làng gốm Bàu Trúc",
+     "lon": 108.925,
+     "lat": 11.5298,
+     "span": 12.0,
+     "khi": "Ở Ninh Phước"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "loi": "Ngay cạnh đó là làng dệt thổ cẩm Mỹ Nghiệp với hoa văn tinh xảo. Vùng núi phía tây còn lưu giữ văn hóa đàn đá của người Raglai.",
+   "vung": "Ninh Thuận",
+   "lop": "L2",
+   "tieu_de": [
+    {
+     "nho": "Di sản 6 • Nghề dệt & núi rừng",
+     "dong": [
+      "Làng dệt Mỹ Nghiệp"
+     ]
+    }
+   ],
+   "gan": [
+    {
+     "ten": "Làng dệt Mỹ Nghiệp",
+     "lon": 108.9425,
+     "lat": 11.5218,
+     "span": 12.0,
+     "khi": "Ngay cạnh đó"
+    }
+   ]
+  },
+  {
+   "hinh": "tong_ket",
+   "loi": "Đền tháp Chăm cổ, làng gốm di sản, lễ hội biển và sắc màu núi rừng. Tất cả đang sống động trong một tỉnh Khánh Hòa mới.",
+   "tieu_de": [
+    {
+     "nho": "Tổng kết văn hóa",
+     "dong": [
+      "Kho tàng di sản sống"
+     ]
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "loi": "Trong bốn tập Khánh Hòa, bạn thích nhất du lịch, đặc sản, bất động sản hay văn hóa? Bình luận tỉnh tiếp theo nhé.",
+   "tieu_de": [
+    {
+     "nho": "Chuỗi Khánh Hòa • Tập 4/4",
+     "dong": [
+      "Tỉnh nào tiếp theo?"
+     ]
+    }
+   ],
+   "nut": "Bình luận tỉnh tiếp theo!"
+  }
+ ],
+ "hook_khac": [
+  "Một làng gốm không dùng bàn xoay, nặn hoàn toàn bằng tay, được UNESCO ghi danh. Nó nằm ngay tại Khánh Hòa mới.",
+  "Từ Tháp Bà Ponagar tới tháp Po Klong Garai. Hai biểu tượng văn hóa Chăm Pa nay ở chung một tỉnh.",
+  "Không chỉ có biển đẹp, Khánh Hòa mới còn giữ kho tàng đền tháp nghìn năm và lễ hội Katê rực rỡ nhất nước."
+ ],
+ "can_doi_chieu": [
+  "Nghệ thuật làm gốm của người Chăm (gốm Bàu Trúc) được UNESCO ghi danh tháng 12/2022 vào Danh sách Di sản văn hóa phi vật thể cần bảo vệ khẩn cấp",
+  "Tháp Po Klong Garai (Di tích quốc gia đặc biệt), Tháp Bà Ponagar, Thành cổ Diên Khánh (xây dựng năm 1793), Lễ hội Katê, Lễ hội Cầu Ngư, Làng dệt Mỹ Nghiệp, văn hóa đàn đá Raglai: di sản và kiến thức phổ biến"
+ ],
+ "nguon": [
+  "https://ich.unesco.org (Nghệ thuật làm gốm của người Chăm – UNESCO 2022)",
+  "https://dsvh.gov.vn (Di tích quốc gia đặc biệt Tháp Po Klong Garai, Tháp Bà Ponagar, Lễ hội Katê, Lễ hội Tháp Bà)",
+  "Nghị quyết 202/2025/QH15 (hợp nhất Ninh Thuận và Khánh Hòa thành tỉnh Khánh Hòa)"
+ ]
+}
