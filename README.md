@@ -16,9 +16,13 @@ Bộ quy trình và mã nguồn dựng **chuỗi 4 video dọc 9:16 (1080×1920,
 | **Tập 3/4** | [`QUY-TRINH-03-BAT-DONG-SAN.md`](QUY-TRINH-03-BAT-DONG-SAN.md) | **Bất động sản** — Các cực giá trị dòng tiền cao & đô thị hóa lớn |
 | **Tập 4/4** | [`QUY-TRINH-04-VAN-HOA.md`](QUY-TRINH-04-VAN-HOA.md) | **Văn hóa** — Di sản UNESCO, đền tháp, cố đô, lễ hội, làng nghề |
 
-## Kho kịch bản mẫu đã dựng & kiểm thử thành công (`kich-ban/` — 37 tệp)
+## Kho kịch bản mẫu đã dựng & kiểm thử thành công (`kich-ban/` — 40 tệp)
 
-- **Toàn quốc 34 tỉnh thành (3 phút):** [`00-viet-nam-34-tinh-thanh.json`](kich-ban/00-viet-nam-34-tinh-thanh.json)
+- **Chuyên đề Toàn Quốc (`toan_quoc: true` — 4 tập):**
+  - [`00-viet-nam-34-tinh-thanh.json`](kich-ban/00-viet-nam-34-tinh-thanh.json) *(đủ 34 tỉnh thành trong 3 phút)*
+  - [`00-qua-tet-34-tinh-thanh.json`](kich-ban/00-qua-tet-34-tinh-thanh.json) *(bản đồ Quà Tết 34 tỉnh thành trong 3 phút)*
+  - [`00-mam-co-phong-tuc-tet-3-mien.json`](kich-ban/00-mam-co-phong-tuc-tet-3-mien.json) *(mâm cỗ & phong tục Tết 3 miền)*
+  - [`00-tinh-lan-dau-co-bien-2025.json`](kich-ban/00-tinh-lan-dau-co-bien-2025.json) *(8 tỉnh lần đầu có biển & siêu đô thị bứt phá 2025)*
 - **Hải Phòng (`13`):** `13-hai-phong-01-du-lich.json` · `02-dac-san.json` · `03-bat-dong-san.json` · `04-van-hoa.json`
 - **Ninh Bình (`15`):** `15-ninh-binh-01-du-lich.json` · `02-dac-san.json` · `03-bat-dong-san.json` · `04-van-hoa.json`
 - **Đà Nẵng (`21`):** `21-da-nang-01-du-lich.json` · `02-dac-san.json` · `03-bat-dong-san.json` · `04-van-hoa.json`

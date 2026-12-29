@@ -1,0 +1,674 @@
+{
+ "ma": 21,
+ "ten": "Quà Tết 34 Tỉnh Thành Việt Nam",
+ "toan_quoc": true,
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp toàn quốc (Bản đồ Quà Tết 34 tỉnh thành trong 3 phút)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.94,
+ "doc": {
+  "ST25": "ét tê hai mươi lăm"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "may": [108.4, 15.8, 1920, 20, 0],
+   "loi": "Tết này biếu gì cho đúng chất vùng miền? Đây là bản đồ quà Tết trứ danh của đủ ba mươi bốn tỉnh thành Việt Nam trong ba phút.",
+   "tieu_de": [
+    {
+     "nho": "Đặc sản mùa xuân 2026 – 2027",
+     "dong": [
+      "Quà Tết 34 Tỉnh Thành"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Bản đồ quà biếu Việt Nam",
+     "dong": [
+      "Trọn vị Bắc – Trung – Nam"
+     ],
+     "mau": "#ffd84a",
+     "khi": "ba phút"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Hành trình quà Tết",
+     "gt": "34 TỈNH • 3 PHÚT",
+     "khi": "ba mươi bốn"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "may": [108.4, 15.8, 1860, 24, 2],
+   "loi": "Từ thịt gác bếp vùng cao, bánh chưng đất Tổ, trà cung đình Huế đến yến sào, cà phê đại ngàn và tôm khô Đất Mũi. Hãy bay một vòng từ Bắc vào Nam chọn quà Tết chuẩn vị nhất.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ quà biếu 2025",
+     "dong": [
+      "Mỗi Tỉnh Một Món Quà Xuân"
+     ],
+     "mau": "#5fe3ff"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Đủ 34 địa phương mới",
+     "gt": "CHUẨN VỊ QUÊ HƯƠNG",
+     "khi": "Bắc vào Nam"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [103.05, 21.95, 380, 32, -6],
+   "loi": "Mở đầu ở Tây Bắc. Lai Châu nổi bật với thịt trâu gác bếp và trà cổ thụ vùng cao. Điện Biên trứ danh gạo tám thơm cùng chẩm chéo chấm đồ nướng ngày Tết.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 1 • Cực Tây Bắc (2/34)",
+     "dong": [
+      "Lai Châu & Điện Biên"
+     ],
+     "mau": "#4aa3ff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 6,
+     "ten": "Lai Châu",
+     "phu": "Thịt gác bếp • Trà cổ thụ",
+     "lon": 103.151,
+     "lat": 22.25,
+     "khi": "Lai Châu",
+     "mau": "#5b8cff",
+     "dx": 95,
+     "dy": -95
+    },
+    {
+     "ma": 5,
+     "ten": "Điện Biên",
+     "phu": "Gạo Điện Biên • Chẩm chéo",
+     "lon": 102.868,
+     "lat": 21.717,
+     "khi": "Điện Biên",
+     "mau": "#c77bff",
+     "dx": -90,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [104.2, 21.7, 390, 32, 6],
+   "loi": "Sơn La có trà Mộc Châu và mận hậu sấy dẻo tiếp khách đầu năm. Lào Cai mới góp măng khô Tây Bắc, thịt gác bếp và rượu ngô thơm nồng hương núi.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 2 • Tây Bắc (4/34)",
+     "dong": [
+      "Sơn La & Lào Cai"
+     ],
+     "mau": "#22e0b8"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 7,
+     "ten": "Sơn La",
+     "phu": "Trà Mộc Châu • Mận sấy",
+     "lon": 104.123,
+     "lat": 21.303,
+     "khi": "Sơn La",
+     "mau": "#22e0b8",
+     "dx": -90,
+     "dy": 95
+    },
+    {
+     "ma": 4,
+     "ten": "Lào Cai",
+     "phu": "Măng khô • Rượu ngô",
+     "lon": 104.313,
+     "lat": 22.087,
+     "khi": "Lào Cai",
+     "mau": "#ffd84a",
+     "dx": 90,
+     "dy": -90
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.5, 22.55, 390, 32, -5],
+   "loi": "Lên vùng địa đầu. Tuyên Quang mới nổi tiếng mật ong bạc hà cao nguyên đá và cam sành Hàm Yên. Cao Bằng có lạp xưởng hun khói và miến dong nguyên chất cực được chuộng dịp Tết.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 3 • Địa Đầu Tổ Quốc (6/34)",
+     "dong": [
+      "Tuyên Quang & Cao Bằng"
+     ],
+     "mau": "#7be04a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 3,
+     "ten": "Tuyên Quang",
+     "phu": "Mật ong bạc hà • Cam sành",
+     "lon": 104.964,
+     "lat": 22.448,
+     "khi": "Tuyên Quang",
+     "mau": "#5b8cff",
+     "dx": -95,
+     "dy": 85
+    },
+    {
+     "ma": 2,
+     "ten": "Cao Bằng",
+     "phu": "Lạp xưởng hun khói • Miến dong",
+     "lon": 106.05,
+     "lat": 22.739,
+     "khi": "Cao Bằng",
+     "mau": "#7be04a",
+     "dx": 95,
+     "dy": -85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.95, 21.65, 430, 32, 6],
+   "loi": "Sang Đông Bắc và Trung du. Lạng Sơn nổi danh hồi quế và khâu nhục xứ Lạng. Thái Nguyên mới có chè Tân Cương đệ nhất danh trà cùng miến dong Ba Bể. Phú Thọ mới nổi bật bánh chưng Đất Tổ và bưởi Đoan Hùng.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 4 • Đông Bắc & Trung Du (9/34)",
+     "dong": [
+      "Lạng Sơn – Thái Nguyên – Phú Thọ"
+     ],
+     "mau": "#ffa13d"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 9,
+     "ten": "Lạng Sơn",
+     "phu": "Hoa hồi • Khâu nhục",
+     "lon": 106.728,
+     "lat": 21.893,
+     "khi": "Lạng Sơn",
+     "mau": "#ffa13d",
+     "dx": 120,
+     "dy": -65
+    },
+    {
+     "ma": 8,
+     "ten": "Thái Nguyên",
+     "phu": "Chè Tân Cương • Miến Ba Bể",
+     "lon": 105.837,
+     "lat": 22.032,
+     "khi": "Thái Nguyên",
+     "mau": "#ff5a7a",
+     "dx": -75,
+     "dy": -115
+    },
+    {
+     "ma": 11,
+     "ten": "Phú Thọ",
+     "phu": "Bánh chưng • Bưởi Đoan Hùng",
+     "lon": 105.333,
+     "lat": 21.014,
+     "khi": "Phú Thọ",
+     "mau": "#ffd84a",
+     "dx": -80,
+     "dy": 105
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.4, 21.15, 370, 30, -5],
+   "loi": "Về Thủ đô và vùng Bắc sông Hồng. Hà Nội tinh tế với trà sen Tây Hồ, ô mai Hàng Đường và mứt sen. Bắc Ninh mới có bánh phu thê và vải thiều sấy khô. Quảng Ninh sang trọng với chả mực Hạ Long và sá sùng khô.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 5 • Bắc Sông Hồng (12/34)",
+     "dong": [
+      "Hà Nội – Bắc Ninh – Quảng Ninh"
+     ],
+     "mau": "#ff5a7a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 1,
+     "ten": "Hà Nội",
+     "phu": "Trà sen • Ô mai Hàng Đường",
+     "lon": 105.653,
+     "lat": 20.974,
+     "khi": "Hà Nội",
+     "mau": "#ff5a7a",
+     "dx": -110,
+     "dy": 85
+    },
+    {
+     "ma": 12,
+     "ten": "Bắc Ninh",
+     "phu": "Bánh phu thê • Vải thiều sấy",
+     "lon": 106.455,
+     "lat": 21.299,
+     "khi": "Bắc Ninh",
+     "mau": "#c77bff",
+     "dx": -45,
+     "dy": -115
+    },
+    {
+     "ma": 10,
+     "ten": "Quảng Ninh",
+     "phu": "Chả mực • Sá sùng khô",
+     "lon": 107.262,
+     "lat": 21.239,
+     "khi": "Quảng Ninh",
+     "mau": "#22e0b8",
+     "dx": 105,
+     "dy": 75
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.35, 20.6, 350, 30, 5],
+   "loi": "Xuôi xuống cửa biển sông Hồng. Hải Phòng mới hội tụ bánh đậu xanh xứ Đông và nước mắm Cát Hải. Hưng Yên mới có long nhãn tiến vua cùng bánh cáy làng Nguyễn. Ninh Bình mới nổi danh cơm cháy, cá kho Vũ Đại và nem nắm.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 6 • Nam Sông Hồng (15/34)",
+     "dong": [
+      "Hải Phòng – Hưng Yên – Ninh Bình"
+     ],
+     "mau": "#5b8cff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 13,
+     "ten": "Hải Phòng",
+     "phu": "Bánh đậu xanh • Mắm Cát Hải",
+     "lon": 106.48,
+     "lat": 20.917,
+     "khi": "Hải Phòng",
+     "mau": "#5b8cff",
+     "dx": 115,
+     "dy": -95
+    },
+    {
+     "ma": 14,
+     "ten": "Hưng Yên",
+     "phu": "Long nhãn • Bánh cáy",
+     "lon": 106.273,
+     "lat": 20.626,
+     "khi": "Hưng Yên",
+     "mau": "#ffd84a",
+     "dx": -145,
+     "dy": -20
+    },
+    {
+     "ma": 15,
+     "ten": "Ninh Bình",
+     "phu": "Cá kho Vũ Đại • Cơm cháy",
+     "lon": 106.064,
+     "lat": 20.313,
+     "khi": "Ninh Bình",
+     "mau": "#7be04a",
+     "dx": 70,
+     "dy": 115
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.3, 19.2, 460, 32, -6],
+   "loi": "Vào Bắc Trung Bộ. Thanh Hóa đậm đà nem chua và bánh chưng nương. Nghệ An nổi bật giò bê Nam Nghĩa và tương Nam Đàn. Hà Tĩnh ngọt bùi kẹo cu đơ ấm trà và bưởi Phúc Trạch.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 7 • Bắc Trung Bộ (18/34)",
+     "dong": [
+      "Thanh Hóa – Nghệ An – Hà Tĩnh"
+     ],
+     "mau": "#ffd84a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 16,
+     "ten": "Thanh Hóa",
+     "phu": "Nem chua • Bánh lá",
+     "lon": 105.224,
+     "lat": 19.98,
+     "khi": "Thanh Hóa",
+     "mau": "#5b8cff",
+     "dx": 115,
+     "dy": -85
+    },
+    {
+     "ma": 17,
+     "ten": "Nghệ An",
+     "phu": "Giò bê Nam Nghĩa • Tương Nam Đàn",
+     "lon": 104.838,
+     "lat": 19.275,
+     "khi": "Nghệ An",
+     "mau": "#ff5a7a",
+     "dx": -115,
+     "dy": 10
+    },
+    {
+     "ma": 18,
+     "ten": "Hà Tĩnh",
+     "phu": "Kẹo cu đơ • Bưởi Phúc Trạch",
+     "lon": 105.805,
+     "lat": 18.341,
+     "khi": "Hà Tĩnh",
+     "mau": "#22e0b8",
+     "dx": 115,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [107.0, 16.8, 390, 32, 6],
+   "loi": "Qua đèo Ngang là Quảng Trị mới với khoai deo, cà phê Khe Sanh và cao chè vằng. Kế bên là cố đô Huế tinh tế với trà cung đình, mè xửng và mứt gừng cay ấm.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 8 • Miền Trung Di Sản (20/34)",
+     "dong": [
+      "Quảng Trị & Huế"
+     ],
+     "mau": "#c77bff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 19,
+     "ten": "Quảng Trị",
+     "phu": "Khoai deo • Cà phê Khe Sanh",
+     "lon": 106.496,
+     "lat": 17.196,
+     "khi": "Quảng Trị",
+     "mau": "#ffa13d",
+     "dx": -85,
+     "dy": -85
+    },
+    {
+     "ma": 20,
+     "ten": "Huế",
+     "phu": "Trà cung đình • Mè xửng",
+     "lon": 107.614,
+     "lat": 16.37,
+     "khi": "Huế",
+     "mau": "#c77bff",
+     "dx": 95,
+     "dy": 85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [108.3, 14.75, 480, 32, -6],
+   "loi": "Vào Nam Trung Bộ và Bắc Tây Nguyên. Đà Nẵng mới đỉnh cao với sâm Ngọc Linh, quế Trà My và chả bò. Quảng Ngãi mới có tỏi đen Lý Sơn và đường phổi. Gia Lai mới đậm vị nem chợ Huyện và mật ong rừng đại ngàn.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 9 • Xứ Quảng & Bắc Tây Nguyên (23/34)",
+     "dong": [
+      "Đà Nẵng – Quảng Ngãi – Gia Lai"
+     ],
+     "mau": "#4aa3ff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 21,
+     "ten": "Đà Nẵng",
+     "phu": "Sâm Ngọc Linh • Chả bò",
+     "lon": 107.973,
+     "lat": 15.585,
+     "khi": "Đà Nẵng",
+     "mau": "#5b8cff",
+     "dx": -105,
+     "dy": -90
+    },
+    {
+     "ma": 22,
+     "ten": "Quảng Ngãi",
+     "phu": "Tỏi đen Lý Sơn • Mạch nha",
+     "lon": 108.207,
+     "lat": 14.675,
+     "khi": "Quảng Ngãi",
+     "mau": "#ffd84a",
+     "dx": 135,
+     "dy": -5
+    },
+    {
+     "ma": 24,
+     "ten": "Gia Lai",
+     "phu": "Nem chợ Huyện • Mật ong rừng",
+     "lon": 108.373,
+     "lat": 13.85,
+     "khi": "Gia Lai",
+     "mau": "#22e0b8",
+     "dx": -105,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [108.55, 12.25, 480, 32, 6],
+   "loi": "Tiếp xuống phía nam. Đắk Lắk mới nổi tiếng cà phê Buôn Ma Thuột và bò một nắng muối kiến vàng. Khánh Hòa mới sang trọng với yến sào và nho sấy Ninh Thuận. Lâm Đồng mới có trà ô long Bảo Lộc và hồng treo gió Đà Lạt.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 10 • Cao Nguyên & Duyên Hải (26/34)",
+     "dong": [
+      "Đắk Lắk – Khánh Hòa – Lâm Đồng"
+     ],
+     "mau": "#22e0b8"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 25,
+     "ten": "Đắk Lắk",
+     "phu": "Cà phê • Bò một nắng",
+     "lon": 108.47,
+     "lat": 12.929,
+     "khi": "Đắk Lắk",
+     "mau": "#ffa13d",
+     "dx": -105,
+     "dy": -95
+    },
+    {
+     "ma": 23,
+     "ten": "Khánh Hòa",
+     "phu": "Yến sào • Nho sấy",
+     "lon": 109.004,
+     "lat": 12.088,
+     "khi": "Khánh Hòa",
+     "mau": "#5b8cff",
+     "dx": 125,
+     "dy": -10
+    },
+    {
+     "ma": 26,
+     "ten": "Lâm Đồng",
+     "phu": "Trà ô long • Hồng treo gió",
+     "lon": 108.04,
+     "lat": 11.692,
+     "khi": "Lâm Đồng",
+     "mau": "#7be04a",
+     "dx": -100,
+     "dy": 100
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.75, 11.15, 400, 30, -5],
+   "loi": "Tới Đông Nam Bộ. Đồng Nai mới có hạt điều rang củi và bưởi Tân Triều. Thành phố Hồ Chí Minh mới rực rỡ giỏ bánh mứt Sài Gòn, khô cá dứa và mứt hạt bàng Côn Đảo. Tây Ninh mới góp muối tôm và lạp xưởng Cần Đước.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 11 • Đông Nam Bộ (29/34)",
+     "dong": [
+      "Đồng Nai – TP.HCM – Tây Ninh"
+     ],
+     "mau": "#ff6a4d"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 28,
+     "ten": "Đồng Nai",
+     "phu": "Hạt điều rang • Bưởi Tân Triều",
+     "lon": 106.994,
+     "lat": 11.44,
+     "khi": "Đồng Nai",
+     "mau": "#22e0b8",
+     "dx": 115,
+     "dy": -95
+    },
+    {
+     "ma": 29,
+     "ten": "TP. Hồ Chí Minh",
+     "phu": "Mứt Sài Gòn • Mứt hạt bàng",
+     "lon": 106.949,
+     "lat": 10.912,
+     "khi": "Hồ Chí Minh",
+     "mau": "#ff5a7a",
+     "dx": 105,
+     "dy": 95
+    },
+    {
+     "ma": 27,
+     "ten": "Tây Ninh",
+     "phu": "Muối tôm • Lạp xưởng Cần Đước",
+     "lon": 106.123,
+     "lat": 11.09,
+     "khi": "Tây Ninh",
+     "mau": "#ffd84a",
+     "dx": -125,
+     "dy": -20
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.1, 10.25, 360, 30, 5],
+   "loi": "Về cửa ngõ miền Tây. Đồng Tháp mới nổi tiếng nem Lai Vung, quýt hồng và trà tim sen. Vĩnh Long mới hội tụ kẹo dừa Bến Tre, bưởi da xanh và bánh tét Trà Cuôn dẻo thơm.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 12 • Miền Tây Sông Tiền (31/34)",
+     "dong": [
+      "Đồng Tháp & Vĩnh Long"
+     ],
+     "mau": "#7be04a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 31,
+     "ten": "Đồng Tháp",
+     "phu": "Nem Lai Vung • Trà sen hồng",
+     "lon": 105.999,
+     "lat": 10.555,
+     "khi": "Đồng Tháp",
+     "mau": "#ff5a7a",
+     "dx": -90,
+     "dy": -85
+    },
+    {
+     "ma": 30,
+     "ten": "Vĩnh Long",
+     "phu": "Kẹo dừa • Bánh tét Trà Cuôn",
+     "lon": 106.236,
+     "lat": 9.935,
+     "khi": "Vĩnh Long",
+     "mau": "#7be04a",
+     "dx": 105,
+     "dy": 85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.35, 9.65, 410, 32, -5],
+   "loi": "Khép lại ở vùng Tây Nam và Đất Mũi. Cần Thơ mới có gạo ST25, bánh pía Sóc Trăng và bánh tét lá cẩm. An Giang mới trứ danh nước mắm Phú Quốc và đường thốt nốt. Cà Mau mới đậm đà tôm khô Đất Mũi và mật ong rừng U Minh.",
+   "tieu_de": [
+    {
+     "nho": "Chặng 13 • Tây Nam & Đất Mũi (34/34)",
+     "dong": [
+      "Cần Thơ – An Giang – Cà Mau"
+     ],
+     "mau": "#5b8cff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 33,
+     "ten": "Cần Thơ",
+     "phu": "Gạo ST25 • Bánh pía",
+     "lon": 105.763,
+     "lat": 9.786,
+     "khi": "Cần Thơ",
+     "mau": "#5b8cff",
+     "dx": 115,
+     "dy": -75
+    },
+    {
+     "ma": 32,
+     "ten": "An Giang",
+     "phu": "Mắm Phú Quốc • Đường thốt nốt",
+     "lon": 105.005,
+     "lat": 10.174,
+     "khi": "An Giang",
+     "mau": "#ffd84a",
+     "dx": -115,
+     "dy": -85
+    },
+    {
+     "ma": 34,
+     "ten": "Cà Mau",
+     "phu": "Tôm khô • Mật ong U Minh",
+     "lon": 105.285,
+     "lat": 9.101,
+     "khi": "Cà Mau",
+     "mau": "#c77bff",
+     "dx": -60,
+     "dy": 115
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "may": [108.4, 15.8, 1900, 18, 0],
+   "loi": "Ba mươi bốn tỉnh thành, mỗi vùng một món quà mang trọn hồn quê ngày Tết. Quê bạn Tết này có đặc sản gì làm quà biếu đỉnh nhất? Bình luận chia sẻ ngay nhé.",
+   "tieu_de": [
+    {
+     "nho": "Tết Việt 34 Tỉnh Thành",
+     "dong": [
+      "Quê Bạn Biếu Quà Gì?"
+     ],
+     "mau": "#ffd84a"
+    }
+   ],
+   "nut": "Quà Tết quê bạn là gì?"
+  }
+ ],
+ "hook_khac": [
+  "Đừng đau đầu chọn quà biếu Tết nữa. Đây là bản đồ đặc sản biếu Tết trứ danh của đủ 34 tỉnh thành Việt Nam.",
+  "Sâm Ngọc Linh, yến sào, cá kho Vũ Đại hay tôm khô Đất Mũi? Cùng bay 3 phút điểm đủ quà Tết 34 tỉnh mới.",
+  "Bản đồ Việt Nam đổi sang 34 tỉnh thành, giỏ quà Tết quê bạn giờ có thêm món đặc sản nào?"
+ ],
+ "can_doi_chieu": [
+  "Các món quà Tết tiêu biểu của 34 tỉnh, thành mới (kết hợp đặc sản của các tỉnh cũ hợp nhất theo Nghị quyết 202/2025/QH15): kiến thức ẩm thực – đặc sản phổ biến",
+  "Lưu ý nghe lại cách máy đọc tên riêng: ST25, Hàm Yên, Nam Nghĩa, Vũ Đại, Khe Sanh, Trà Cuôn, U Minh"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 và bảng 34-tinh-thanh.csv của skill",
+  "Đặc sản truyền thống dịp Tết các vùng miền Việt Nam"
+ ]
+}

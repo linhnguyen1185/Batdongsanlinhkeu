@@ -1,0 +1,382 @@
+{
+ "ma": 21,
+ "ten": "Mâm Cỗ & Phong Tục Tết 3 Miền",
+ "toan_quoc": true,
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp toàn quốc (Mâm cỗ & phong tục Tết đổi vị từ Lũng Cú tới Cà Mau)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {},
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "may": [108.4, 15.8, 1920, 20, 0],
+   "loi": "Cùng là mâm cỗ Giao thừa, nhưng đi từ Lũng Cú tới Cà Mau đổi hẳn ba phong vị và hàng loạt phong tục Tết cực lạ.",
+   "tieu_de": [
+    {
+     "nho": "Hành trình Tết Việt",
+     "dong": [
+      "Mâm Cỗ & Phong Tục 3 Miền"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Từ Lũng Cú tới Cà Mau",
+     "dong": [
+      "3 Miền – 1 Hồn Tết Việt"
+     ],
+     "mau": "#ffd84a",
+     "khi": "đổi hẳn"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Bản sắc mùa xuân",
+     "gt": "BẮC – TRUNG – NAM",
+     "khi": "ba phong vị"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "may": [108.4, 15.8, 1860, 24, 2],
+   "loi": "Trải dài theo dải đất hình chữ S, khí hậu và lịch sử đã tạo nên những sắc hoa xuân, mâm cỗ cúng gia tiên và phong tục đầu năm hoàn toàn khác biệt.",
+   "tieu_de": [
+    {
+     "nho": "Bản đồ Tết Việt Nam",
+     "dong": [
+      "Mỗi Miền Một Nếp Xuân"
+     ],
+     "mau": "#5fe3ff"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [104.8, 21.8, 520, 32, -5],
+   "loi": "Mở đầu ở miền núi phía Bắc. Trên cao nguyên đá Tuyên Quang và vùng cao Sơn La, hoa đào phai nở hồng báo hiệu Tết, gắn với tục ném pao, múa khèn rộn ràng bản làng.",
+   "tieu_de": [
+    {
+     "nho": "Miền Bắc • Sắc Đào Vùng Cao",
+     "dong": [
+      "Tuyên Quang & Sơn La"
+     ],
+     "mau": "#ff5a7a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 3,
+     "ten": "Tuyên Quang",
+     "phu": "Hoa đào cao nguyên đá",
+     "lon": 104.964,
+     "lat": 22.448,
+     "khi": "Tuyên Quang",
+     "mau": "#ff5a7a",
+     "dx": 95,
+     "dy": -85
+    },
+    {
+     "ma": 7,
+     "ten": "Sơn La",
+     "phu": "Đào rừng • Ném pao mùa xuân",
+     "lon": 104.123,
+     "lat": 21.303,
+     "khi": "Sơn La",
+     "mau": "#ffa13d",
+     "dx": -95,
+     "dy": 90
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.1, 20.85, 370, 30, 5],
+   "loi": "Về đồng bằng sông Hồng. Tại Hà Nội và Hưng Yên, sắc đào Nhật Tân đi cùng quất cảnh Văn Giang. Mâm cỗ chuẩn vị phải có bánh chưng vuông, thịt đông, canh măng, giò lụa và dưa hành.",
+   "tieu_de": [
+    {
+     "nho": "Miền Bắc • Mâm Cỗ Chuẩn Vị",
+     "dong": [
+      "Bánh Chưng – Thịt Đông – Dưa Hành"
+     ],
+     "mau": "#ffd84a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 1,
+     "ten": "Hà Nội",
+     "phu": "Đào Nhật Tân • Xin chữ đầu năm",
+     "lon": 105.653,
+     "lat": 20.974,
+     "khi": "Hà Nội",
+     "mau": "#ff5a7a",
+     "dx": -115,
+     "dy": -75
+    },
+    {
+     "ma": 14,
+     "ten": "Hưng Yên",
+     "phu": "Quất Văn Giang • Mâm cỗ Bắc",
+     "lon": 106.273,
+     "lat": 20.626,
+     "khi": "Hưng Yên",
+     "mau": "#ffd84a",
+     "dx": 115,
+     "dy": 85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.7, 20.65, 380, 32, -5],
+   "loi": "Nét độc đáo nhất đầu xuân miền Bắc còn có chợ Viềng ở Ninh Bình mới, phiên chợ cả năm họp đúng đêm mùng 7 tháng Giêng để mua may bán rủi, và tục gói bánh chưng dâng Vua Hùng ở Phú Thọ.",
+   "tieu_de": [
+    {
+     "nho": "Miền Bắc • Phong Tục Độc Đáo",
+     "dong": [
+      "Chợ Viềng Đêm Mùng 7 Tết"
+     ],
+     "mau": "#22e0b8"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 15,
+     "ten": "Ninh Bình",
+     "phu": "Chợ Viềng mua may bán rủi",
+     "lon": 106.064,
+     "lat": 20.313,
+     "khi": "Ninh Bình",
+     "mau": "#7be04a",
+     "dx": 105,
+     "dy": 90
+    },
+    {
+     "ma": 11,
+     "ten": "Phú Thọ",
+     "phu": "Bánh chưng dâng Đất Tổ",
+     "lon": 105.333,
+     "lat": 21.014,
+     "khi": "Phú Thọ",
+     "mau": "#5b8cff",
+     "dx": -105,
+     "dy": -85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [107.8, 16.0, 420, 32, 6],
+   "loi": "Vào miền Trung tại Huế và Đà Nẵng mới, thời tiết ấm dần nên bánh chưng chuyển sang bánh tét, đi kèm dưa món giòn, thịt heo ngâm mắm đậm đà và tục dựng cây nêu, chơi bài chòi ngày xuân.",
+   "tieu_de": [
+    {
+     "nho": "Miền Trung • Đậm Đà Vị Tết",
+     "dong": [
+      "Bánh Tét – Dưa Món – Bài Chòi"
+     ],
+     "mau": "#c77bff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 20,
+     "ten": "Huế",
+     "phu": "Thịt ngâm mắm • Dưa món",
+     "lon": 107.614,
+     "lat": 16.37,
+     "khi": "Huế",
+     "mau": "#c77bff",
+     "dx": -95,
+     "dy": -85
+    },
+    {
+     "ma": 21,
+     "ten": "Đà Nẵng",
+     "phu": "Bánh tét • Hội bài chòi xuân",
+     "lon": 107.973,
+     "lat": 15.585,
+     "khi": "Đà Nẵng",
+     "mau": "#5b8cff",
+     "dx": 105,
+     "dy": 85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [108.35, 12.85, 520, 32, -6],
+   "loi": "Lên vùng Nam Trung Bộ và Tây Nguyên. Gia Lai mới nức tiếng thủ phủ mai vàng xứ Nẫu. Đắk Lắk mới rộn ràng lễ hội cồng chiêng, rượu cần đầu năm. Còn Lâm Đồng cung cấp hàng triệu cành hoa Tết Đà Lạt đi khắp nước.",
+   "tieu_de": [
+    {
+     "nho": "Duyên Hải & Tây Nguyên",
+     "dong": [
+      "Mai Vàng – Cồng Chiêng – Hoa Đà Lạt"
+     ],
+     "mau": "#ffa13d"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 24,
+     "ten": "Gia Lai",
+     "phu": "Thủ phủ mai vàng xứ Nẫu",
+     "lon": 108.373,
+     "lat": 13.85,
+     "khi": "Gia Lai",
+     "mau": "#ffd84a",
+     "dx": 105,
+     "dy": -95
+    },
+    {
+     "ma": 25,
+     "ten": "Đắk Lắk",
+     "phu": "Rượu cần • Cồng chiêng xuân",
+     "lon": 108.47,
+     "lat": 12.929,
+     "khi": "Đắk Lắk",
+     "mau": "#ffa13d",
+     "dx": -115,
+     "dy": -10
+    },
+    {
+     "ma": 26,
+     "ten": "Lâm Đồng",
+     "phu": "Thủ phủ hoa Tết Đà Lạt",
+     "lon": 108.04,
+     "lat": 11.692,
+     "khi": "Lâm Đồng",
+     "mau": "#7be04a",
+     "dx": 105,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.7, 11.05, 390, 30, 5],
+   "loi": "Vào Đông Nam Bộ. Thành phố Hồ Chí Minh rực rỡ đường hoa Nguyễn Huệ với mâm cỗ không thể thiếu nồi thịt kho tàu, canh khổ qua nhồi thịt mong cái khổ đi qua, và củ kiệu tôm khô. Kế bên là Tây Ninh nhộn nhịp hội xuân núi Bà Đen.",
+   "tieu_de": [
+    {
+     "nho": "Miền Nam • Mâm Cỗ Đậm Hồn Phương Nam",
+     "dong": [
+      "Thịt Kho Tàu & Canh Khổ Qua"
+     ],
+     "mau": "#ff6a4d"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 29,
+     "ten": "TP. Hồ Chí Minh",
+     "phu": "Thịt kho hột vịt • Canh khổ qua",
+     "lon": 106.949,
+     "lat": 10.912,
+     "khi": "Hồ Chí Minh",
+     "mau": "#ff5a7a",
+     "dx": 105,
+     "dy": 85
+    },
+    {
+     "ma": 27,
+     "ten": "Tây Ninh",
+     "phu": "Hội xuân núi Bà Đen",
+     "lon": 106.123,
+     "lat": 11.09,
+     "khi": "Tây Ninh",
+     "mau": "#ffd84a",
+     "dx": -115,
+     "dy": -85
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.7, 9.95, 430, 32, -5],
+   "loi": "Và sôi động nhất miền Tây là làng hoa Sa Đéc ở Đồng Tháp, mâm ngũ quả Cầu Dừa Đủ Xoài của Vĩnh Long, chợ hoa trên sông Cần Thơ và nhịp đón Giao thừa ấm áp tại Đất Mũi Cà Mau.",
+   "tieu_de": [
+    {
+     "nho": "Miền Tây • Tết Sông Nước",
+     "dong": [
+      "Làng Hoa Sa Đéc & Cầu Dừa Đủ Xoài"
+     ],
+     "mau": "#7be04a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 31,
+     "ten": "Đồng Tháp",
+     "phu": "Làng hoa Sa Đéc trăm năm",
+     "lon": 105.999,
+     "lat": 10.555,
+     "khi": "Đồng Tháp",
+     "mau": "#ff5a7a",
+     "dx": -115,
+     "dy": -90
+    },
+    {
+     "ma": 30,
+     "ten": "Vĩnh Long",
+     "phu": "Mâm ngũ quả Cầu Dừa Đủ Xoài",
+     "lon": 106.236,
+     "lat": 9.935,
+     "khi": "Vĩnh Long",
+     "mau": "#7be04a",
+     "dx": 175,
+     "dy": -35
+    },
+    {
+     "ma": 33,
+     "ten": "Cần Thơ",
+     "phu": "Chợ hoa trên sông Cái Răng",
+     "lon": 105.763,
+     "lat": 9.786,
+     "khi": "Cần Thơ",
+     "mau": "#5b8cff",
+     "dx": -160,
+     "dy": 55
+    },
+    {
+     "ma": 34,
+     "ten": "Cà Mau",
+     "phu": "Giao thừa cực Nam Tổ quốc",
+     "lon": 105.285,
+     "lat": 9.101,
+     "khi": "Cà Mau",
+     "mau": "#c77bff",
+     "dx": 105,
+     "dy": 105
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "may": [108.4, 15.8, 1900, 18, 0],
+   "loi": "Bánh chưng hay bánh tét, hoa đào hay hoa mai, đi xa tới đâu cũng chung một hương vị Tết Việt đoàn viên. Tết quê bạn có phong tục hay món ăn nào không thể thiếu? Bình luận nhé.",
+   "tieu_de": [
+    {
+     "nho": "Tết Việt Nam",
+     "dong": [
+      "Bánh Chưng Hay Bánh Tét?"
+     ],
+     "mau": "#ffd84a"
+    }
+   ],
+   "nut": "Tết quê bạn có gì đặc biệt?"
+  }
+ ],
+ "hook_khac": [
+  "Vì sao miền Bắc ăn thịt đông bánh chưng, miền Nam lại nhất định phải có thịt kho tàu và canh khổ qua ngày Tết?",
+  "Chợ Viềng đêm mùng 7, làng hoa Sa Đéc và mâm ngũ quả Cầu Dừa Đủ Xoài. Đây là bản đồ Tết 3 miền Việt Nam.",
+  "Bay từ sắc đào Lũng Cú tới mai vàng Đất Mũi, xem Tết 3 miền Việt Nam khác nhau thú vị ra sao."
+ ],
+ "can_doi_chieu": [
+  "Các món ăn và phong tục Tết truyền thống ba miền (bánh chưng, thịt đông, chợ Viềng Nam Định thuộc Ninh Bình mới họp đêm mùng 7 rạng mùng 8 tháng Giêng, bánh tét – thịt ngâm mắm miền Trung, thịt kho hột vịt – khổ qua nhồi thịt – mâm ngũ quả Cầu Dừa Đủ Xoài miền Nam): kiến thức văn hóa phổ biến",
+  "Các tỉnh được gọi theo tên hành chính mới sau sáp nhập 2025"
+ ],
+ "nguon": [
+  "Văn hóa Tết cổ truyền ba miền Việt Nam",
+  "Nghị quyết 202/2025/QH15 và bảng 34-tinh-thanh.csv của skill"
+ ]
+}

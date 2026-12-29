@@ -1,0 +1,326 @@
+{
+ "ma": 21,
+ "ten": "8 Tỉnh Lần Đầu Có Biển Sau 2025",
+ "toan_quoc": true,
+ "hook_manh": true,
+ "kieu_hook": "Hook 3 lớp toàn quốc (8 tỉnh từng không có một mét biển nay vươn thẳng ra Biển Đông & Biển Tây)",
+ "giong": "Hải Đăng",
+ "toc_do": 0.92,
+ "doc": {
+  "Pleiku": "pờ lây cu"
+ },
+ "canh": [
+  {
+   "hinh": "can_canh",
+   "may": [108.4, 15.8, 1920, 20, 0],
+   "loi": "Tám tỉnh thành mang tên những vùng đất từng không có một mét biển nào. Từ năm 2025, tất cả đồng loạt vươn thẳng ra biển lớn.",
+   "tieu_de": [
+    {
+     "nho": "Cú lột xác bản đồ 2025",
+     "dong": [
+      "8 Tỉnh Lần Đầu Có Biển"
+     ],
+     "mau": "#ff6a4d"
+    },
+    {
+     "nho": "Thay đổi cục diện phát triển",
+     "dong": [
+      "Mở Cửa Ra Biển Lớn"
+     ],
+     "mau": "#ffd84a",
+     "khi": "ra biển lớn"
+    }
+   ],
+   "so": [
+    {
+     "nho": "Từ ngày 01/07/2025",
+     "gt": "8 TỈNH MỞ CỬA BIỂN",
+     "khi": "Tám tỉnh"
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "may": [108.4, 15.8, 1860, 24, 2],
+   "loi": "Sau cuộc sắp xếp từ sáu mươi ba xuống ba mươi bốn tỉnh thành, hàng loạt tỉnh cao nguyên và nội địa đã hợp nhất với tỉnh duyên hải, tạo nên bước ngoặt lịch sử về cảng biển, du lịch và đô thị hóa.",
+   "tieu_de": [
+    {
+     "nho": "Tư duy phát triển mới",
+     "dong": [
+      "Nội Địa Nối Thẳng Cửa Biển"
+     ],
+     "mau": "#5fe3ff"
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.2, 20.5, 360, 30, 5],
+   "loi": "Đầu tiên ở miền Bắc là Hưng Yên. Hợp nhất với Thái Bình cũ, Hưng Yên lần đầu tiên có đường bờ biển dài phía Đông và khu kinh tế biển. Ngay kế bên, Ninh Bình mới cũng mở rộng mạnh mặt tiền biển nhờ gộp Nam Định cũ.",
+   "tieu_de": [
+    {
+     "nho": "Miền Bắc • Phá Thế Nội Địa",
+     "dong": [
+      "Hưng Yên Lần Đầu Có Biển"
+     ],
+     "mau": "#ffd84a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 14,
+     "ten": "Hưng Yên (1/8)",
+     "phu": "Hưng Yên + Thái Bình • Mở cửa biển",
+     "lon": 106.273,
+     "lat": 20.626,
+     "khi": "Hưng Yên",
+     "mau": "#ffd84a",
+     "dx": 105,
+     "dy": -95
+    },
+    {
+     "ma": 15,
+     "ten": "Ninh Bình",
+     "phu": "Mở rộng mạnh bờ biển Nam Định cũ",
+     "lon": 106.064,
+     "lat": 20.313,
+     "khi": "Ninh Bình",
+     "mau": "#7be04a",
+     "dx": -105,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [108.55, 13.4, 480, 32, -6],
+   "loi": "Cú lột xác ngoạn mục nhất nằm ở Tây Nguyên. Gia Lai gộp Bình Định cũ, lần đầu nối đại ngàn Pleiku thẳng ra vịnh biển và cảng Quy Nhơn. Đắk Lắk gộp Phú Yên cũ, đưa thủ phủ cà phê Buôn Ma Thuột ra thẳng biển Tuy Hòa và Gành Đá Đĩa.",
+   "tieu_de": [
+    {
+     "nho": "Tây Nguyên Ra Biển • Cặp Đôi 2 & 3",
+     "dong": [
+      "Gia Lai & Đắk Lắk"
+     ],
+     "mau": "#22e0b8"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 24,
+     "ten": "Gia Lai (2/8)",
+     "phu": "Gia Lai + Bình Định • Biển Quy Nhơn",
+     "lon": 108.373,
+     "lat": 13.85,
+     "khi": "Gia Lai",
+     "mau": "#22e0b8",
+     "dx": 115,
+     "dy": -90
+    },
+    {
+     "ma": 25,
+     "ten": "Đắk Lắk (3/8)",
+     "phu": "Đắk Lắk + Phú Yên • Biển Tuy Hòa",
+     "lon": 108.47,
+     "lat": 12.929,
+     "khi": "Đắk Lắk",
+     "mau": "#ffa13d",
+     "dx": -110,
+     "dy": 95
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [108.15, 11.7, 450, 32, 6],
+   "loi": "Thứ tư là Lâm Đồng. Gộp Đắk Nông cũ và Bình Thuận cũ, Lâm Đồng không chỉ trở thành tỉnh rộng nhất cả nước mà còn lần đầu sở hữu biển Mũi Né, đồi cát trắng và đặc khu đảo Phú Quý ngoài khơi.",
+   "tieu_de": [
+    {
+     "nho": "Tỉnh Rộng Nhất Nước • Số 4/8",
+     "dong": [
+      "Lâm Đồng Từ Đà Lạt Ra Phú Quý"
+     ],
+     "mau": "#7be04a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 26,
+     "ten": "Lâm Đồng (4/8)",
+     "phu": "Đà Lạt • Mũi Né • Đảo Phú Quý",
+     "lon": 108.04,
+     "lat": 11.692,
+     "khi": "Lâm Đồng",
+     "mau": "#7be04a",
+     "dx": 0,
+     "dy": -125
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [106.1, 10.25, 360, 30, -5],
+   "loi": "Xuống miền Tây sông nước là làn sóng mở biển mạnh mẽ. Đồng Tháp gộp Tiền Giang cũ, đưa đất sen hồng lần đầu chạm tới Biển Đông. Vĩnh Long gộp Bến Tre và Trà Vinh cũ, từ tỉnh kẹp giữa hai sông nay có mặt tiền biển rộng mở.",
+   "tieu_de": [
+    {
+     "nho": "Miền Tây Sông Tiền • Số 5 & 6/8",
+     "dong": [
+      "Đồng Tháp & Vĩnh Long"
+     ],
+     "mau": "#ff5a7a"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 31,
+     "ten": "Đồng Tháp (5/8)",
+     "phu": "Đồng Tháp + Tiền Giang • Biển Gò Công",
+     "lon": 105.999,
+     "lat": 10.555,
+     "khi": "Đồng Tháp",
+     "mau": "#ff5a7a",
+     "dx": -95,
+     "dy": -85
+    },
+    {
+     "ma": 30,
+     "ten": "Vĩnh Long (6/8)",
+     "phu": "Vĩnh Long + Bến Tre + Trà Vinh",
+     "lon": 106.236,
+     "lat": 9.935,
+     "khi": "Vĩnh Long",
+     "mau": "#7be04a",
+     "dx": 105,
+     "dy": 90
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [105.4, 9.95, 420, 32, 5],
+   "loi": "Hoàn tất danh sách tám địa phương là Cần Thơ và An Giang. Cần Thơ gộp Sóc Trăng và Hậu Giang cũ, lần đầu có cửa biển Trần Đề. An Giang gộp Kiên Giang cũ, đưa vùng Bảy Núi vươn thẳng ra biển Tây cùng đảo ngọc Phú Quốc và Thổ Châu.",
+   "tieu_de": [
+    {
+     "nho": "Miền Tây Sông Hậu • Số 7 & 8/8",
+     "dong": [
+      "Cần Thơ & An Giang"
+     ],
+     "mau": "#5b8cff"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 33,
+     "ten": "Cần Thơ (7/8)",
+     "phu": "Cần Thơ + Sóc Trăng + Hậu Giang",
+     "lon": 105.763,
+     "lat": 9.786,
+     "khi": "Cần Thơ",
+     "mau": "#5b8cff",
+     "dx": 115,
+     "dy": 90
+    },
+    {
+     "ma": 32,
+     "ten": "An Giang (8/8)",
+     "phu": "An Giang + Kiên Giang • Phú Quốc",
+     "lon": 105.005,
+     "lat": 10.174,
+     "khi": "An Giang",
+     "mau": "#ffd84a",
+     "dx": -110,
+     "dy": -90
+    }
+   ]
+  },
+  {
+   "hinh": "lop",
+   "may": [107.8, 15.8, 1650, 26, -3],
+   "loi": "Ngoài tám tỉnh lần đầu có biển, ba siêu đô thị cảng cũng bứt phá vượt bậc: Hải Phòng mở hậu phương công nghiệp Hải Dương, Đà Nẵng gộp Quảng Nam có tới hai sân bay, còn Thành phố Hồ Chí Minh gom trọn Bình Dương và cụm cảng Cái Mép – Vũng Tàu.",
+   "tieu_de": [
+    {
+     "nho": "Bộ Ba Siêu Đô Thị Bứt Phá",
+     "dong": [
+      "Hải Phòng – Đà Nẵng – TP.HCM"
+     ],
+     "mau": "#ff6a4d"
+    }
+   ],
+   "to_tinh": [
+    {
+     "ma": 13,
+     "ten": "Hải Phòng",
+     "phu": "Cảng Lạch Huyện + Công nghiệp",
+     "lon": 106.48,
+     "lat": 20.917,
+     "khi": "Hải Phòng",
+     "mau": "#5b8cff",
+     "dx": 130,
+     "dy": -35
+    },
+    {
+     "ma": 21,
+     "ten": "Đà Nẵng",
+     "phu": "2 sân bay • 2 di sản thế giới",
+     "lon": 107.973,
+     "lat": 15.585,
+     "khi": "Đà Nẵng",
+     "mau": "#22e0b8",
+     "dx": 135,
+     "dy": 0
+    },
+    {
+     "ma": 29,
+     "ten": "TP. Hồ Chí Minh",
+     "phu": ">14 triệu dân • Cảng Cái Mép",
+     "lon": 106.949,
+     "lat": 10.912,
+     "khi": "Hồ Chí Minh",
+     "mau": "#ff5a7a",
+     "dx": 125,
+     "dy": 65
+    }
+   ]
+  },
+  {
+   "hinh": "vi_tri",
+   "may": [108.4, 15.8, 1860, 24, 2],
+   "loi": "Khi nông sản Tây Nguyên và lúa gạo miền Tây đi thẳng ra cảng biển trong cùng một tỉnh, chi phí vận tải giảm mạnh, du lịch rừng biển liền mạch và bản đồ dòng tiền đô thị hóa sẽ thay đổi dài hạn.",
+   "tieu_de": [
+    {
+     "nho": "Động lực thập kỷ tới",
+     "dong": [
+      "Rừng – Đồng Bằng – Cảng Biển"
+     ],
+     "mau": "#5fe3ff"
+    }
+   ]
+  },
+  {
+   "hinh": "keu_goi",
+   "may": [108.4, 15.8, 1900, 18, 0],
+   "loi": "Trong tám tỉnh lần đầu có biển cùng các siêu đô thị mới, theo bạn tỉnh thành nào đổi thế mạnh ngoạn mục nhất sau năm 2025? Bình luận ngay nhé.",
+   "tieu_de": [
+    {
+     "nho": "Bản Đồ Việt Nam Mới",
+     "dong": [
+      "Tỉnh Nào Đổi Đời Nhất?"
+     ],
+     "mau": "#ffd84a"
+    }
+   ],
+   "nut": "Tỉnh nào đổi thế mạnh nhất?"
+  }
+ ],
+ "hook_khac": [
+  "Tây Nguyên giờ có cả biển, miền Tây nội địa vươn thẳng ra vịnh lớn. Điểm tên đủ 8 tỉnh lần đầu có biển sau năm 2025.",
+  "Hưng Yên, Gia Lai, Đắk Lắk, Lâm Đồng, Đồng Tháp, Vĩnh Long, Cần Thơ và An Giang: 8 cái tên lột xác ngoạn mục nhất bản đồ mới.",
+  "Vì sao sáp nhập 2025 lại ghép tỉnh cao nguyên và nội địa với tỉnh ven biển? Nhìn từ vệ tinh bạn sẽ hiểu ngay."
+ ],
+ "can_doi_chieu": [
+  "8 đơn vị mang tên địa phương cũ không có đường bờ biển nay có biển sau hợp nhất theo Nghị quyết 202/2025/QH15: Hưng Yên (+Thái Bình), Gia Lai (+Bình Định), Đắk Lắk (+Phú Yên), Lâm Đồng (+Đắk Nông, Bình Thuận), Đồng Tháp (+Tiền Giang), Vĩnh Long (+Bến Tre, Trà Vinh), Cần Thơ (+Sóc Trăng, Hậu Giang), An Giang (+Kiên Giang)",
+  "Ninh Bình cũ vốn đã có ~18 km bờ biển Kim Sơn nên được nêu rõ là 'mở rộng mạnh mặt tiền biển' nhờ hợp nhất Nam Định cũ, không tính vào nhóm 8 tỉnh lần đầu có biển"
+ ],
+ "nguon": [
+  "Nghị quyết 202/2025/QH15 và bảng 34-tinh-thanh.csv của skill dung-video-tinh-thanh"
+ ]
+}
